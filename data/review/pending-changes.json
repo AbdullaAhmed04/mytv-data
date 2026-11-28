@@ -8379,9 +8379,9 @@
     },
     {
       "channelId": "FajerTV1.ps",
-      "detectedAt": "2026-11-27T15:06:53Z",
+      "detectedAt": "2026-11-28T14:13:06Z",
       "field": "channel",
-      "id": "chg-3d08152f3755f15a85c5af04",
+      "id": "chg-9e29745f2411e1202ee32a99",
       "new": {
         "categories": [
           "GENERAL"
@@ -8424,6 +8424,20 @@
               "label": null
             },
             "priority": 1,
+            "quality": "1080p",
+            "referer": null,
+            "source": "iptv-org",
+            "url": "https://edge22.358598.ir.cdn.ir/hls2/lapormaswapres.m3u8",
+            "userAgent": null
+          },
+          {
+            "geo": {
+              "allowedCountries": [],
+              "blockedCountries": [],
+              "isGeoBlocked": false,
+              "label": null
+            },
+            "priority": 2,
             "quality": "720p",
             "referer": null,
             "source": "iptv-org",
@@ -23213,7 +23227,7 @@
       "type": "ADD_CHANNEL"
     }
   ],
-  "generatedAt": "2026-11-27T15:06:53Z",
+  "generatedAt": "2026-11-28T14:13:06Z",
   "schemaVersion": 1,
   "summary": {
     "adultRejectedCount": 378,

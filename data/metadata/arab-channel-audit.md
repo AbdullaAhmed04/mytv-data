@@ -1,6 +1,6 @@
 # MYTV Arab channel audit
 
-Generated: `2026-11-27T15:06:53Z`
+Generated: `2026-11-28T14:13:06Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
@@ -794,7 +794,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 
 - `CANDIDATE_NOT_APPROVED` — **Al Madina** (`AlMadina.ps`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Al Najah News** (`AlNajahNews.ps`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Fajer TV 1** (`FajerTV1.ps`); streams: 2, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **Fajer TV 1** (`FajerTV1.ps`); streams: 3, HTTPS: 3, valid: 3
 - `CANDIDATE_NOT_APPROVED` — **Falastini TV** (`FalastiniTV.ps`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Kolalnas TV** (`KolalnasTV.ps`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Ma'an TV** (`MaanTV.ps`); streams: 1, HTTPS: 1, valid: 1
