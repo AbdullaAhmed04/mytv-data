@@ -6063,11 +6063,11 @@
         },
         {
           "channelId": "FajerTV1.ps",
-          "httpsStreamCount": 3,
+          "httpsStreamCount": 2,
           "name": "Fajer TV 1",
-          "rawStreamCount": 3,
+          "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 3
+          "validStreamCount": 2
         },
         {
           "channelId": "FalastiniTV.ps",
@@ -8319,7 +8319,7 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-11-28T14:13:06Z",
+  "generatedAt": "2026-11-29T14:16:40Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
