@@ -24709,6 +24709,44 @@
       "categories": [
         "GENERAL"
       ],
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "description": null,
+      "enabled": true,
+      "id": "MojTV.tr",
+      "languages": [
+        "ara"
+      ],
+      "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
+      "name": "Moj TV",
+      "order": 518,
+      "safety": {
+        "isNsfw": false,
+        "reviewed": true
+      },
+      "streams": [
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 0,
+          "quality": "1080p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://mojhls.wns.live/hls/stream.m3u8",
+          "userAgent": null
+        }
+      ],
+      "upstreamId": "MojTV.tr",
+      "website": "https://mojtv.wns.live/"
+    },
+    {
+      "categories": [
+        "GENERAL"
+      ],
       "country": "Iran",
       "countryCode": "IR",
       "description": null,
@@ -24720,7 +24758,7 @@
       ],
       "logo": "https://i.ibb.co/svrZNZTX/Palestine.png",
       "name": "Palestinetv",
-      "order": 518,
+      "order": 519,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -24758,7 +24796,7 @@
       ],
       "logo": "https://i.imgur.com/hrk7Uce.png",
       "name": "Qaf TV",
-      "order": 519,
+      "order": 520,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -24797,7 +24835,7 @@
       ],
       "logo": "https://i.imgur.com/9Pb8806.png",
       "name": "RASD TV",
-      "order": 520,
+      "order": 521,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -24863,7 +24901,7 @@
       ],
       "logo": "https://i.imgur.com/G8vGrn1.png",
       "name": "RT Arabic",
-      "order": 521,
+      "order": 522,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -24915,7 +24953,7 @@
       ],
       "logo": "https://i.imgur.com/BzDjQeQ.png",
       "name": "Sat 7 Arabic",
-      "order": 522,
+      "order": 523,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -24954,7 +24992,7 @@
       ],
       "logo": "https://i.imgur.com/M0ik0i2.png",
       "name": "Sat 7 Kids",
-      "order": 523,
+      "order": 524,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -24993,7 +25031,7 @@
       ],
       "logo": "https://i.imgur.com/udSzfHD.png",
       "name": "Tele Tchad",
-      "order": 524,
+      "order": 525,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -25032,7 +25070,7 @@
       ],
       "logo": "https://i.imgur.com/dEfI2M9.png",
       "name": "TRT Arabi",
-      "order": 525,
+      "order": 526,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -25075,7 +25113,7 @@
       ],
       "logo": "https://i.imgur.com/iBBpBx4.png",
       "name": "Turkmenistan",
-      "order": 526,
+      "order": 527,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -25128,7 +25166,7 @@
       ],
       "logo": "https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",
       "name": "Vilayet TV",
-      "order": 527,
+      "order": 528,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -25177,7 +25215,7 @@
     "SD",
     "TN"
   ],
-  "generatedAt": "2026-11-29T14:16:40Z",
+  "generatedAt": "2026-11-30T16:56:53Z",
   "schemaVersion": 1,
   "version": 10
 }

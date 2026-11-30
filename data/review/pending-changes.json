@@ -12607,6 +12607,54 @@
       "type": "ADD_CHANNEL"
     },
     {
+      "channelId": "MojTV.tr",
+      "detectedAt": "2026-11-30T16:56:53Z",
+      "field": "channel",
+      "id": "chg-4c687387107b9fa19752461d",
+      "new": {
+        "categories": [
+          "GENERAL"
+        ],
+        "country": "Turkiye",
+        "countryCode": "TR",
+        "description": null,
+        "enabled": true,
+        "id": "MojTV.tr",
+        "languages": [
+          "ara"
+        ],
+        "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
+        "name": "Moj TV",
+        "order": 518,
+        "safety": {
+          "isNsfw": false,
+          "reviewed": true
+        },
+        "streams": [
+          {
+            "geo": {
+              "allowedCountries": [],
+              "blockedCountries": [],
+              "isGeoBlocked": false,
+              "label": null
+            },
+            "priority": 0,
+            "quality": "1080p",
+            "referer": null,
+            "source": "iptv-org",
+            "url": "https://mojhls.wns.live/hls/stream.m3u8",
+            "userAgent": null
+          }
+        ],
+        "upstreamId": "MojTV.tr",
+        "website": "https://mojtv.wns.live/"
+      },
+      "old": null,
+      "requiresApproval": true,
+      "status": "PENDING",
+      "type": "ADD_CHANNEL"
+    },
+    {
       "channelId": "MonsterJam.us",
       "detectedAt": "2026-11-29T14:16:40Z",
       "field": "channel",
@@ -15986,9 +16034,9 @@
     },
     {
       "channelId": "Palestinetv.ir",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-d4001e97c18ca0b42898cbc0",
+      "id": "chg-2bae1fb8250452a524885012",
       "new": {
         "categories": [
           "GENERAL"
@@ -16004,7 +16052,7 @@
         ],
         "logo": "https://i.ibb.co/svrZNZTX/Palestine.png",
         "name": "Palestinetv",
-        "order": 518,
+        "order": 519,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16647,9 +16695,9 @@
     },
     {
       "channelId": "QafTV.tr",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-95b4a7b62c329e4c4f9f90e6",
+      "id": "chg-6314dd310f97012598cdfc7b",
       "new": {
         "categories": [
           "OTHER"
@@ -16664,7 +16712,7 @@
         ],
         "logo": "https://i.imgur.com/hrk7Uce.png",
         "name": "Qaf TV",
-        "order": 519,
+        "order": 520,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16743,9 +16791,9 @@
     },
     {
       "channelId": "RASDTV.eh",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-9987daeae662678ad5e9efcd",
+      "id": "chg-f0a39d86910c573a78c37c1a",
       "new": {
         "categories": [
           "GENERAL"
@@ -16761,7 +16809,7 @@
         ],
         "logo": "https://i.imgur.com/9Pb8806.png",
         "name": "RASD TV",
-        "order": 520,
+        "order": 521,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16884,9 +16932,9 @@
     },
     {
       "channelId": "RTArabic.ru",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-2bbbd751736737d16fb6faa6",
+      "id": "chg-06c1860dcb6e58ffdd154919",
       "new": {
         "categories": [
           "NEWS"
@@ -16901,7 +16949,7 @@
         ],
         "logo": "https://i.imgur.com/G8vGrn1.png",
         "name": "RT Arabic",
-        "order": 521,
+        "order": 522,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18409,9 +18457,9 @@
     },
     {
       "channelId": "Sat7Arabic.cy",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-a43c3b5103254f70713e2360",
+      "id": "chg-2f4a0f043c27c3705b34c18a",
       "new": {
         "categories": [
           "OTHER"
@@ -18426,7 +18474,7 @@
         ],
         "logo": "https://i.imgur.com/BzDjQeQ.png",
         "name": "Sat 7 Arabic",
-        "order": 522,
+        "order": 523,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18457,9 +18505,9 @@
     },
     {
       "channelId": "Sat7Kids.cy",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-82f885224292ffd92fd74a15",
+      "id": "chg-026a4db5e42b6571040b44fc",
       "new": {
         "categories": [
           "KIDS",
@@ -18475,7 +18523,7 @@
         ],
         "logo": "https://i.imgur.com/M0ik0i2.png",
         "name": "Sat 7 Kids",
-        "order": 523,
+        "order": 524,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20156,9 +20204,9 @@
     },
     {
       "channelId": "TRTArabi.tr",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-0d0b4bb3433d6bb7ceca961e",
+      "id": "chg-80cbbb1898a3d692fe6407e0",
       "new": {
         "categories": [
           "NEWS"
@@ -20174,7 +20222,7 @@
         ],
         "logo": "https://i.imgur.com/dEfI2M9.png",
         "name": "TRT Arabi",
-        "order": 525,
+        "order": 526,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20728,9 +20776,9 @@
     },
     {
       "channelId": "TeleTchad.td",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-85a5843630e4cde1be8a7314",
+      "id": "chg-48f5d8e28283c9680984dfa8",
       "new": {
         "categories": [
           "GENERAL"
@@ -20746,7 +20794,7 @@
         ],
         "logo": "https://i.imgur.com/udSzfHD.png",
         "name": "Tele Tchad",
-        "order": 524,
+        "order": 525,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21233,9 +21281,9 @@
     },
     {
       "channelId": "Turkmenistan.tm",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-18a41fc49fa7fb616689734e",
+      "id": "chg-3c1c5122c77bf90c171065b1",
       "new": {
         "categories": [
           "GENERAL"
@@ -21255,7 +21303,7 @@
         ],
         "logo": "https://i.imgur.com/iBBpBx4.png",
         "name": "Turkmenistan",
-        "order": 526,
+        "order": 527,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21687,9 +21735,9 @@
     },
     {
       "channelId": "VilayetTV.az",
-      "detectedAt": "2026-11-29T14:16:40Z",
+      "detectedAt": "2026-11-30T16:56:53Z",
       "field": "channel",
-      "id": "chg-ce17190d2b226db37d52baff",
+      "id": "chg-8ef227c6b9cead03a9297945",
       "new": {
         "categories": [
           "GENERAL"
@@ -21705,7 +21753,7 @@
         ],
         "logo": "https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",
         "name": "Vilayet TV",
-        "order": 527,
+        "order": 528,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23310,12 +23358,12 @@
       "type": "ADD_CHANNEL"
     }
   ],
-  "generatedAt": "2026-11-29T14:16:40Z",
+  "generatedAt": "2026-11-30T16:56:53Z",
   "schemaVersion": 1,
   "summary": {
     "adultRejectedCount": 378,
     "byType": {
-      "ADD_CHANNEL": 348,
+      "ADD_CHANNEL": 349,
       "CHANGE_GEO": 27,
       "CHANGE_LANGUAGES": 1,
       "CHANGE_STREAMS": 21,
@@ -23324,6 +23372,6 @@
       "UPSTREAM_MISSING": 5
     },
     "safetyQuarantinedCount": 0,
-    "totalPending": 403
+    "totalPending": 404
   }
 }
