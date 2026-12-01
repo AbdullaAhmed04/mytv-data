@@ -4481,7 +4481,7 @@
     {
       "approvedCurrentChannels": 15,
       "candidateChannels": 16,
-      "channelsWithAnyStream": 16,
+      "channelsWithAnyStream": 17,
       "channelsWithHttpsStream": 16,
       "channelsWithValidStream": 16,
       "country": "قطر",
@@ -4607,6 +4607,14 @@
           "name": "beIN Sports Premium 3",
           "rawStreamCount": 0,
           "reason": "DMCA",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 1",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
         {
@@ -4829,14 +4837,6 @@
           "channelId": "beINSports.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 1",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5071,12 +5071,12 @@
         "APPROVED": 15,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 14,
-        "HTTP_ONLY": 0,
+        "HTTP_ONLY": 1,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 57,
+        "NO_STREAMS": 56,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -6063,11 +6063,11 @@
         },
         {
           "channelId": "FajerTV1.ps",
-          "httpsStreamCount": 2,
+          "httpsStreamCount": 1,
           "name": "Fajer TV 1",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 2
+          "validStreamCount": 1
         },
         {
           "channelId": "FalastiniTV.ps",
@@ -8319,14 +8319,14 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-11-30T16:56:53Z",
+  "generatedAt": "2026-12-01T23:54:14Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 294,
-    "channelsWithAnyStream": 332,
+    "channelsWithAnyStream": 333,
     "channelsWithHttpsStream": 296,
     "channelsWithValidStream": 296,
     "excludedBeforeCandidate": 816,
@@ -8336,12 +8336,12 @@
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 145,
       "DMCA": 15,
-      "HTTP_ONLY": 35,
+      "HTTP_ONLY": 36,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 762,
+      "NO_STREAMS": 761,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
