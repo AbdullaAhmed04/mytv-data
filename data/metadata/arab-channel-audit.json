@@ -1324,15 +1324,23 @@
     },
     {
       "approvedCurrentChannels": 12,
-      "candidateChannels": 14,
-      "channelsWithAnyStream": 17,
-      "channelsWithHttpsStream": 14,
-      "channelsWithValidStream": 14,
+      "candidateChannels": 15,
+      "channelsWithAnyStream": 18,
+      "channelsWithHttpsStream": 15,
+      "channelsWithValidStream": 15,
       "country": "مصر",
       "countryCode": "EG",
-      "excludedBeforeCandidate": 103,
+      "excludedBeforeCandidate": 102,
       "hiddenDetailsCount": 0,
       "items": [
+        {
+          "channelId": "AlfathSonnahTV.eg",
+          "httpsStreamCount": 1,
+          "name": "Alfath Sonnah TV",
+          "rawStreamCount": 1,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
         {
           "channelId": "HyaTV.eg",
           "httpsStreamCount": 1,
@@ -1513,14 +1521,6 @@
           "channelId": "AlfathAtfalTV.eg",
           "httpsStreamCount": 0,
           "name": "Alfath Atfal TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlfathSonnahTV.eg",
-          "httpsStreamCount": 0,
-          "name": "Alfath Sonnah TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -2177,14 +2177,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 12,
-        "CANDIDATE_NOT_APPROVED": 2,
+        "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
         "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 100,
+        "NO_STREAMS": 99,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8319,29 +8319,29 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-04T05:58:04Z",
+  "generatedAt": "2026-12-05T14:23:33Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
-    "candidateChannels": 294,
-    "channelsWithAnyStream": 333,
-    "channelsWithHttpsStream": 296,
-    "channelsWithValidStream": 296,
-    "excludedBeforeCandidate": 816,
+    "candidateChannels": 295,
+    "channelsWithAnyStream": 334,
+    "channelsWithHttpsStream": 297,
+    "channelsWithValidStream": 297,
+    "excludedBeforeCandidate": 815,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
-      "CANDIDATE_NOT_APPROVED": 145,
+      "CANDIDATE_NOT_APPROVED": 146,
       "DMCA": 15,
       "HTTP_ONLY": 36,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 761,
+      "NO_STREAMS": 760,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2

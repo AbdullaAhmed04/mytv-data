@@ -1,8 +1,8 @@
 {
   "adultRejectedCount": 378,
-  "candidateChannels": 531,
-  "checkedAt": "2026-12-04T05:58:04Z",
-  "pendingChanges": 409,
+  "candidateChannels": 532,
+  "checkedAt": "2026-12-05T14:23:33Z",
+  "pendingChanges": 410,
   "policyRejectedCount": 396,
   "safetyQuarantinedCount": 0,
   "schemaVersion": 1,
@@ -17,10 +17,10 @@
   "status": "SUCCESS",
   "upstreamCounts": {
     "blocklist": 776,
-    "channels": 32002,
+    "channels": 32004,
     "countries": 250,
-    "feeds": 45601,
-    "logos": 35843,
-    "streams": 19110
+    "feeds": 45609,
+    "logos": 35845,
+    "streams": 19188
   }
 }
