@@ -6402,7 +6402,7 @@
     {
       "approvedCurrentChannels": 2,
       "candidateChannels": 5,
-      "channelsWithAnyStream": 7,
+      "channelsWithAnyStream": 10,
       "channelsWithHttpsStream": 5,
       "channelsWithValidStream": 5,
       "country": "الجزائر",
@@ -6438,6 +6438,30 @@
           "channelId": "AmouYazidTV.dz",
           "httpsStreamCount": 0,
           "name": "Amou Yazid TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "EchoroukTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Echorouk TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "ElBiladTV.dz",
+          "httpsStreamCount": 0,
+          "name": "El Bilad TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "EnnaharTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Ennahar TV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -6539,25 +6563,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "EchoroukTV.dz",
-          "httpsStreamCount": 0,
-          "name": "Echorouk TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "ElAdjwaaTV.dz",
           "httpsStreamCount": 0,
           "name": "El Adjwaa TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ElBiladTV.dz",
-          "httpsStreamCount": 0,
-          "name": "El Bilad TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6614,14 +6622,6 @@
           "channelId": "EliktisadiaElOulaTV.dz",
           "httpsStreamCount": 0,
           "name": "Eliktisadia El Oula TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "EnnaharTV.dz",
-          "httpsStreamCount": 0,
-          "name": "Ennahar TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6776,12 +6776,12 @@
         "APPROVED": 2,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 2,
+        "HTTP_ONLY": 5,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 40,
+        "NO_STREAMS": 37,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -7585,19 +7585,27 @@
     },
     {
       "approvedCurrentChannels": 0,
-      "candidateChannels": 4,
-      "channelsWithAnyStream": 7,
-      "channelsWithHttpsStream": 4,
-      "channelsWithValidStream": 4,
+      "candidateChannels": 5,
+      "channelsWithAnyStream": 8,
+      "channelsWithHttpsStream": 5,
+      "channelsWithValidStream": 5,
       "country": "الصومال",
       "countryCode": "SO",
-      "excludedBeforeCandidate": 21,
+      "excludedBeforeCandidate": 20,
       "hiddenDetailsCount": 0,
       "items": [
         {
           "channelId": "ArlaadiTV.so",
           "httpsStreamCount": 1,
           "name": "Arlaadi TV",
+          "rawStreamCount": 1,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
+        {
+          "channelId": "JubbalandTV.so",
+          "httpsStreamCount": 1,
+          "name": "Jubbaland TV",
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
@@ -7715,14 +7723,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "JubbalandTV.so",
-          "httpsStreamCount": 0,
-          "name": "Jubbaland TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "KGSTV.so",
           "httpsStreamCount": 0,
           "name": "KGS TV",
@@ -7798,14 +7798,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 0,
-        "CANDIDATE_NOT_APPROVED": 4,
+        "CANDIDATE_NOT_APPROVED": 5,
         "DMCA": 0,
         "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 18,
+        "NO_STREAMS": 17,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8319,29 +8319,29 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-05T14:23:33Z",
+  "generatedAt": "2026-12-06T14:26:01Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
-    "candidateChannels": 295,
-    "channelsWithAnyStream": 334,
-    "channelsWithHttpsStream": 297,
-    "channelsWithValidStream": 297,
-    "excludedBeforeCandidate": 815,
+    "candidateChannels": 296,
+    "channelsWithAnyStream": 338,
+    "channelsWithHttpsStream": 298,
+    "channelsWithValidStream": 298,
+    "excludedBeforeCandidate": 814,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
-      "CANDIDATE_NOT_APPROVED": 146,
+      "CANDIDATE_NOT_APPROVED": 147,
       "DMCA": 15,
-      "HTTP_ONLY": 36,
+      "HTTP_ONLY": 39,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 760,
+      "NO_STREAMS": 756,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
