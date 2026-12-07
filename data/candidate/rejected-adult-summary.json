@@ -1,6 +1,6 @@
 {
-  "adultRejectedCount": 378,
-  "generatedAt": "2026-12-06T14:26:01Z",
+  "adultRejectedCount": 379,
+  "generatedAt": "2026-12-07T17:01:26Z",
   "items": [
     {
       "channelId": "21Sextury.us",
@@ -964,6 +964,10 @@
     },
     {
       "channelId": "NetXXL.si",
+      "reason": "IPTV-org is_nsfw=true"
+    },
+    {
+      "channelId": "NicaPlus.ni",
       "reason": "IPTV-org is_nsfw=true"
     },
     {
