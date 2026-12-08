@@ -4481,7 +4481,7 @@
     {
       "approvedCurrentChannels": 15,
       "candidateChannels": 16,
-      "channelsWithAnyStream": 17,
+      "channelsWithAnyStream": 20,
       "channelsWithHttpsStream": 16,
       "channelsWithValidStream": 16,
       "country": "قطر",
@@ -4613,6 +4613,30 @@
           "channelId": "beINSports1.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports 1",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsEnglish1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports English 1",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsEnglish2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports English 2",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsEnglish3.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports English 3",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -4954,30 +4978,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "beINSportsEnglish1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports English 1",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsEnglish2.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports English 2",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsEnglish3.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports English 3",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "beINSportsMax1.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports Max 1",
@@ -5071,12 +5071,12 @@
         "APPROVED": 15,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 14,
-        "HTTP_ONLY": 1,
+        "HTTP_ONLY": 4,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 56,
+        "NO_STREAMS": 53,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -6402,7 +6402,7 @@
     {
       "approvedCurrentChannels": 2,
       "candidateChannels": 5,
-      "channelsWithAnyStream": 10,
+      "channelsWithAnyStream": 9,
       "channelsWithHttpsStream": 5,
       "channelsWithValidStream": 5,
       "country": "الجزائر",
@@ -6462,14 +6462,6 @@
           "channelId": "EnnaharTV.dz",
           "httpsStreamCount": 0,
           "name": "Ennahar TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TV4.dz",
-          "httpsStreamCount": 0,
-          "name": "TV4",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -6715,6 +6707,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "TV4.dz",
+          "httpsStreamCount": 0,
+          "name": "TV4",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "TV5.dz",
           "httpsStreamCount": 0,
           "name": "TV5",
@@ -6776,12 +6776,12 @@
         "APPROVED": 2,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 5,
+        "HTTP_ONLY": 4,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 37,
+        "NO_STREAMS": 38,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8319,14 +8319,14 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-07T17:01:26Z",
+  "generatedAt": "2026-12-08T16:44:55Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 296,
-    "channelsWithAnyStream": 338,
+    "channelsWithAnyStream": 340,
     "channelsWithHttpsStream": 298,
     "channelsWithValidStream": 298,
     "excludedBeforeCandidate": 814,
@@ -8336,12 +8336,12 @@
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 147,
       "DMCA": 15,
-      "HTTP_ONLY": 39,
+      "HTTP_ONLY": 41,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 756,
+      "NO_STREAMS": 754,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2

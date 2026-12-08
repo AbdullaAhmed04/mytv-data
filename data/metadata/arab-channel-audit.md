@@ -1,6 +1,6 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-07T17:01:26Z`
+Generated: `2026-12-08T16:44:55Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
@@ -22,12 +22,12 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | العراق | 141 | 59 | 56 | 56 | 55 | 2 | 86 | 0 | 0 | 3 | 82 | 0 | 1 |
 | الإمارات | 141 | 42 | 37 | 37 | 37 | 20 | 104 | 1 | 0 | 5 | 97 | 1 | 0 |
 | الكويت | 26 | 11 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 0 | 15 | 0 | 0 |
-| قطر | 87 | 17 | 16 | 16 | 16 | 15 | 71 | 0 | 0 | 1 | 56 | 14 | 0 |
+| قطر | 87 | 20 | 16 | 16 | 16 | 15 | 71 | 0 | 0 | 4 | 53 | 14 | 0 |
 | الأردن | 62 | 19 | 13 | 13 | 13 | 11 | 49 | 0 | 0 | 6 | 43 | 0 | 0 |
 | لبنان | 49 | 31 | 27 | 27 | 27 | 14 | 22 | 0 | 0 | 4 | 18 | 0 | 0 |
 | سوريا | 30 | 10 | 8 | 8 | 8 | 8 | 22 | 0 | 0 | 2 | 20 | 0 | 0 |
 | فلسطين | 42 | 21 | 18 | 18 | 18 | 0 | 24 | 0 | 0 | 3 | 21 | 0 | 0 |
-| الجزائر | 47 | 10 | 5 | 5 | 5 | 2 | 42 | 0 | 0 | 5 | 37 | 0 | 0 |
+| الجزائر | 47 | 9 | 5 | 5 | 5 | 2 | 42 | 0 | 0 | 4 | 38 | 0 | 0 |
 | البحرين | 6 | 5 | 5 | 5 | 5 | 5 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | جزر القمر | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 0 | 0 |
 | جيبوتي | 8 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 8 | 0 | 0 |
@@ -616,6 +616,9 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `DMCA` — **beIN Sports Premium 2** (`beINSportsPremium2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `DMCA` — **beIN Sports Premium 3** (`beINSportsPremium3.qa`); streams: 0, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **beIN Sports 1** (`beINSports1.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports English 1** (`beINSportsEnglish1.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports English 2** (`beINSportsEnglish2.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports English 3** (`beINSportsEnglish3.qa`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al Rassoul** (`AlRassoul.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alkass Eight** (`AlkassEight.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alkass Eleven** (`AlkassEleven.qa`); streams: 0, HTTPS: 0, valid: 0
@@ -658,9 +661,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **beIN Sports AFC 2** (`beINSportsAFC2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports AFC 3** (`beINSportsAFC3.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports en Espanol** (`beINSportsenEspanol.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports English 1** (`beINSportsEnglish1.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports English 2** (`beINSportsEnglish2.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports English 3** (`beINSportsEnglish3.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports Max 1** (`beINSportsMax1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports Max 2** (`beINSportsMax2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports NBA** (`beINSportsNBA.qa`); streams: 0, HTTPS: 0, valid: 0
@@ -844,7 +844,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `HTTP_ONLY` — **Echorouk TV** (`EchoroukTV.dz`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **El Bilad TV** (`ElBiladTV.dz`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Ennahar TV** (`EnnaharTV.dz`); streams: 1, HTTPS: 0, valid: 0
-- `HTTP_ONLY` — **TV4** (`TV4.dz`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **4Kids TV** (`4KidsTV.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al Anis TV** (`AlAnisTV.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alaqaria TV** (`AlaqariaTV.dz`); streams: 0, HTTPS: 0, valid: 0
@@ -875,6 +874,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Sport Plus HD** (`SportPlusHD.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV1** (`TV1.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV3** (`TV3.dz`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **TV4** (`TV4.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV5** (`TV5.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV6** (`TV6.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV7** (`TV7.dz`); streams: 0, HTTPS: 0, valid: 0
