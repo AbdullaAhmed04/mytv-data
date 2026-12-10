@@ -24113,10 +24113,10 @@
             "label": null
           },
           "priority": 7,
-          "quality": "720p",
+          "quality": "576p",
           "referer": null,
           "source": "iptv-org",
-          "url": "https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8",
+          "url": "https://cdn-7.pishow.tv/live/431/master.m3u8",
           "userAgent": null
         }
       ],
@@ -25487,7 +25487,7 @@
     "SD",
     "TN"
   ],
-  "generatedAt": "2026-12-09T18:58:39Z",
+  "generatedAt": "2026-12-10T20:54:10Z",
   "schemaVersion": 1,
   "version": 10
 }

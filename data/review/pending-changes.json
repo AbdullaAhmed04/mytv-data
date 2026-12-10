@@ -7420,9 +7420,9 @@
     },
     {
       "channelId": "DW.de",
-      "detectedAt": "2026-12-08T16:44:55Z",
+      "detectedAt": "2026-12-10T20:54:10Z",
       "field": "channel",
-      "id": "chg-ddcde94e856463ba2f2b1918",
+      "id": "chg-3e7df8b43751937e271d89e0",
       "new": {
         "categories": [
           "NEWS"
@@ -7553,10 +7553,10 @@
               "label": null
             },
             "priority": 7,
-            "quality": "720p",
+            "quality": "576p",
             "referer": null,
             "source": "iptv-org",
-            "url": "https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8",
+            "url": "https://cdn-7.pishow.tv/live/431/master.m3u8",
             "userAgent": null
           }
         ],
@@ -23690,7 +23690,7 @@
       "type": "ADD_CHANNEL"
     }
   ],
-  "generatedAt": "2026-12-09T18:58:39Z",
+  "generatedAt": "2026-12-10T20:54:10Z",
   "schemaVersion": 1,
   "summary": {
     "adultRejectedCount": 379,
