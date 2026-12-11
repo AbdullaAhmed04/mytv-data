@@ -2193,10 +2193,10 @@
     },
     {
       "approvedCurrentChannels": 2,
-      "candidateChannels": 55,
-      "channelsWithAnyStream": 59,
-      "channelsWithHttpsStream": 56,
-      "channelsWithValidStream": 56,
+      "candidateChannels": 54,
+      "channelsWithAnyStream": 58,
+      "channelsWithHttpsStream": 55,
+      "channelsWithValidStream": 55,
       "country": "العراق",
       "countryCode": "IQ",
       "excludedBeforeCandidate": 86,
@@ -2407,14 +2407,6 @@
           "httpsStreamCount": 1,
           "name": "I News",
           "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
-          "channelId": "ImamHusseinTV1.iq",
-          "httpsStreamCount": 1,
-          "name": "Imam Hussein TV 1",
-          "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -3318,7 +3310,7 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 2,
-        "CANDIDATE_NOT_APPROVED": 53,
+        "CANDIDATE_NOT_APPROVED": 52,
         "DMCA": 0,
         "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
@@ -3330,7 +3322,7 @@
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 1
       },
-      "upstreamChannels": 141
+      "upstreamChannels": 140
     },
     {
       "approvedCurrentChannels": 20,
@@ -6402,7 +6394,7 @@
     {
       "approvedCurrentChannels": 2,
       "candidateChannels": 5,
-      "channelsWithAnyStream": 9,
+      "channelsWithAnyStream": 10,
       "channelsWithHttpsStream": 5,
       "channelsWithValidStream": 5,
       "country": "الجزائر",
@@ -6438,6 +6430,14 @@
           "channelId": "AmouYazidTV.dz",
           "httpsStreamCount": 0,
           "name": "Amou Yazid TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "EchoroukNews.dz",
+          "httpsStreamCount": 0,
+          "name": "Echorouk News",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -6542,14 +6542,6 @@
           "channelId": "DzairTubeTV.dz",
           "httpsStreamCount": 0,
           "name": "Dzair Tube TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "EchoroukNews.dz",
-          "httpsStreamCount": 0,
-          "name": "Echorouk News",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6776,12 +6768,12 @@
         "APPROVED": 2,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 4,
+        "HTTP_ONLY": 5,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 38,
+        "NO_STREAMS": 37,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -7814,15 +7806,23 @@
     },
     {
       "approvedCurrentChannels": 0,
-      "candidateChannels": 2,
-      "channelsWithAnyStream": 3,
-      "channelsWithHttpsStream": 2,
-      "channelsWithValidStream": 2,
+      "candidateChannels": 3,
+      "channelsWithAnyStream": 4,
+      "channelsWithHttpsStream": 3,
+      "channelsWithValidStream": 3,
       "country": "السودان",
       "countryCode": "SD",
-      "excludedBeforeCandidate": 29,
+      "excludedBeforeCandidate": 28,
       "hiddenDetailsCount": 0,
       "items": [
+        {
+          "channelId": "AlzargaTV.sd",
+          "httpsStreamCount": 1,
+          "name": "Alzarga TV",
+          "rawStreamCount": 1,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
         {
           "channelId": "DabangaTV.sd",
           "httpsStreamCount": 1,
@@ -7891,14 +7891,6 @@
           "channelId": "AlistijabahTV.sd",
           "httpsStreamCount": 0,
           "name": "Alistijabah TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlzargaTV.sd",
-          "httpsStreamCount": 0,
-          "name": "Alzarga TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -8075,14 +8067,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 0,
-        "CANDIDATE_NOT_APPROVED": 2,
+        "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
         "HTTP_ONLY": 1,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 28,
+        "NO_STREAMS": 27,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8319,33 +8311,33 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-10T20:54:10Z",
+  "generatedAt": "2026-12-11T21:58:36Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 296,
-    "channelsWithAnyStream": 340,
+    "channelsWithAnyStream": 341,
     "channelsWithHttpsStream": 298,
     "channelsWithValidStream": 298,
-    "excludedBeforeCandidate": 814,
+    "excludedBeforeCandidate": 813,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 147,
       "DMCA": 15,
-      "HTTP_ONLY": 41,
+      "HTTP_ONLY": 42,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 754,
+      "NO_STREAMS": 752,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
     },
-    "upstreamChannels": 1110
+    "upstreamChannels": 1109
   }
 }
