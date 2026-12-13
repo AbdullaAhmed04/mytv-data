@@ -192,7 +192,7 @@
     {
       "approvedCurrentChannels": 29,
       "candidateChannels": 56,
-      "channelsWithAnyStream": 57,
+      "channelsWithAnyStream": 58,
       "channelsWithHttpsStream": 56,
       "channelsWithValidStream": 56,
       "country": "السعودية",
@@ -415,6 +415,14 @@
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
+        },
+        {
+          "channelId": "MBCMax.sa",
+          "httpsStreamCount": 0,
+          "name": "MBC Max",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
         },
         {
           "channelId": "RotanaFMKSA.sa",
@@ -1025,14 +1033,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MBCMax.sa",
-          "httpsStreamCount": 0,
-          "name": "MBC Max",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "OyounAlWatanTV.sa",
           "httpsStreamCount": 0,
           "name": "Oyoun Al-Watan TV",
@@ -1310,12 +1310,12 @@
         "APPROVED": 29,
         "CANDIDATE_NOT_APPROVED": 27,
         "DMCA": 0,
-        "HTTP_ONLY": 0,
+        "HTTP_ONLY": 1,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 1,
-        "NO_STREAMS": 110,
+        "NO_STREAMS": 109,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -3327,7 +3327,7 @@
     {
       "approvedCurrentChannels": 20,
       "candidateChannels": 37,
-      "channelsWithAnyStream": 42,
+      "channelsWithAnyStream": 44,
       "channelsWithHttpsStream": 37,
       "channelsWithValidStream": 37,
       "country": "الإمارات",
@@ -3491,6 +3491,22 @@
           "channelId": "DubaiTVInternational.ae",
           "httpsStreamCount": 0,
           "name": "Dubai TV International",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "Fatafeat.ae",
+          "httpsStreamCount": 0,
+          "name": "Fatafeat",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBC3.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC 3",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -3848,14 +3864,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "Fatafeat.ae",
-          "httpsStreamCount": 0,
-          "name": "Fatafeat",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "FoxArabia.ae",
           "httpsStreamCount": 0,
           "name": "Fox Arabia",
@@ -3899,14 +3907,6 @@
           "channelId": "MBC2.ae",
           "httpsStreamCount": 0,
           "name": "MBC 2",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MBC3.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC 3",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4301,12 +4301,12 @@
         "APPROVED": 20,
         "CANDIDATE_NOT_APPROVED": 17,
         "DMCA": 1,
-        "HTTP_ONLY": 5,
+        "HTTP_ONLY": 7,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 97,
+        "NO_STREAMS": 95,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -4473,7 +4473,7 @@
     {
       "approvedCurrentChannels": 15,
       "candidateChannels": 16,
-      "channelsWithAnyStream": 20,
+      "channelsWithAnyStream": 21,
       "channelsWithHttpsStream": 16,
       "channelsWithValidStream": 16,
       "country": "قطر",
@@ -4599,6 +4599,14 @@
           "name": "beIN Sports Premium 3",
           "rawStreamCount": 0,
           "reason": "DMCA",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
         {
@@ -4850,14 +4858,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "beINSports.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "beINSports2.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports 2",
@@ -5063,12 +5063,12 @@
         "APPROVED": 15,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 14,
-        "HTTP_ONLY": 4,
+        "HTTP_ONLY": 5,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 53,
+        "NO_STREAMS": 52,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -6394,7 +6394,7 @@
     {
       "approvedCurrentChannels": 2,
       "candidateChannels": 5,
-      "channelsWithAnyStream": 10,
+      "channelsWithAnyStream": 13,
       "channelsWithHttpsStream": 5,
       "channelsWithValidStream": 5,
       "country": "الجزائر",
@@ -6427,9 +6427,25 @@
           "validStreamCount": 1
         },
         {
+          "channelId": "4KidsTV.dz",
+          "httpsStreamCount": 0,
+          "name": "4Kids TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "AmouYazidTV.dz",
           "httpsStreamCount": 0,
           "name": "Amou Yazid TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "BahiaTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Bahia TV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -6467,11 +6483,11 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "4KidsTV.dz",
+          "channelId": "OneTV.dz",
           "httpsStreamCount": 0,
-          "name": "4Kids TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
+          "name": "One TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
         {
@@ -6502,14 +6518,6 @@
           "channelId": "AuresTV.dz",
           "httpsStreamCount": 0,
           "name": "Aures TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "BahiaTV.dz",
-          "httpsStreamCount": 0,
-          "name": "Bahia TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6643,14 +6651,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "OneTV.dz",
-          "httpsStreamCount": 0,
-          "name": "One TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "SahraTV.dz",
           "httpsStreamCount": 0,
           "name": "Sahra TV",
@@ -6768,12 +6768,12 @@
         "APPROVED": 2,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 5,
+        "HTTP_ONLY": 8,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 37,
+        "NO_STREAMS": 34,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8311,14 +8311,14 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-12T20:44:59Z",
+  "generatedAt": "2026-12-13T19:56:55Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 296,
-    "channelsWithAnyStream": 341,
+    "channelsWithAnyStream": 348,
     "channelsWithHttpsStream": 298,
     "channelsWithValidStream": 298,
     "excludedBeforeCandidate": 813,
@@ -8328,12 +8328,12 @@
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 147,
       "DMCA": 15,
-      "HTTP_ONLY": 42,
+      "HTTP_ONLY": 49,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 752,
+      "NO_STREAMS": 745,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
