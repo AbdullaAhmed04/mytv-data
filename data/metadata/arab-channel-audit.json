@@ -3327,7 +3327,7 @@
     {
       "approvedCurrentChannels": 20,
       "candidateChannels": 37,
-      "channelsWithAnyStream": 44,
+      "channelsWithAnyStream": 48,
       "channelsWithHttpsStream": 37,
       "channelsWithValidStream": 37,
       "country": "الإمارات",
@@ -3512,9 +3512,41 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "MBCPlusPower.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC+ Power",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBCPlusVariety.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC+ Variety",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "NickJrArabia.ae",
+          "httpsStreamCount": 0,
+          "name": "Nick Jr. Arabia",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "NickelodeonArabia.ae",
           "httpsStreamCount": 0,
           "name": "Nickelodeon Arabia",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "NicktoonsArabia.ae",
+          "httpsStreamCount": 0,
+          "name": "Nicktoons Arabia",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -3912,22 +3944,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MBCPlusPower.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC+ Power",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MBCPlusVariety.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC+ Variety",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "MediaOffice.ae",
           "httpsStreamCount": 0,
           "name": "Media Office",
@@ -3963,22 +3979,6 @@
           "channelId": "NationalGeographicAbuDhabi.ae",
           "httpsStreamCount": 0,
           "name": "National Geographic Abu Dhabi",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "NickJrArabia.ae",
-          "httpsStreamCount": 0,
-          "name": "Nick Jr. Arabia",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "NicktoonsArabia.ae",
-          "httpsStreamCount": 0,
-          "name": "Nicktoons Arabia",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4301,12 +4301,12 @@
         "APPROVED": 20,
         "CANDIDATE_NOT_APPROVED": 17,
         "DMCA": 1,
-        "HTTP_ONLY": 7,
+        "HTTP_ONLY": 11,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 95,
+        "NO_STREAMS": 91,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -4473,7 +4473,7 @@
     {
       "approvedCurrentChannels": 15,
       "candidateChannels": 16,
-      "channelsWithAnyStream": 21,
+      "channelsWithAnyStream": 40,
       "channelsWithHttpsStream": 16,
       "channelsWithValidStream": 16,
       "country": "قطر",
@@ -4602,6 +4602,78 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "Baraem.qa",
+          "httpsStreamCount": 0,
+          "name": "Baraem",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINDrama1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Drama 1",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINGourmet.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Gourmet",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies1Premiere.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 1 Premiere",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies2Action.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 2 Action",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies3Drama.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 3 Drama",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies4Family.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 4 Family",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSeries1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Series 1",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSeries2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Series 2",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "beINSports.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports",
@@ -4613,6 +4685,70 @@
           "channelId": "beINSports1.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports 1",
+          "rawStreamCount": 2,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 2",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports3.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 3",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports4.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 4",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports5.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 5",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports6.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 6",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports7.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 7",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports8.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 8",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports9.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 9",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -4626,17 +4762,33 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "beINSportsEnglish2.qa",
+          "channelId": "beINSportsNews.qa",
           "httpsStreamCount": 0,
-          "name": "beIN Sports English 2",
+          "name": "beIN Sports News",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
         {
-          "channelId": "beINSportsEnglish3.qa",
+          "channelId": "beINSportsXtra1.qa",
           "httpsStreamCount": 0,
-          "name": "beIN Sports English 3",
+          "name": "beIN Sports Xtra 1",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 2",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "JeemTV.qa",
+          "httpsStreamCount": 0,
+          "name": "JeemTV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -4754,14 +4906,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "Baraem.qa",
-          "httpsStreamCount": 0,
-          "name": "Baraem",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "BeJunior.qa",
           "httpsStreamCount": 0,
           "name": "Be Junior",
@@ -4794,137 +4938,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "beINDrama1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Drama 1",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINGourmet.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Gourmet",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies1Premiere.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 1 Premiere",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies2Action.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 2 Action",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies3Drama.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 3 Drama",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies4Family.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 4 Family",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSeries1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Series 1",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSeries2.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Series 2",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports2.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 2",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports3.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 3",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports4.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 4",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "beINSports4KHDR.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports 4K HDR",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports5.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 5",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports6.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 6",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports7.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 7",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports8.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 8",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports9.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 9",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4970,6 +4986,22 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "beINSportsEnglish2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports English 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsEnglish3.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports English 3",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "beINSportsMax1.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports Max 1",
@@ -4994,41 +5026,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "beINSportsNews.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports News",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 1",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra2.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 2",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "DohatAlquranTV.qa",
           "httpsStreamCount": 0,
           "name": "Dohat Alquran TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "JeemTV.qa",
-          "httpsStreamCount": 0,
-          "name": "JeemTV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5063,12 +5063,12 @@
         "APPROVED": 15,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 14,
-        "HTTP_ONLY": 5,
+        "HTTP_ONLY": 24,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 52,
+        "NO_STREAMS": 33,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8311,14 +8311,14 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-13T19:56:55Z",
+  "generatedAt": "2026-12-14T22:42:20Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 296,
-    "channelsWithAnyStream": 348,
+    "channelsWithAnyStream": 371,
     "channelsWithHttpsStream": 298,
     "channelsWithValidStream": 298,
     "excludedBeforeCandidate": 813,
@@ -8328,12 +8328,12 @@
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 147,
       "DMCA": 15,
-      "HTTP_ONLY": 49,
+      "HTTP_ONLY": 72,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 745,
+      "NO_STREAMS": 722,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2

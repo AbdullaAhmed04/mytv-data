@@ -1,6 +1,6 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-13T19:56:55Z`
+Generated: `2026-12-14T22:42:20Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
@@ -20,9 +20,9 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | السعودية | 167 | 58 | 56 | 56 | 56 | 29 | 111 | 0 | 0 | 1 | 109 | 0 | 0 |
 | مصر | 117 | 18 | 15 | 15 | 15 | 12 | 102 | 0 | 0 | 3 | 99 | 0 | 0 |
 | العراق | 140 | 58 | 55 | 55 | 54 | 2 | 86 | 0 | 0 | 3 | 82 | 0 | 1 |
-| الإمارات | 141 | 44 | 37 | 37 | 37 | 20 | 104 | 1 | 0 | 7 | 95 | 1 | 0 |
+| الإمارات | 141 | 48 | 37 | 37 | 37 | 20 | 104 | 1 | 0 | 11 | 91 | 1 | 0 |
 | الكويت | 26 | 11 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 0 | 15 | 0 | 0 |
-| قطر | 87 | 21 | 16 | 16 | 16 | 15 | 71 | 0 | 0 | 5 | 52 | 14 | 0 |
+| قطر | 87 | 40 | 16 | 16 | 16 | 15 | 71 | 0 | 0 | 24 | 33 | 14 | 0 |
 | الأردن | 62 | 19 | 13 | 13 | 13 | 11 | 49 | 0 | 0 | 6 | 43 | 0 | 0 |
 | لبنان | 49 | 31 | 27 | 27 | 27 | 14 | 22 | 0 | 0 | 4 | 18 | 0 | 0 |
 | سوريا | 30 | 10 | 8 | 8 | 8 | 8 | 22 | 0 | 0 | 2 | 20 | 0 | 0 |
@@ -479,7 +479,11 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `HTTP_ONLY` — **Dubai TV International** (`DubaiTVInternational.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Fatafeat** (`Fatafeat.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **MBC 3** (`MBC3.ae`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **MBC+ Power** (`MBCPlusPower.ae`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **MBC+ Variety** (`MBCPlusVariety.ae`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **Nick Jr. Arabia** (`NickJrArabia.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Nickelodeon Arabia** (`NickelodeonArabia.ae`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **Nicktoons Arabia** (`NicktoonsArabia.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **OSN Movies Action** (`OSNMoviesAction.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Star World Middle East** (`StarWorldMiddleEast.ae`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **3eesh Al Aan TV** (`3eeshAlAanTV.ae`); streams: 0, HTTPS: 0, valid: 0
@@ -529,15 +533,11 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Just Vogue TV** (`JustVogueTV.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Majid** (`Majid.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **MBC 2** (`MBC2.ae`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **MBC+ Power** (`MBCPlusPower.ae`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **MBC+ Variety** (`MBCPlusVariety.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Media Office** (`MediaOffice.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Music Now** (`MusicNow.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Narayana TV** (`NarayanaTV.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Nat Geo Kids Abu Dhabi** (`NatGeoKidsAbuDhabi.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **National Geographic Abu Dhabi** (`NationalGeographicAbuDhabi.ae`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Nick Jr. Arabia** (`NickJrArabia.ae`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Nicktoons Arabia** (`NicktoonsArabia.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Nojoum TV** (`NojoumTV.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Noor Dubai** (`NoorDubai.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **NTV** (`NTV.ae`); streams: 0, HTTPS: 0, valid: 0
@@ -614,11 +614,30 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `DMCA` — **beIN Sports Premium 1** (`beINSportsPremium1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `DMCA` — **beIN Sports Premium 2** (`beINSportsPremium2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `DMCA` — **beIN Sports Premium 3** (`beINSportsPremium3.qa`); streams: 0, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **Baraem** (`Baraem.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Drama 1** (`beINDrama1.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Gourmet** (`beINGourmet.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Movies 1 Premiere** (`beINMovies1Premiere.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Movies 2 Action** (`beINMovies2Action.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Movies 3 Drama** (`beINMovies3Drama.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Movies 4 Family** (`beINMovies4Family.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Series 1** (`beINSeries1.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Series 2** (`beINSeries2.qa`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **beIN Sports** (`beINSports.qa`); streams: 1, HTTPS: 0, valid: 0
-- `HTTP_ONLY` — **beIN Sports 1** (`beINSports1.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 1** (`beINSports1.qa`); streams: 2, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 2** (`beINSports2.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 3** (`beINSports3.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 4** (`beINSports4.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 5** (`beINSports5.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 6** (`beINSports6.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 7** (`beINSports7.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 8** (`beINSports8.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports 9** (`beINSports9.qa`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **beIN Sports English 1** (`beINSportsEnglish1.qa`); streams: 1, HTTPS: 0, valid: 0
-- `HTTP_ONLY` — **beIN Sports English 2** (`beINSportsEnglish2.qa`); streams: 1, HTTPS: 0, valid: 0
-- `HTTP_ONLY` — **beIN Sports English 3** (`beINSportsEnglish3.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports News** (`beINSportsNews.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports Xtra 1** (`beINSportsXtra1.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **beIN Sports Xtra 2** (`beINSportsXtra2.qa`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **JeemTV** (`JeemTV.qa`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al Rassoul** (`AlRassoul.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alkass Eight** (`AlkassEight.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alkass Eleven** (`AlkassEleven.qa`); streams: 0, HTTPS: 0, valid: 0
@@ -633,41 +652,22 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Alkass Ten** (`AlkassTen.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alkass Three** (`AlkassThree.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alkass Two** (`AlkassTwo.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Baraem** (`Baraem.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Be Junior** (`BeJunior.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN 4K** (`beIN4K.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Box Office 1** (`beINBoxOffice1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Box Office 2** (`beINBoxOffice2.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Drama 1** (`beINDrama1.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Gourmet** (`beINGourmet.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Movies 1 Premiere** (`beINMovies1Premiere.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Movies 2 Action** (`beINMovies2Action.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Movies 3 Drama** (`beINMovies3Drama.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Movies 4 Family** (`beINMovies4Family.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Series 1** (`beINSeries1.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Series 2** (`beINSeries2.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 2** (`beINSports2.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 3** (`beINSports3.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 4** (`beINSports4.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports 4K HDR** (`beINSports4KHDR.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 5** (`beINSports5.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 6** (`beINSports6.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 7** (`beINSports7.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 8** (`beINSports8.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports 9** (`beINSports9.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports AFC** (`beINSportsAFC.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports AFC 1** (`beINSportsAFC1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports AFC 2** (`beINSportsAFC2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports AFC 3** (`beINSportsAFC3.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports en Espanol** (`beINSportsenEspanol.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports English 2** (`beINSportsEnglish2.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports English 3** (`beINSportsEnglish3.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports Max 1** (`beINSportsMax1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports Max 2** (`beINSportsMax2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports NBA** (`beINSportsNBA.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports News** (`beINSportsNews.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports Xtra 1** (`beINSportsXtra1.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **beIN Sports Xtra 2** (`beINSportsXtra2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Dohat Alquran TV** (`DohatAlquranTV.qa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **JeemTV** (`JeemTV.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Qatar Today 1** (`QatarToday1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Qatar Today 2** (`QatarToday2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Sama Alkhaleej TV** (`SamaAlkhaleejTV.qa`); streams: 0, HTTPS: 0, valid: 0
