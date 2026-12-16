@@ -59,9 +59,9 @@
     },
     {
       "channelId": "30AGeorgiaHollywoodReview.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-24a9668d04c7bb0d835605aa",
+      "id": "chg-fbc2fb9dac5c0a46639d9079",
       "new": {
         "categories": [
           "NEWS",
@@ -77,7 +77,7 @@
         ],
         "logo": "https://images.axios.com/JiG3RuYBwpU_WZFeU6HHjt03FAU=/111x0:1191x1080/320x320/2023/11/09/1699558891265.jpg",
         "name": "30A Georgia Hollywood Review",
-        "order": 296,
+        "order": 298,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -108,9 +108,9 @@
     },
     {
       "channelId": "30AGolfKingdom.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9af502b6e244802641020463",
+      "id": "chg-ffed1ce8a3ffa65030d4ad0e",
       "new": {
         "categories": [
           "SPORTS"
@@ -125,7 +125,7 @@
         ],
         "logo": "https://i.imgur.com/Lv53nh4.png",
         "name": "30A Golf Kingdom",
-        "order": 297,
+        "order": 299,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -156,9 +156,9 @@
     },
     {
       "channelId": "30ALionelNation.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-3bd7c3b953f43fe94c682a7f",
+      "id": "chg-f4a9763170b37d9fb184aad8",
       "new": {
         "categories": [
           "NEWS"
@@ -173,7 +173,7 @@
         ],
         "logo": "https://m.media-amazon.com/images/I/71dgsQwVcNL.png",
         "name": "30A Lionel Nation",
-        "order": 298,
+        "order": 300,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -204,9 +204,9 @@
     },
     {
       "channelId": "30ALoomeredTV.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-bb56cf94a3afbc2d2c58773e",
+      "id": "chg-31754e9011bd2d5e35d3e822",
       "new": {
         "categories": [
           "NEWS",
@@ -222,7 +222,7 @@
         ],
         "logo": "https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801",
         "name": "30A Loomered TV",
-        "order": 299,
+        "order": 301,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -385,9 +385,9 @@
     },
     {
       "channelId": "ABCNewsLive1.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6797b51a49a4f8d0aff4f597",
+      "id": "chg-a0ee48bee71ea30722790a38",
       "new": {
         "categories": [
           "NEWS"
@@ -402,7 +402,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 1",
-        "order": 301,
+        "order": 303,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -447,9 +447,9 @@
     },
     {
       "channelId": "ABCNewsLive10.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-af193129bb728314974da8a0",
+      "id": "chg-b54762ee7fc5cd450d484605",
       "new": {
         "categories": [
           "NEWS"
@@ -464,7 +464,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 10",
-        "order": 302,
+        "order": 304,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -509,9 +509,9 @@
     },
     {
       "channelId": "ABCNewsLive2.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-388c5f15b7f515a04e8d5f8a",
+      "id": "chg-6a8227e709f0536a1464afb4",
       "new": {
         "categories": [
           "NEWS"
@@ -526,7 +526,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 2",
-        "order": 303,
+        "order": 305,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -571,9 +571,9 @@
     },
     {
       "channelId": "ABCNewsLive3.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-f877097ce9a2e7a6ebdbeac1",
+      "id": "chg-dced3a39ad9c99c676677f47",
       "new": {
         "categories": [
           "NEWS"
@@ -588,7 +588,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 3",
-        "order": 304,
+        "order": 306,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -633,9 +633,9 @@
     },
     {
       "channelId": "ABCNewsLive4.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-e0bdcadd9ab4cfe36a89e9a1",
+      "id": "chg-241871ecb066be002b365364",
       "new": {
         "categories": [
           "NEWS"
@@ -650,7 +650,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 4",
-        "order": 305,
+        "order": 307,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -695,9 +695,9 @@
     },
     {
       "channelId": "ABCNewsLive5.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-02564959b244c3448f125f29",
+      "id": "chg-499663eed19db8d1e1a6a0fb",
       "new": {
         "categories": [
           "NEWS"
@@ -712,7 +712,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 5",
-        "order": 306,
+        "order": 308,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -757,9 +757,9 @@
     },
     {
       "channelId": "ABCNewsLive6.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9bf42f5dbe76720a66bf0f59",
+      "id": "chg-762ad66562f478d6addcee4f",
       "new": {
         "categories": [
           "NEWS"
@@ -774,7 +774,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 6",
-        "order": 307,
+        "order": 309,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -819,9 +819,9 @@
     },
     {
       "channelId": "ABCNewsLive7.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-63a03b561d13f8511ad0391c",
+      "id": "chg-534027425bbbef96883a25a6",
       "new": {
         "categories": [
           "NEWS"
@@ -836,7 +836,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 7",
-        "order": 308,
+        "order": 310,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -881,9 +881,9 @@
     },
     {
       "channelId": "ABCNewsLive8.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ec8b8fd3e8387053fb514cc6",
+      "id": "chg-bceb4ce91032bc3dc911156f",
       "new": {
         "categories": [
           "NEWS"
@@ -898,7 +898,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 8",
-        "order": 309,
+        "order": 311,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -943,9 +943,9 @@
     },
     {
       "channelId": "ABCNewsLive9.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b6128d502d756ed9d8ea73a6",
+      "id": "chg-7ae868faefb633fc5a3f226e",
       "new": {
         "categories": [
           "NEWS"
@@ -960,7 +960,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "name": "ABC News Live 9",
-        "order": 310,
+        "order": 312,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -1053,9 +1053,9 @@
     },
     {
       "channelId": "ACCDigitalNetwork.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-58201b4a713d557675dfe8b7",
+      "id": "chg-9773bf1986e8fd39e954f55d",
       "new": {
         "categories": [
           "SPORTS"
@@ -1070,7 +1070,7 @@
         ],
         "logo": "https://i.imgur.com/V6Kaqha.png",
         "name": "ACC Digital Network",
-        "order": 311,
+        "order": 313,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -1143,9 +1143,9 @@
     },
     {
       "channelId": "ACLCornholeTV.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8950a8bd10ca1a4f5e928822",
+      "id": "chg-3fa32c90a5423349ec76bdcb",
       "new": {
         "categories": [
           "SPORTS"
@@ -1160,7 +1160,7 @@
         ],
         "logo": "https://i.imgur.com/lBIq2ZD.png",
         "name": "ACL Cornhole TV",
-        "order": 312,
+        "order": 314,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -1191,9 +1191,9 @@
     },
     {
       "channelId": "ATVSat.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7f154572450b3a3adbc88564",
+      "id": "chg-8d2155ebf274ec994678b21d",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -1208,7 +1208,7 @@
         ],
         "logo": "https://i.imgur.com/pwM5txv.png",
         "name": "ATVSat",
-        "order": 330,
+        "order": 332,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -1480,9 +1480,9 @@
     },
     {
       "channelId": "AfghanistanInternational.uk",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-4358e7c9db83036377ef5b2b",
+      "id": "chg-7c7801da06f9a409d91a7e56",
       "new": {
         "categories": [
           "NEWS"
@@ -1499,7 +1499,7 @@
         ],
         "logo": "https://i.imgur.com/r8MmFRX.png",
         "name": "Afghanistan International",
-        "order": 313,
+        "order": 315,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -1700,9 +1700,9 @@
     },
     {
       "channelId": "AlFadyTV.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-68503cf4947ba5d7fe388bca",
+      "id": "chg-b11c5d93311401a31233f674",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -1717,7 +1717,7 @@
         ],
         "logo": "https://i.imgur.com/7L0l0iY.png",
         "name": "Al-Fady TV",
-        "order": 316,
+        "order": 318,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -1797,9 +1797,9 @@
     },
     {
       "channelId": "AlHayatTV.us",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-1bf5cbdb0ef029fc8586f660",
+      "id": "chg-bfa1c3682fc2b355cc758956",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -1814,7 +1814,7 @@
         ],
         "logo": "https://i.imgur.com/M8ZuzeB.png",
         "name": "Al Hayat TV",
-        "order": 314,
+        "order": 316,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -1991,9 +1991,9 @@
     },
     {
       "channelId": "AlIttihadTV.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-32db6f7ef431735e4cf96b8d",
+      "id": "chg-77b8b6f45fc022b4bb17612f",
       "new": {
         "categories": [
           "GENERAL"
@@ -2008,7 +2008,7 @@
         ],
         "logo": "https://i.imgur.com/QMUjPXx.png",
         "name": "Al Ittihad TV",
-        "order": 206,
+        "order": 208,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -2039,9 +2039,9 @@
     },
     {
       "channelId": "AlJadeed.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-1213c15307339c73503b8801",
+      "id": "chg-212af892affabc1d5c86b682",
       "new": {
         "categories": [
           "GENERAL"
@@ -2056,7 +2056,7 @@
         ],
         "logo": "https://i.imgur.com/CfxR8o3.png",
         "name": "Al Jadeed",
-        "order": 207,
+        "order": 209,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -2510,9 +2510,9 @@
     },
     {
       "channelId": "AlMadina.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-eebc4fb3df23be8d98de9182",
+      "id": "chg-49f9cedd3023b9896666d1d6",
       "new": {
         "categories": [
           "OTHER"
@@ -2527,7 +2527,7 @@
         ],
         "logo": "https://i.imgur.com/NVOeM3P.png",
         "name": "Al Madina",
-        "order": 240,
+        "order": 242,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -2558,9 +2558,9 @@
     },
     {
       "channelId": "AlManar.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-600a16a620d0977f0d1231b5",
+      "id": "chg-9a0098ca637e06c3e4c438e8",
       "new": {
         "categories": [
           "NEWS"
@@ -2575,7 +2575,7 @@
         ],
         "logo": "https://i.imgur.com/sOQLV7L.png",
         "name": "Al-Manar",
-        "order": 210,
+        "order": 212,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -2679,9 +2679,9 @@
     },
     {
       "channelId": "AlNajahNews.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-f55373c36dfceb5a276c8665",
+      "id": "chg-208a86a04b54206edd204785",
       "new": {
         "categories": [
           "NEWS"
@@ -2696,7 +2696,7 @@
         ],
         "logo": "https://i.imgur.com/c2bwn4G.png",
         "name": "Al Najah News",
-        "order": 241,
+        "order": 243,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -2752,9 +2752,9 @@
     },
     {
       "channelId": "AlRafidainTV.tr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-518066ac40e0109c4e6b6dfa",
+      "id": "chg-725c9c447e80b689aeb86059",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -2769,7 +2769,7 @@
         ],
         "logo": "https://i.imgur.com/rjXDCN5.png",
         "name": "Al-Rafidain TV",
-        "order": 501,
+        "order": 504,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3123,9 +3123,9 @@
     },
     {
       "channelId": "AlWilayah.ir",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-72a301facc96e8f8141c5fb4",
+      "id": "chg-b1f617b2f21ab4f8cb7c1a1e",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3140,7 +3140,7 @@
         ],
         "logo": "https://i.imgur.com/OI1HQv5.png",
         "name": "Al Wilayah",
-        "order": 500,
+        "order": 503,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3474,9 +3474,9 @@
     },
     {
       "channelId": "AlhaqeqaAldawlia.jo",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-70b417d85a942a7ee7742c12",
+      "id": "chg-bc07e8e049d6d6f8ac5ecca4",
       "new": {
         "categories": [
           "NEWS"
@@ -3491,7 +3491,7 @@
         ],
         "logo": null,
         "name": "Alhaqeqa Aldawlia",
-        "order": 192,
+        "order": 194,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3522,9 +3522,9 @@
     },
     {
       "channelId": "AlkalemaTV.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-3d85a7c593151e023d23f917",
+      "id": "chg-4581fa424d3262a0dac7d8fd",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3539,7 +3539,7 @@
         ],
         "logo": "https://i.imgur.com/dtXLXiI.jpg",
         "name": "Alkalema TV",
-        "order": 317,
+        "order": 319,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3570,9 +3570,9 @@
     },
     {
       "channelId": "AlkarmaTVAustralia.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-80add96fc1d3136090113603",
+      "id": "chg-153140aadbe332a113614e78",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3587,7 +3587,7 @@
         ],
         "logo": "https://i.imgur.com/90ykspa.png",
         "name": "Alkarma TV Australia",
-        "order": 318,
+        "order": 320,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3632,9 +3632,9 @@
     },
     {
       "channelId": "AlkarmaTVFamily.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-28818cc2c85679b3ee5517d6",
+      "id": "chg-2e38428bd74c594096288830",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3649,7 +3649,7 @@
         ],
         "logo": "https://i.imgur.com/yUEuQA2.png",
         "name": "Alkarma TV Family",
-        "order": 319,
+        "order": 321,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3680,9 +3680,9 @@
     },
     {
       "channelId": "AlkarmaTVMiddleEast.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-fe625badf0caced1cac7d7cd",
+      "id": "chg-4b9751ed81cb181b8edf2497",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3697,7 +3697,7 @@
         ],
         "logo": "https://i.imgur.com/6OmNw5A.png",
         "name": "Alkarma TV Middle East",
-        "order": 320,
+        "order": 322,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3728,9 +3728,9 @@
     },
     {
       "channelId": "AlkarmaTVNorthAmericaCanada.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-069e5328bef36d477f2113fc",
+      "id": "chg-34099ef66d6ac0a37dfdc858",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3745,7 +3745,7 @@
         ],
         "logo": "https://i.imgur.com/pnm60bq.png",
         "name": "Alkarma TV North America & Canada",
-        "order": 321,
+        "order": 323,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3776,9 +3776,9 @@
     },
     {
       "channelId": "AlkarmaTVPraise.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-682b020b7cc63d168c07c264",
+      "id": "chg-e54d19c6072538ec794b258b",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3793,7 +3793,7 @@
         ],
         "logo": "https://i.imgur.com/bJLKkou.png",
         "name": "Alkarma TV Praise",
-        "order": 322,
+        "order": 324,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3824,9 +3824,9 @@
     },
     {
       "channelId": "AlkarmaTVTalmazaDiscipleship.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2004380a7116ff5b744635eb",
+      "id": "chg-11ad41c08777c2bab83df655",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3841,7 +3841,7 @@
         ],
         "logo": "https://i.imgur.com/t2ZkRbr.png",
         "name": "Alkarma TV Talmaza Discipleship",
-        "order": 323,
+        "order": 325,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3872,9 +3872,9 @@
     },
     {
       "channelId": "AlkarmaTVYouthEnglish.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c3e6f485ed5ddbcf327aa77a",
+      "id": "chg-886a7ea2de845001c4ea2b1f",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3889,7 +3889,7 @@
         ],
         "logo": "https://i.imgur.com/kpuO8m7.png",
         "name": "Alkarma TV Youth & English",
-        "order": 324,
+        "order": 326,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -3968,9 +3968,9 @@
     },
     {
       "channelId": "AlmagdTVMiddleEast.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-90a84a7d319fd4960039498d",
+      "id": "chg-1a9c5d04cd07c718b7f8683c",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -3986,7 +3986,7 @@
         ],
         "logo": "https://i.imgur.com/3pUik3b.png",
         "name": "Almagd TV Middle East",
-        "order": 325,
+        "order": 327,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4017,9 +4017,9 @@
     },
     {
       "channelId": "AlmagdTVNorthAmerica.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-57ba98b44f6b1a7ca49deb20",
+      "id": "chg-7e898337dd402feac48457b8",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -4035,7 +4035,7 @@
         ],
         "logo": "https://i.imgur.com/3pUik3b.png",
         "name": "Almagd TV North America",
-        "order": 326,
+        "order": 328,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4066,9 +4066,9 @@
     },
     {
       "channelId": "AlmahriahTV.tr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c0d931571cd6d4fbcddd43c8",
+      "id": "chg-776e1258041d01102881fbbb",
       "new": {
         "categories": [
           "NEWS"
@@ -4083,7 +4083,7 @@
         ],
         "logo": "https://i.imgur.com/GgEeTNr.png",
         "name": "Almahriah TV",
-        "order": 502,
+        "order": 505,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4210,9 +4210,9 @@
     },
     {
       "channelId": "AlzargaTV.sd",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ddb37fa85c2d211fb38b3b75",
+      "id": "chg-5148a44717b864bcfa7d25b7",
       "new": {
         "categories": [
           "NEWS"
@@ -4227,7 +4227,7 @@
         ],
         "logo": "https://i.imgur.com/aMxID9Q.png",
         "name": "Alzarga TV",
-        "order": 289,
+        "order": 291,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4258,9 +4258,9 @@
     },
     {
       "channelId": "AmericanNinjaWarrior.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c9b3eb5df041158d0552a696",
+      "id": "chg-01e6bfcbabedeceba16daba6",
       "new": {
         "categories": [
           "SPORTS"
@@ -4275,7 +4275,7 @@
         ],
         "logo": "https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png",
         "name": "American Ninja Warrior",
-        "order": 329,
+        "order": 331,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4334,9 +4334,9 @@
     },
     {
       "channelId": "AmericasVoice.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-144d9ab9f801ff69d60d942a",
+      "id": "chg-d35b3bb97bf5de396f7d8af8",
       "new": {
         "categories": [
           "NEWS"
@@ -4352,7 +4352,7 @@
         ],
         "logo": null,
         "name": "America's Voice",
-        "order": 327,
+        "order": 329,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4383,9 +4383,9 @@
     },
     {
       "channelId": "AmericasVoiceNews.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-220247f0fe511354d99e9d24",
+      "id": "chg-70d78688a54ac6ab152071a2",
       "new": {
         "categories": [
           "NEWS"
@@ -4400,7 +4400,7 @@
         ],
         "logo": "https://i.imgur.com/C4w0eYC.png",
         "name": "America's Voice News",
-        "order": 328,
+        "order": 330,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4527,9 +4527,9 @@
     },
     {
       "channelId": "ArlaadiTV.so",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-74db136b18b72d7b06160bbe",
+      "id": "chg-e51e3ac3924e53a75173b9d3",
       "new": {
         "categories": [
           "GENERAL"
@@ -4544,7 +4544,7 @@
         ],
         "logo": "https://i.imgur.com/2tlFMXF.png",
         "name": "Arlaadi TV",
-        "order": 284,
+        "order": 286,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4672,9 +4672,9 @@
     },
     {
       "channelId": "AsilTV.ir",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-191c5951993a2481ce2379e3",
+      "id": "chg-a4e0349ba821c2072df9cbd8",
       "new": {
         "categories": [
           "OTHER"
@@ -4689,7 +4689,7 @@
         ],
         "logo": "https://i.imgur.com/gROQqFD.png",
         "name": "Asil TV",
-        "order": 503,
+        "order": 506,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -4720,9 +4720,9 @@
     },
     {
       "channelId": "AssiratTV.ir",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-63ba27aacfb01ca9e3f0013a",
+      "id": "chg-dc1b6cb52bd8e482def66fad",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -4737,7 +4737,7 @@
         ],
         "logo": "https://i.imgur.com/ps4Gtj0.png",
         "name": "Assirat TV",
-        "order": 504,
+        "order": 507,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5053,9 +5053,9 @@
     },
     {
       "channelId": "BEKNews.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-673a1aa9c52f8c18771b6bdb",
+      "id": "chg-690c6426a3661cc537dc0a82",
       "new": {
         "categories": [
           "NEWS"
@@ -5070,7 +5070,7 @@
         ],
         "logo": "https://i.imgur.com/m80uxdz.png",
         "name": "BEK News",
-        "order": 336,
+        "order": 339,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5101,9 +5101,9 @@
     },
     {
       "channelId": "BEKSports.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-688901253ffe9c532af7455b",
+      "id": "chg-ad39e7aab1306976fa50f757",
       "new": {
         "categories": [
           "SPORTS"
@@ -5118,7 +5118,7 @@
         ],
         "logo": "https://i.imgur.com/1l3t5jd.png",
         "name": "BEK Sports",
-        "order": 337,
+        "order": 340,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5149,9 +5149,9 @@
     },
     {
       "channelId": "BXInform.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2312a265d1c6fbdc54fa0130",
+      "id": "chg-4da1ac0b6e9cb1c35efe48f7",
       "new": {
         "categories": [
           "NEWS",
@@ -5167,7 +5167,7 @@
         ],
         "logo": "https://i.imgur.com/PF71rdZ.png",
         "name": "BX Inform",
-        "order": 342,
+        "order": 345,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5198,9 +5198,9 @@
     },
     {
       "channelId": "BabyFirst.us",
-      "detectedAt": "2026-12-13T19:56:55Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9dbb98f1773c7c937bf4198c",
+      "id": "chg-fe915deda881a9aa81050506",
       "new": {
         "categories": [
           "KIDS"
@@ -5229,7 +5229,7 @@
         ],
         "logo": "https://static.wikia.nocookie.net/babyfirsttv/images/5/56/BabyFirst_Logo_2019.png/revision/latest?cb=20260612182539",
         "name": "BabyFirst",
-        "order": 331,
+        "order": 333,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5252,6 +5252,76 @@
         ],
         "upstreamId": "BabyFirst.us",
         "website": "https://www.babyfirsttv.com/"
+      },
+      "old": null,
+      "requiresApproval": true,
+      "status": "PENDING",
+      "type": "ADD_CHANNEL"
+    },
+    {
+      "channelId": "BabyTV.uk",
+      "detectedAt": "2026-12-16T01:13:23Z",
+      "field": "channel",
+      "id": "chg-a924c628647b03ec302d40a3",
+      "new": {
+        "categories": [
+          "KIDS"
+        ],
+        "country": "المملكة المتحدة",
+        "countryCode": "UK",
+        "description": null,
+        "enabled": true,
+        "id": "BabyTV.uk",
+        "languages": [
+          "ara",
+          "eng",
+          "fra",
+          "heb",
+          "ita",
+          "pol",
+          "por",
+          "spa",
+          "tur"
+        ],
+        "logo": "https://i.imgur.com/4BDJ5FT.png",
+        "name": "BabyTV",
+        "order": 334,
+        "safety": {
+          "isNsfw": false,
+          "reviewed": true
+        },
+        "streams": [
+          {
+            "geo": {
+              "allowedCountries": [],
+              "blockedCountries": [],
+              "isGeoBlocked": false,
+              "label": null
+            },
+            "priority": 0,
+            "quality": "1080p",
+            "referer": null,
+            "source": "iptv-org",
+            "url": "https://cdnbarinas.tvzamora.com/babytv/index.m3u8",
+            "userAgent": null
+          },
+          {
+            "geo": {
+              "allowedCountries": [],
+              "blockedCountries": [],
+              "isGeoBlocked": false,
+              "label": null
+            },
+            "priority": 1,
+            "quality": null,
+            "referer": null,
+            "source": "iptv-org",
+            "url": "https://saran-live.ercdn.net/babytv/index.m3u8",
+            "userAgent": null
+          }
+        ],
+        "upstreamId": "BabyTV.uk",
+        "website": null
       },
       "old": null,
       "requiresApproval": true,
@@ -5433,9 +5503,9 @@
     },
     {
       "channelId": "BellatorMMA.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-553b57918da4743da0fba3ac",
+      "id": "chg-d9ab00520de2410c8b872357",
       "new": {
         "categories": [
           "SPORTS"
@@ -5450,7 +5520,7 @@
         ],
         "logo": "https://i.imgur.com/VBKoLHk.png",
         "name": "Bellator MMA",
-        "order": 338,
+        "order": 341,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5506,9 +5576,9 @@
     },
     {
       "channelId": "BlazeLive.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2301b48024ddac897c8a03ff",
+      "id": "chg-a000386ca7c882a9a97b4d42",
       "new": {
         "categories": [
           "NEWS"
@@ -5523,7 +5593,7 @@
         ],
         "logo": "https://i.imgur.com/GwxneSQ.png",
         "name": "Blaze Live",
-        "order": 340,
+        "order": 343,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5554,9 +5624,9 @@
     },
     {
       "channelId": "BotflixNewsNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6b0b663d03ba46ae2fdaa386",
+      "id": "chg-f4fbd107c26a357de1ebab53",
       "new": {
         "categories": [
           "NEWS"
@@ -5571,7 +5641,7 @@
         ],
         "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
         "name": "Botflix News Network",
-        "order": 341,
+        "order": 344,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5746,9 +5816,9 @@
     },
     {
       "channelId": "CBSNewsBaltimore.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-35485be4dbc0572856e928b9",
+      "id": "chg-8dcecaca424860decbe32499",
       "new": {
         "categories": [
           "NEWS"
@@ -5763,7 +5833,7 @@
         ],
         "logo": "https://i.imgur.com/jy3UfCe.png",
         "name": "CBS News Baltimore",
-        "order": 344,
+        "order": 347,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5808,9 +5878,9 @@
     },
     {
       "channelId": "CBSNewsBayArea.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8ed561a5b591ca54697276d5",
+      "id": "chg-52325b6597d80ad145a9b961",
       "new": {
         "categories": [
           "NEWS"
@@ -5825,7 +5895,7 @@
         ],
         "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512",
         "name": "CBS News Bay Area",
-        "order": 345,
+        "order": 348,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5870,9 +5940,9 @@
     },
     {
       "channelId": "CBSNewsBoston.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-69522e374727de4c0512da4f",
+      "id": "chg-2e6c43c63cb15a3be76fd619",
       "new": {
         "categories": [
           "NEWS"
@@ -5887,7 +5957,7 @@
         ],
         "logo": "https://i.imgur.com/9un7R3N.png",
         "name": "CBS News Boston",
-        "order": 346,
+        "order": 349,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -5960,9 +6030,9 @@
     },
     {
       "channelId": "CBSNewsChicago.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-981e57b9a65c1c0db21bc4d2",
+      "id": "chg-3da54a8fa20f70ffe4bc98d3",
       "new": {
         "categories": [
           "NEWS"
@@ -5977,7 +6047,7 @@
         ],
         "logo": "https://i.imgur.com/qGbVQir.png",
         "name": "CBS News Chicago",
-        "order": 347,
+        "order": 350,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6036,9 +6106,9 @@
     },
     {
       "channelId": "CBSNewsColorado.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c589ab000cfe6901efca2285",
+      "id": "chg-ce71279a7e9b3969833243ee",
       "new": {
         "categories": [
           "NEWS"
@@ -6053,7 +6123,7 @@
         ],
         "logo": "https://i.imgur.com/2oyYwBw.png",
         "name": "CBS News Colorado",
-        "order": 348,
+        "order": 351,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6098,9 +6168,9 @@
     },
     {
       "channelId": "CBSNewsDetroit.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c4f0494e1c4baff3df0f8663",
+      "id": "chg-4df73522d900c9b69bac21d9",
       "new": {
         "categories": [
           "NEWS"
@@ -6115,7 +6185,7 @@
         ],
         "logo": "https://i.imgur.com/cMels2Y.png",
         "name": "CBS News Detroit",
-        "order": 349,
+        "order": 352,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6174,9 +6244,9 @@
     },
     {
       "channelId": "CBSNewsLosAngeles.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b6a72dec8c55882a3f146221",
+      "id": "chg-8b67f6cb089648f6e6951859",
       "new": {
         "categories": [
           "NEWS"
@@ -6191,7 +6261,7 @@
         ],
         "logo": "https://i.imgur.com/klULxMV.png",
         "name": "CBS News Los Angeles",
-        "order": 350,
+        "order": 353,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6264,9 +6334,9 @@
     },
     {
       "channelId": "CBSNewsMiami.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8ec60097dc58d1fdbe80d645",
+      "id": "chg-66fc5dd0c27d9c7cdf82b79a",
       "new": {
         "categories": [
           "NEWS"
@@ -6281,7 +6351,7 @@
         ],
         "logo": "https://i.imgur.com/DExbVa9.png",
         "name": "CBS News Miami",
-        "order": 351,
+        "order": 354,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6340,9 +6410,9 @@
     },
     {
       "channelId": "CBSNewsMinnesota.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8cf1eb94bfe94b502dc15528",
+      "id": "chg-9de97d5604879c76b234cc61",
       "new": {
         "categories": [
           "NEWS"
@@ -6357,7 +6427,7 @@
         ],
         "logo": "https://i.imgur.com/ubxwfMY.png",
         "name": "CBS News Minnesota",
-        "order": 352,
+        "order": 355,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6402,9 +6472,9 @@
     },
     {
       "channelId": "CBSNewsNewYork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-68b3431bd8188c04769ec5b7",
+      "id": "chg-631315450aaff8f6c55de947",
       "new": {
         "categories": [
           "NEWS"
@@ -6419,7 +6489,7 @@
         ],
         "logo": "https://i.imgur.com/bpc4v0u.png",
         "name": "CBS News New York",
-        "order": 353,
+        "order": 356,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6492,9 +6562,9 @@
     },
     {
       "channelId": "CBSNewsPhilly.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ae1cc650c68bf34396828b25",
+      "id": "chg-0e2588cff44524d0d17b5c13",
       "new": {
         "categories": [
           "NEWS"
@@ -6509,7 +6579,7 @@
         ],
         "logo": "https://i.imgur.com/FmtTbNY.png",
         "name": "CBS News Philly",
-        "order": 354,
+        "order": 357,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6540,9 +6610,9 @@
     },
     {
       "channelId": "CBSNewsPittsburgh.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-d3ae6c3c12b0ce1626c4e038",
+      "id": "chg-9047f43a3c8be0a33ecf24f3",
       "new": {
         "categories": [
           "NEWS"
@@ -6557,7 +6627,7 @@
         ],
         "logo": "https://i.imgur.com/Un9IrUh.png",
         "name": "CBS News Pittsburgh",
-        "order": 355,
+        "order": 358,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6602,9 +6672,9 @@
     },
     {
       "channelId": "CBSNewsSacramento.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-d70382dc298c3db77ad0d79d",
+      "id": "chg-0de6bf5cf9d94aeabb66cb71",
       "new": {
         "categories": [
           "NEWS"
@@ -6619,7 +6689,7 @@
         ],
         "logo": "https://i.imgur.com/0e1kSGX.png",
         "name": "CBS News Sacramento",
-        "order": 356,
+        "order": 359,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6664,9 +6734,9 @@
     },
     {
       "channelId": "CBSSportsGolazoNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-eda1bfe56aebf1422c418625",
+      "id": "chg-9b8bcfaa41fb0dd41bdfdb70",
       "new": {
         "categories": [
           "SPORTS"
@@ -6681,7 +6751,7 @@
         ],
         "logo": "https://i.imgur.com/eMjutHS.png",
         "name": "CBS Sports Golazo Network",
-        "order": 357,
+        "order": 360,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6795,9 +6865,9 @@
     },
     {
       "channelId": "CGTNArabic.cn",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ca721243003d05cc30be52cc",
+      "id": "chg-5b169a564773e619d59a8d62",
       "new": {
         "categories": [
           "NEWS"
@@ -6812,7 +6882,7 @@
         ],
         "logo": "https://i.imgur.com/AkFFrS7.png",
         "name": "CGTN Arabic",
-        "order": 505,
+        "order": 508,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6857,9 +6927,9 @@
     },
     {
       "channelId": "CNA.dz",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2ff3086aa4777d9272a9cb65",
+      "id": "chg-6e9c7faa5ee127a23637dd44",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -6875,7 +6945,7 @@
         ],
         "logo": "https://i.imgur.com/Ki3ySUE.png",
         "name": "CNA",
-        "order": 259,
+        "order": 261,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6920,9 +6990,9 @@
     },
     {
       "channelId": "CNBCUK.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-94ac6de65df0a2c3384da553",
+      "id": "chg-e96f1b0e0bd4f6b3d0cd69f9",
       "new": {
         "categories": [
           "NEWS",
@@ -6938,7 +7008,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",
         "name": "CNBC UK",
-        "order": 360,
+        "order": 363,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -6983,9 +7053,9 @@
     },
     {
       "channelId": "CNN.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c4019e362f10a333d7ce2e3b",
+      "id": "chg-f7bb5c5f31319c908657e1e5",
       "new": {
         "categories": [
           "NEWS"
@@ -7000,7 +7070,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png",
         "name": "CNN",
-        "order": 361,
+        "order": 364,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7059,9 +7129,9 @@
     },
     {
       "channelId": "CNNHeadlines.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-1253b55bb4b944dc8c683218",
+      "id": "chg-d441f97a5e5c96414a7d3ed7",
       "new": {
         "categories": [
           "NEWS"
@@ -7076,7 +7146,7 @@
         ],
         "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
         "name": "CNN Headlines",
-        "order": 362,
+        "order": 365,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7107,9 +7177,9 @@
     },
     {
       "channelId": "CNNInternational.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-52334054c565f9e1cec20fe9",
+      "id": "chg-86490818e6a31ccbb6b8551b",
       "new": {
         "categories": [
           "NEWS"
@@ -7126,7 +7196,7 @@
         ],
         "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
         "name": "CNN International",
-        "order": 363,
+        "order": 366,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7185,9 +7255,9 @@
     },
     {
       "channelId": "CNNOriginals.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-845000ad4906c43c61e1ae4a",
+      "id": "chg-d043abdf6f21d88ca9a5272b",
       "new": {
         "categories": [
           "NEWS"
@@ -7202,7 +7272,7 @@
         ],
         "logo": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
         "name": "CNN Originals",
-        "order": 364,
+        "order": 367,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7283,9 +7353,9 @@
     },
     {
       "channelId": "CharityTV.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-4f4d106da40bd8e9830cec17",
+      "id": "chg-7cfe91349de1ab3c6b2dd172",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -7300,7 +7370,7 @@
         ],
         "logo": "https://i.imgur.com/U9z8WBY.png",
         "name": "Charity TV",
-        "order": 211,
+        "order": 213,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7331,9 +7401,9 @@
     },
     {
       "channelId": "CheddarNews.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b4b7c95941a409bf85b7be73",
+      "id": "chg-58d466d1762af79c40d5ab93",
       "new": {
         "categories": [
           "NEWS"
@@ -7348,7 +7418,7 @@
         ],
         "logo": "https://i.imgur.com/tuP9GW8.png",
         "name": "Cheddar News",
-        "order": 359,
+        "order": 362,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7393,9 +7463,9 @@
     },
     {
       "channelId": "CloseUpChina.cn",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-85e5d0d674602d87782caaf0",
+      "id": "chg-d3741f61fb07dcc0bd4426aa",
       "new": {
         "categories": [
           "DOCUMENTARY",
@@ -7412,7 +7482,7 @@
         ],
         "logo": "https://i.imgur.com/Erol9gj.png",
         "name": "Close-Up China",
-        "order": 506,
+        "order": 509,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7468,9 +7538,9 @@
     },
     {
       "channelId": "DAZNCombat.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-fd0c41b2134331b7ce93adbd",
+      "id": "chg-ec4bb4b1ada368fff567d70d",
       "new": {
         "categories": [
           "SPORTS"
@@ -7485,7 +7555,7 @@
         ],
         "logo": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",
         "name": "DAZN Combat",
-        "order": 365,
+        "order": 368,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7516,9 +7586,9 @@
     },
     {
       "channelId": "DW.de",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b5f757c519e317c6c0f579bf",
+      "id": "chg-483df3b7f6eb061a49f9fe2b",
       "new": {
         "categories": [
           "NEWS"
@@ -7537,7 +7607,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/960px-Deutsche_Welle_symbol_2012.svg.png",
         "name": "DW",
-        "order": 507,
+        "order": 510,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7666,9 +7736,9 @@
     },
     {
       "channelId": "DabangaTV.sd",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-95542ad7e74b7dfd8c36e505",
+      "id": "chg-01eff362208e1bcc843ff848",
       "new": {
         "categories": [
           "NEWS",
@@ -7684,7 +7754,7 @@
         ],
         "logo": "https://i.imgur.com/BH1N6TA.png",
         "name": "Dabanga TV",
-        "order": 290,
+        "order": 292,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7861,9 +7931,9 @@
     },
     {
       "channelId": "DraftKingsNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-683ff8ea3b51100229920e27",
+      "id": "chg-b9f6fe6a863f024504654d81",
       "new": {
         "categories": [
           "SPORTS"
@@ -7878,7 +7948,7 @@
         ],
         "logo": "https://i.imgur.com/SFYhgrt.png",
         "name": "DraftKings Network",
-        "order": 366,
+        "order": 369,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7923,9 +7993,9 @@
     },
     {
       "channelId": "DunyaNewsUK.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-cd884f84a40789bdaa296c7c",
+      "id": "chg-1ce8b3d84c8829570227c697",
       "new": {
         "categories": [
           "NEWS"
@@ -7941,7 +8011,7 @@
         ],
         "logo": "https://i.imgur.com/dtrTfZC.png",
         "name": "Dunya News UK",
-        "order": 367,
+        "order": 370,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -7972,9 +8042,9 @@
     },
     {
       "channelId": "ERiTV1.er",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-4de11b995c1fc3ceb0fa4457",
+      "id": "chg-0d38b0e6105dfde4a2987952",
       "new": {
         "categories": [
           "GENERAL"
@@ -7992,7 +8062,7 @@
         ],
         "logo": "https://i.imgur.com/bTR0Huw.png",
         "name": "ERi-TV 1",
-        "order": 509,
+        "order": 512,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8023,9 +8093,9 @@
     },
     {
       "channelId": "ESPN8TheOcho.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-09944838abfd988919df5255",
+      "id": "chg-eb888faa9ac1626c6bf2afee",
       "new": {
         "categories": [
           "SPORTS"
@@ -8040,7 +8110,7 @@
         ],
         "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
         "name": "ESPN8: The Ocho",
-        "order": 369,
+        "order": 372,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8071,9 +8141,9 @@
     },
     {
       "channelId": "ElsharqTV.tr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-5a02557a2a410ed751f0cc6c",
+      "id": "chg-87683b7be67ecfc7e20b3cc7",
       "new": {
         "categories": [
           "GENERAL"
@@ -8088,7 +8158,7 @@
         ],
         "logo": "https://i.imgur.com/8vmfZb5.png",
         "name": "Elsharq TV",
-        "order": 508,
+        "order": 511,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8119,9 +8189,9 @@
     },
     {
       "channelId": "ElwataniaTV.dz",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7cec93b0778fe4a503d58ec5",
+      "id": "chg-10dbd3ecd92a59f39f5c81bc",
       "new": {
         "categories": [
           "GENERAL"
@@ -8136,7 +8206,7 @@
         ],
         "logo": "https://i.imgur.com/NKR8WFq.png",
         "name": "Elwatania TV",
-        "order": 261,
+        "order": 263,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8167,9 +8237,9 @@
     },
     {
       "channelId": "ElyssaTV.tn",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-79af92fca234a8e4ced2ead9",
+      "id": "chg-af178abb29837ebfce7762e8",
       "new": {
         "categories": [
           "NEWS"
@@ -8184,7 +8254,7 @@
         ],
         "logo": "https://tv.elyssatv.com/logo.png",
         "name": "Elyssa TV",
-        "order": 294,
+        "order": 296,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8263,9 +8333,9 @@
     },
     {
       "channelId": "EntertainmentTonight.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c2397c94e5ed7d5a800ef663",
+      "id": "chg-2d3f1b7f8e7c1331bc1c7e29",
       "new": {
         "categories": [
           "NEWS",
@@ -8281,7 +8351,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Entertainment_Tonight_2021.svg/960px-Entertainment_Tonight_2021.svg.png",
         "name": "Entertainment Tonight",
-        "order": 368,
+        "order": 371,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8326,9 +8396,9 @@
     },
     {
       "channelId": "EurovisionSport.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ac60db907d8cbff8e5ec41bd",
+      "id": "chg-086afe6297b7227c1689161d",
       "new": {
         "categories": [
           "SPORTS"
@@ -8343,7 +8413,7 @@
         ],
         "logo": "https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png",
         "name": "Eurovision Sport",
-        "order": 370,
+        "order": 373,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8374,9 +8444,9 @@
     },
     {
       "channelId": "FIFAPlus.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c0ee9e799fd4f5a53f6b02a8",
+      "id": "chg-18f0cdb506f90dfca8984917",
       "new": {
         "categories": [
           "SPORTS"
@@ -8396,7 +8466,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
         "name": "FIFA+",
-        "order": 371,
+        "order": 374,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8525,9 +8595,9 @@
     },
     {
       "channelId": "FIFAPlusWomen.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ba8a89d9c093098f005f377b",
+      "id": "chg-c7508e0c1d8dc149aac097fe",
       "new": {
         "categories": [
           "SPORTS"
@@ -8542,7 +8612,7 @@
         ],
         "logo": "https://i.ibb.co/LhpwRm8V/GB3800009-F0-20251028-T010335-SQUARE.png",
         "name": "FIFA+ Women",
-        "order": 372,
+        "order": 375,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8573,9 +8643,9 @@
     },
     {
       "channelId": "FITE247.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-f54a1f248db7a821108f95cb",
+      "id": "chg-53b85cbc645e0d3350b0cb11",
       "new": {
         "categories": [
           "SPORTS"
@@ -8590,7 +8660,7 @@
         ],
         "logo": "https://i.imgur.com/ESV6qgH.png",
         "name": "FITE 24/7",
-        "order": 373,
+        "order": 376,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8635,9 +8705,9 @@
     },
     {
       "channelId": "FTFSports.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-300866402962390c13c6aaac",
+      "id": "chg-abf6262e8213712870180b3d",
       "new": {
         "categories": [
           "SPORTS"
@@ -8652,7 +8722,7 @@
         ],
         "logo": "https://i.imgur.com/yvUjOI3.png",
         "name": "FTF Sports",
-        "order": 382,
+        "order": 385,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8711,9 +8781,9 @@
     },
     {
       "channelId": "FajerTV1.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ea900d7b1dcd7f4ac316638e",
+      "id": "chg-09fc73ea7cfde52f7839020b",
       "new": {
         "categories": [
           "GENERAL"
@@ -8728,7 +8798,7 @@
         ],
         "logo": "https://i.imgur.com/1xERxmB.png",
         "name": "Fajer TV 1",
-        "order": 242,
+        "order": 244,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8759,9 +8829,9 @@
     },
     {
       "channelId": "FalastiniTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-1d8c54e2e550ceedd9d5fce1",
+      "id": "chg-52628248947ad0089790ec6f",
       "new": {
         "categories": [
           "MUSIC"
@@ -8776,7 +8846,7 @@
         ],
         "logo": "https://i.imgur.com/6B3Cims.png",
         "name": "Falastini TV",
-        "order": 243,
+        "order": 245,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8855,9 +8925,9 @@
     },
     {
       "channelId": "FloHockey.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7be83001e59b3b976da26b21",
+      "id": "chg-c78ee06a2e4dfb08715204c0",
       "new": {
         "categories": [
           "SPORTS"
@@ -8872,7 +8942,7 @@
         ],
         "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
         "name": "FloHockey",
-        "order": 374,
+        "order": 377,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8903,9 +8973,9 @@
     },
     {
       "channelId": "FoxDeportes.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-45127dbdb21ecb4961abfa44",
+      "id": "chg-d8009f3f276c8200b4088493",
       "new": {
         "categories": [
           "SPORTS"
@@ -8921,7 +8991,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png",
         "name": "Fox Deportes",
-        "order": 376,
+        "order": 379,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -8952,9 +9022,9 @@
     },
     {
       "channelId": "FoxNewsChannel.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-948a0d697001a4052aa35ccb",
+      "id": "chg-0211c4567bcb469f3822b770",
       "new": {
         "categories": [
           "NEWS"
@@ -8969,7 +9039,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
         "name": "Fox News Channel",
-        "order": 377,
+        "order": 380,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9014,9 +9084,9 @@
     },
     {
       "channelId": "FoxNewsRadio.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b05e670aede0ce327eeb2322",
+      "id": "chg-26b4729f2a9e2038c5da267a",
       "new": {
         "categories": [
           "NEWS"
@@ -9031,7 +9101,7 @@
         ],
         "logo": "https://radio.foxnews.com/wp-content/uploads/2017/10/default_logo-150x150.png",
         "name": "Fox News Radio",
-        "order": 378,
+        "order": 381,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9073,9 +9143,9 @@
     },
     {
       "channelId": "France24.fr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-67beb7c9d082451fe74fa12e",
+      "id": "chg-3a77c2fd75a21c7c6d7d0cc9",
       "new": {
         "categories": [
           "NEWS"
@@ -9093,7 +9163,7 @@
         ],
         "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png",
         "name": "France 24",
-        "order": 510,
+        "order": 513,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9222,9 +9292,9 @@
     },
     {
       "channelId": "FreeSpeechTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7dd1730d71b72b2cf99480e3",
+      "id": "chg-06a212ba334a96da838c8b66",
       "new": {
         "categories": [
           "NEWS"
@@ -9239,7 +9309,7 @@
         ],
         "logo": "https://i.imgur.com/Qq6heRq.png",
         "name": "Free Speech TV",
-        "order": 381,
+        "order": 384,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9429,9 +9499,9 @@
     },
     {
       "channelId": "GodStandsKidsClubTV.pk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-4ea1e20b934ed9a335966110",
+      "id": "chg-daeb2a13f5b0f885edad9cef",
       "new": {
         "categories": [
           "KIDS",
@@ -9450,7 +9520,7 @@
         ],
         "logo": "https://i.imgur.com/FxDBbpz.jpeg",
         "name": "God Stands Kids Club TV",
-        "order": 511,
+        "order": 514,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9523,9 +9593,9 @@
     },
     {
       "channelId": "GodStandsTV.pk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c90a3f96899db82596e14588",
+      "id": "chg-585295eb235ad06cd5b7b4cb",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -9546,7 +9616,7 @@
         ],
         "logo": "https://i.imgur.com/EO6cYUI.png",
         "name": "God Stands TV",
-        "order": 512,
+        "order": 515,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9675,9 +9745,9 @@
     },
     {
       "channelId": "GolfChannel.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6b0da065ddfe3e1d61dd6e00",
+      "id": "chg-67b58e45f1b02433aebc107f",
       "new": {
         "categories": [
           "SPORTS"
@@ -9692,7 +9762,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Golf_Channel_logo_2025.svg/960px-Golf_Channel_logo_2025.svg.png",
         "name": "Golf Channel",
-        "order": 387,
+        "order": 390,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9723,9 +9793,9 @@
     },
     {
       "channelId": "HBCUGOSports.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8d5117e565320745a18493bd",
+      "id": "chg-a5f6614b33c3be548ea8fef1",
       "new": {
         "categories": [
           "SPORTS"
@@ -9740,7 +9810,7 @@
         ],
         "logo": "https://i.imgur.com/TY6sx5W.png",
         "name": "HBCU-GO Sports",
-        "order": 389,
+        "order": 392,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9771,9 +9841,9 @@
     },
     {
       "channelId": "HabibTV.ir",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-e08b57cb4a81e756fa331d74",
+      "id": "chg-70979f4bad47bdd6a42c6838",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -9789,7 +9859,7 @@
         ],
         "logo": "https://i.ibb.co/spZRy7mg/habib.png",
         "name": "Habib TV",
-        "order": 513,
+        "order": 516,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9820,9 +9890,9 @@
     },
     {
       "channelId": "HalaLondon.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-40fb38aa7aa3b52d0aebdf27",
+      "id": "chg-3091cb81f3bbff95ae35d051",
       "new": {
         "categories": [
           "GENERAL"
@@ -9838,7 +9908,7 @@
         ],
         "logo": "https://i.imgur.com/bM4VZDH.png",
         "name": "Hala London",
-        "order": 388,
+        "order": 391,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9869,9 +9939,9 @@
     },
     {
       "channelId": "HalaTV.il",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-35798acd9d751ccf45fcc542",
+      "id": "chg-57833ccc0c7db8b146957c28",
       "new": {
         "categories": [
           "GENERAL"
@@ -9886,7 +9956,7 @@
         ],
         "logo": "https://i.imgur.com/028M4Ew.png",
         "name": "Hala TV",
-        "order": 514,
+        "order": 517,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -9917,9 +9987,9 @@
     },
     {
       "channelId": "HollyWire.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-df2193b8a0b6ae52378cdb6a",
+      "id": "chg-6b36d116876f256878fdaa99",
       "new": {
         "categories": [
           "NEWS",
@@ -9935,7 +10005,7 @@
         ],
         "logo": "https://i.imgur.com/oVNjFoj.png",
         "name": "HollyWire",
-        "order": 390,
+        "order": 393,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -10395,9 +10465,9 @@
     },
     {
       "channelId": "JubbalandTV.so",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-144a3b1fd7b41bbca26c778b",
+      "id": "chg-4a517a427f2bc0953a2b27fa",
       "new": {
         "categories": [
           "OTHER"
@@ -10412,7 +10482,7 @@
         ],
         "logo": "https://i.imgur.com/SEgEYjV.png",
         "name": "Jubbaland TV",
-        "order": 285,
+        "order": 287,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -10492,9 +10562,9 @@
     },
     {
       "channelId": "KolalnasTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-764fd6ff9f2e5409cea203de",
+      "id": "chg-3f15f45680fdd2f91ae18a96",
       "new": {
         "categories": [
           "NEWS"
@@ -10509,7 +10579,7 @@
         ],
         "logo": "https://i.imgur.com/OyMxcRG.png",
         "name": "Kolalnas TV",
-        "order": 244,
+        "order": 246,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -10846,9 +10916,9 @@
     },
     {
       "channelId": "LLBNTVArabic.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-71288ce68f427a89454edd1e",
+      "id": "chg-a68976385af8848f95860e4d",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -10863,7 +10933,7 @@
         ],
         "logo": "https://i.imgur.com/fbrQpC4.png",
         "name": "LLBN TV Arabic",
-        "order": 394,
+        "order": 397,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -10894,9 +10964,9 @@
     },
     {
       "channelId": "LacrosseTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7051f6290fa3410bd11479b8",
+      "id": "chg-a8d4be108f7bcbe1b859ca03",
       "new": {
         "categories": [
           "SPORTS"
@@ -10911,7 +10981,7 @@
         ],
         "logo": "https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj",
         "name": "Lacrosse TV",
-        "order": 391,
+        "order": 394,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -10942,9 +11012,9 @@
     },
     {
       "channelId": "LindellTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-4e9197a837fb15bebe0c2c70",
+      "id": "chg-7a15b3ccafb2045a951f5b0e",
       "new": {
         "categories": [
           "NEWS"
@@ -10959,7 +11029,7 @@
         ],
         "logo": "https://ml.globenewswire.com/Resource/Download/93a3878f-0cee-4b51-b851-bd519049af8d",
         "name": "Lindell TV",
-        "order": 392,
+        "order": 395,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11004,9 +11074,9 @@
     },
     {
       "channelId": "LiveNOWfromFOX.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a4739cb3b7bd9bb4841f2c0f",
+      "id": "chg-1bd516c920f659229228c5f4",
       "new": {
         "categories": [
           "NEWS"
@@ -11021,7 +11091,7 @@
         ],
         "logo": "https://i.imgur.com/1JnyzHv.png",
         "name": "LiveNOW from FOX",
-        "order": 393,
+        "order": 396,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11136,9 +11206,9 @@
     },
     {
       "channelId": "LocalNow.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-e3688fff266999bfa5379660",
+      "id": "chg-b0e28bdedc53a86be9b8a3ce",
       "new": {
         "categories": [
           "NEWS"
@@ -11153,7 +11223,7 @@
         ],
         "logo": "https://static.wikia.nocookie.net/logopedia/images/3/33/Local_Now_2020.svg",
         "name": "Local Now",
-        "order": 395,
+        "order": 398,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11184,9 +11254,9 @@
     },
     {
       "channelId": "LogosTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-bfa80541751f9a99dea2ca48",
+      "id": "chg-d257dc179496b23214e24363",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -11201,7 +11271,7 @@
         ],
         "logo": "https://i.imgur.com/h8DioXU.png",
         "name": "Logos TV",
-        "order": 396,
+        "order": 399,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11246,9 +11316,9 @@
     },
     {
       "channelId": "LoveWorldArabic.ng",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-e9e55ac2795b8a2cdd4f8416",
+      "id": "chg-c8ac23fdcf0114f188bd9116",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -11263,7 +11333,7 @@
         ],
         "logo": "https://i.imgur.com/KYMjRjK.png",
         "name": "LoveWorld Arabic",
-        "order": 517,
+        "order": 520,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11665,9 +11735,9 @@
     },
     {
       "channelId": "MSNOW.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-87685989fc0d28e4c5eace80",
+      "id": "chg-3f4b7bdc127bea899f38efe1",
       "new": {
         "categories": [
           "NEWS"
@@ -11682,7 +11752,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/MS_NOW_logo.svg/960px-MS_NOW_logo.svg.png",
         "name": "MS NOW",
-        "order": 405,
+        "order": 408,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11727,9 +11797,9 @@
     },
     {
       "channelId": "MTA1World.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-060adf0f00b33e739f40efe9",
+      "id": "chg-cd59d81f83b87856e6618047",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -11749,7 +11819,7 @@
         ],
         "logo": "https://i.imgur.com/bYiRfAg.png",
         "name": "MTA1 World",
-        "order": 406,
+        "order": 409,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11780,9 +11850,9 @@
     },
     {
       "channelId": "MTA2Europe.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-18150ab8628fc565976e2d98",
+      "id": "chg-5ee2cc6de9b162c7eda202e1",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -11803,7 +11873,7 @@
         ],
         "logo": "https://i.imgur.com/aVts0sz.png",
         "name": "MTA2 Europe",
-        "order": 407,
+        "order": 410,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11834,9 +11904,9 @@
     },
     {
       "channelId": "MTA3AlArabia.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-af5ffd52d83c8c6d7815881a",
+      "id": "chg-22f2e87217346100a64d24a1",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -11851,7 +11921,7 @@
         ],
         "logo": "https://i.imgur.com/m3PEldJ.png",
         "name": "MTA3 Al-Arabia",
-        "order": 408,
+        "order": 411,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11882,9 +11952,9 @@
     },
     {
       "channelId": "MTA6Asia.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-75c5eeaa84d9261999c2f2ae",
+      "id": "chg-b096d4642486d47f3a90e934",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -11904,7 +11974,7 @@
         ],
         "logo": "https://i.imgur.com/nhCNPJI.png",
         "name": "MTA6 Asia",
-        "order": 409,
+        "order": 412,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -11935,9 +12005,9 @@
     },
     {
       "channelId": "MTA7Asia.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-db307c1c0b322d42c0be27fe",
+      "id": "chg-cf916221f7822b3cf101136c",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -11958,7 +12028,7 @@
         ],
         "logo": "https://i.imgur.com/3Nl8Tpu.png",
         "name": "MTA7 Asia",
-        "order": 410,
+        "order": 413,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12044,9 +12114,9 @@
     },
     {
       "channelId": "MUTV.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ea4e60f205a74f74a07eb32f",
+      "id": "chg-d76972875cc73f732dc61751",
       "new": {
         "categories": [
           "SPORTS"
@@ -12061,7 +12131,7 @@
         ],
         "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png",
         "name": "MUTV",
-        "order": 412,
+        "order": 415,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12092,9 +12162,9 @@
     },
     {
       "channelId": "MaanTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-dad059e07161ffe0cdd99ef2",
+      "id": "chg-9e465b56046a4c8e84a13ac8",
       "new": {
         "categories": [
           "NEWS"
@@ -12111,7 +12181,7 @@
         ],
         "logo": "https://i.imgur.com/hRFa03k.png",
         "name": "Ma'an TV",
-        "order": 245,
+        "order": 247,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12190,9 +12260,9 @@
     },
     {
       "channelId": "Makan33.il",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a2f3d295c1006b8c79242268",
+      "id": "chg-78caa1d8bd41947fe3e6d124",
       "new": {
         "categories": [
           "NEWS"
@@ -12207,7 +12277,7 @@
         ],
         "logo": "https://i.imgur.com/RVtQTed.png",
         "name": "Makan 33",
-        "order": 518,
+        "order": 521,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12515,9 +12585,9 @@
     },
     {
       "channelId": "MarqueeSportsNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-06127a0b24bf2ca797d8baf8",
+      "id": "chg-c221efd95b83762d158da072",
       "new": {
         "categories": [
           "SPORTS"
@@ -12532,7 +12602,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png",
         "name": "Marquee Sports Network",
-        "order": 397,
+        "order": 400,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12563,9 +12633,9 @@
     },
     {
       "channelId": "MasterChefsAcademyTV.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-160f49a2a2a2cbce6a2e84b8",
+      "id": "chg-24a4fc4c06826130c26c95cb",
       "new": {
         "categories": [
           "OTHER"
@@ -12581,7 +12651,7 @@
         ],
         "logo": "https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png",
         "name": "Master Chefs Academy TV",
-        "order": 398,
+        "order": 401,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12612,9 +12682,9 @@
     },
     {
       "channelId": "MekameleenTV.tr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b31575caafb6fc721db6affb",
+      "id": "chg-d35a7ab719a898aec9878ef2",
       "new": {
         "categories": [
           "NEWS"
@@ -12629,7 +12699,7 @@
         ],
         "logo": "https://i.imgur.com/q7iVchl.png",
         "name": "Mekameleen TV",
-        "order": 519,
+        "order": 522,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12685,9 +12755,9 @@
     },
     {
       "channelId": "MiracleChannel.se",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-934a1a97e256918dcd4ef653",
+      "id": "chg-958f0f55dac68fb63792290c",
       "new": {
         "categories": [
           "NEWS"
@@ -12702,7 +12772,7 @@
         ],
         "logo": "https://i.imgur.com/rc68GZJ.png",
         "name": "Miracle Channel",
-        "order": 520,
+        "order": 523,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12733,9 +12803,9 @@
     },
     {
       "channelId": "MissionAsia.au",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-eb7951280ca219ae3d268715",
+      "id": "chg-14d43894b42790f6f1eaeb6f",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -12751,7 +12821,7 @@
         ],
         "logo": "https://i.imgur.com/B5mKwF6.png",
         "name": "Mission Asia",
-        "order": 521,
+        "order": 524,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12878,9 +12948,9 @@
     },
     {
       "channelId": "MojTV.tr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9a02fd42af75355df5baff5c",
+      "id": "chg-d774c46f4f327768f1bf3e3c",
       "new": {
         "categories": [
           "GENERAL"
@@ -12895,7 +12965,7 @@
         ],
         "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
         "name": "Moj TV",
-        "order": 522,
+        "order": 525,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -12926,9 +12996,9 @@
     },
     {
       "channelId": "MonsterJam.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-246d3ffcd715012dcade34c1",
+      "id": "chg-a941f2cb065f751ada25b3db",
       "new": {
         "categories": [
           "SPORTS",
@@ -12944,7 +13014,7 @@
         ],
         "logo": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
         "name": "Monster Jam",
-        "order": 404,
+        "order": 407,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -13108,9 +13178,9 @@
     },
     {
       "channelId": "MusawaChannel.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-07d260d8f9a8a0ac86b83b72",
+      "id": "chg-d756db45fcd4cce9a32298e9",
       "new": {
         "categories": [
           "GENERAL"
@@ -13125,7 +13195,7 @@
         ],
         "logo": "https://i.imgur.com/GB2Q9kl.png",
         "name": "Musawa Channel",
-        "order": 246,
+        "order": 248,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -13156,9 +13226,9 @@
     },
     {
       "channelId": "MuslimNetworkTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-34a1576ad242bddd6c4017fe",
+      "id": "chg-7d2c08d33edb2cc5f388fdd8",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -13174,7 +13244,7 @@
         ],
         "logo": null,
         "name": "Muslim Network TV",
-        "order": 411,
+        "order": 414,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -13566,9 +13636,9 @@
     },
     {
       "channelId": "NHLNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-13e2001cd2db4b7c52a72163",
+      "id": "chg-8f4ac4f96e38186daff5d7ba",
       "new": {
         "categories": [
           "SPORTS"
@@ -13583,7 +13653,7 @@
         ],
         "logo": "https://i.imgur.com/UNZ8bef.png",
         "name": "NHL Network",
-        "order": 434,
+        "order": 437,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -13628,9 +13698,9 @@
     },
     {
       "channelId": "NHRATV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-5d619e93d3a7ad83b801dae6",
+      "id": "chg-073e120005a82bb295382779",
       "new": {
         "categories": [
           "SPORTS"
@@ -13645,7 +13715,7 @@
         ],
         "logo": "https://i.imgur.com/jZgcm4k.png",
         "name": "NHRA TV",
-        "order": 435,
+        "order": 438,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -13772,9 +13842,9 @@
     },
     {
       "channelId": "NTDTVEnglish.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8f15f4b6d262d60747755682",
+      "id": "chg-504abf8f98bb3bd802f07ef5",
       "new": {
         "categories": [
           "NEWS",
@@ -13792,7 +13862,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png",
         "name": "NTD TV English",
-        "order": 437,
+        "order": 440,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -13927,9 +13997,9 @@
     },
     {
       "channelId": "NabaaTV.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-887525265c2b1cf4bbab293b",
+      "id": "chg-09dd31eb4ccd139e14993363",
       "new": {
         "categories": [
           "NEWS"
@@ -13944,7 +14014,7 @@
         ],
         "logo": "https://i.imgur.com/p8eRgSs.png",
         "name": "Nabaa TV",
-        "order": 216,
+        "order": 218,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -13989,9 +14059,9 @@
     },
     {
       "channelId": "News12Bronx.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-dd6ffd31adce7d2c2ef39806",
+      "id": "chg-fe9704259abd37b94ba87e9f",
       "new": {
         "categories": [
           "NEWS"
@@ -14006,7 +14076,7 @@
         ],
         "logo": "https://i.imgur.com/d6xQiaf.png",
         "name": "News12 Bronx",
-        "order": 417,
+        "order": 420,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14037,9 +14107,9 @@
     },
     {
       "channelId": "News12Brooklyn.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-560ac5aab31d07c35cc798e9",
+      "id": "chg-71cb447c6003e9abbbc9d0c6",
       "new": {
         "categories": [
           "NEWS"
@@ -14054,7 +14124,7 @@
         ],
         "logo": "https://i.imgur.com/fvcOzzK.png",
         "name": "News12 Brooklyn",
-        "order": 418,
+        "order": 421,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14085,9 +14155,9 @@
     },
     {
       "channelId": "News12Conneticut.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-f97c0684993ab0cf76f91674",
+      "id": "chg-fc1ad0986ec8c3f43f9673b4",
       "new": {
         "categories": [
           "NEWS"
@@ -14102,7 +14172,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
         "name": "News12 Conneticut",
-        "order": 419,
+        "order": 422,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14133,9 +14203,9 @@
     },
     {
       "channelId": "News12HudsonValley.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-98f641152a9539673083620c",
+      "id": "chg-5eee5b871e74d6d5f0d02364",
       "new": {
         "categories": [
           "NEWS"
@@ -14150,7 +14220,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
         "name": "News12 Hudson Valley",
-        "order": 420,
+        "order": 423,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14181,9 +14251,9 @@
     },
     {
       "channelId": "News12LongIsland.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-27c275ea12d4724237e66704",
+      "id": "chg-14b554b9cb09371bd6cc956b",
       "new": {
         "categories": [
           "NEWS"
@@ -14198,7 +14268,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
         "name": "News12 Long Island",
-        "order": 421,
+        "order": 424,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14229,9 +14299,9 @@
     },
     {
       "channelId": "News12NewJersey.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-3ad465a770de23af6ab1f938",
+      "id": "chg-9d16cbc8efd2a12fac59d1e3",
       "new": {
         "categories": [
           "NEWS"
@@ -14246,7 +14316,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
         "name": "News12 New Jersey",
-        "order": 422,
+        "order": 425,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14277,9 +14347,9 @@
     },
     {
       "channelId": "News12NewYork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9eaf60c50460342be5d5657b",
+      "id": "chg-993c6adcd3356634ba770b2d",
       "new": {
         "categories": [
           "NEWS"
@@ -14294,7 +14364,7 @@
         ],
         "logo": "https://i.imgur.com/Ez7qAZP.png",
         "name": "News12 New York",
-        "order": 423,
+        "order": 426,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14339,9 +14409,9 @@
     },
     {
       "channelId": "News12PlusConnecticut.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-bbe6cf3270379d453dba7ada",
+      "id": "chg-4a738bdb559fccb994e4ffe2",
       "new": {
         "categories": [
           "NEWS"
@@ -14356,7 +14426,7 @@
         ],
         "logo": "https://i.ibb.co/n8m2mcsV/news12plus-CT.jpg",
         "name": "News12+ Connecticut",
-        "order": 425,
+        "order": 428,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14387,9 +14457,9 @@
     },
     {
       "channelId": "News12PlusHudsonValley.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-1faed55b0bc1bd4cabde9f02",
+      "id": "chg-8c9f25aecd469d4320bb1bb4",
       "new": {
         "categories": [
           "NEWS"
@@ -14404,7 +14474,7 @@
         ],
         "logo": "https://i.ibb.co/cKkdC203/news12plus-HV.jpg",
         "name": "News12+ Hudson Valley",
-        "order": 426,
+        "order": 429,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14435,9 +14505,9 @@
     },
     {
       "channelId": "News12PlusLongIsland.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-80b3f6f6b5c9584c09de8e58",
+      "id": "chg-8a38f3bda769b2464670996b",
       "new": {
         "categories": [
           "NEWS"
@@ -14452,7 +14522,7 @@
         ],
         "logo": "https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg",
         "name": "News12+ Long Island",
-        "order": 427,
+        "order": 430,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14497,9 +14567,9 @@
     },
     {
       "channelId": "News12PlusNewJersey.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6b648476efd1884acd78cba7",
+      "id": "chg-97face395f06422f43560830",
       "new": {
         "categories": [
           "NEWS"
@@ -14514,7 +14584,7 @@
         ],
         "logo": "https://i.ibb.co/qYCVcWDV/news12plus-NJ.jpg",
         "name": "News12+ New Jersey",
-        "order": 428,
+        "order": 431,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14545,9 +14615,9 @@
     },
     {
       "channelId": "News12PlusNewYork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-31c66d8a92b87f890465a6e1",
+      "id": "chg-b9b05c993cc7a8f75a88a3d6",
       "new": {
         "categories": [
           "NEWS"
@@ -14562,7 +14632,7 @@
         ],
         "logo": "https://i.ibb.co/tThKYM09/news12plus-NYC.jpg",
         "name": "News12+ New York",
-        "order": 429,
+        "order": 432,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14593,9 +14663,9 @@
     },
     {
       "channelId": "News12Westchester.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7d19fc3e55d7f5f4e59e9540",
+      "id": "chg-802df541b7c7674f72655ce0",
       "new": {
         "categories": [
           "NEWS"
@@ -14610,7 +14680,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
         "name": "News12 Westchester",
-        "order": 424,
+        "order": 427,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14641,9 +14711,9 @@
     },
     {
       "channelId": "Newsmax2.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-3bbcc13ed5eecaf99610d8bc",
+      "id": "chg-0b08f1214ed30be5b2289d04",
       "new": {
         "categories": [
           "NEWS"
@@ -14658,7 +14728,7 @@
         ],
         "logo": "https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png",
         "name": "Newsmax 2",
-        "order": 430,
+        "order": 433,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14787,9 +14857,9 @@
     },
     {
       "channelId": "NewsmaxTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-816d612ecfb9faf1482fbfe8",
+      "id": "chg-8e75b1dc4a7a10d34931169e",
       "new": {
         "categories": [
           "NEWS"
@@ -14804,7 +14874,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png",
         "name": "Newsmax TV",
-        "order": 431,
+        "order": 434,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14877,9 +14947,9 @@
     },
     {
       "channelId": "NewsoftheWorld.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b160661295fb87cb36cb07fb",
+      "id": "chg-3d7ed3143d4170e1436cec12",
       "new": {
         "categories": [
           "NEWS"
@@ -14896,7 +14966,7 @@
         ],
         "logo": "https://i.imgur.com/MfyRQCs.png",
         "name": "News of the World",
-        "order": 416,
+        "order": 419,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -14969,9 +15039,9 @@
     },
     {
       "channelId": "Newsy.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-197a97bd69841fc568c9b307",
+      "id": "chg-81e1b464f1646711ad4c3d83",
       "new": {
         "categories": [
           "NEWS"
@@ -14986,7 +15056,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Newsy_2021.svg/960px-Newsy_2021.svg.png",
         "name": "Newsy",
-        "order": 432,
+        "order": 435,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15129,9 +15199,9 @@
     },
     {
       "channelId": "NourElShabeb.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-61d0ab97277e1835e9017cf2",
+      "id": "chg-cc7281e81d18d49ef350acb1",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -15146,7 +15216,7 @@
         ],
         "logo": "https://i.imgur.com/cNr0vl1.png",
         "name": "Nour El Shabeb",
-        "order": 219,
+        "order": 221,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15177,9 +15247,9 @@
     },
     {
       "channelId": "NourMariam.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-4983ab787717a7efbe9595e7",
+      "id": "chg-532eaed571c3a36176a2fa66",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -15194,7 +15264,7 @@
         ],
         "logo": "https://i.imgur.com/Ow5Lqh6.jpg",
         "name": "Nour Mariam",
-        "order": 220,
+        "order": 222,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15225,9 +15295,9 @@
     },
     {
       "channelId": "NowMediaTelevision.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-40e8ed2d98583e804250aa72",
+      "id": "chg-a804fd14054b98ad75c4d0b0",
       "new": {
         "categories": [
           "NEWS",
@@ -15244,7 +15314,7 @@
         ],
         "logo": "https://i.imgur.com/8m8gy0n.png",
         "name": "NowMedia Television",
-        "order": 436,
+        "order": 439,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15289,9 +15359,9 @@
     },
     {
       "channelId": "OANPlus.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-138ac6527bebae4599f6a990",
+      "id": "chg-e505e1422a21ca896593a770",
       "new": {
         "categories": [
           "NEWS"
@@ -15306,7 +15376,7 @@
         ],
         "logo": "https://i.imgur.com/T9VhMAD.png",
         "name": "OAN Plus",
-        "order": 438,
+        "order": 441,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15432,9 +15502,9 @@
     },
     {
       "channelId": "OneAmericaNewsNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-ce4b61fa62b259282dae9d67",
+      "id": "chg-3d655f3271c7bfa420d143a3",
       "new": {
         "categories": [
           "NEWS"
@@ -15449,7 +15519,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/84/One_America_News_Network_logo.svg/960px-One_America_News_Network_logo.svg.png",
         "name": "One America News Network",
-        "order": 439,
+        "order": 442,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15494,9 +15564,9 @@
     },
     {
       "channelId": "OneFM.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-3d392705771e902ac684e679",
+      "id": "chg-93e2eecd9a81c78ba729360d",
       "new": {
         "categories": [
           "MUSIC"
@@ -15511,7 +15581,7 @@
         ],
         "logo": "https://i.ibb.co/Vp2G9wTz/onefmlb.png",
         "name": "OneFM",
-        "order": 224,
+        "order": 226,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15622,9 +15692,9 @@
     },
     {
       "channelId": "PBRRidePass.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-af4e84f1fcacda484229294c",
+      "id": "chg-44baad338b85bd5fd7f2d6e7",
       "new": {
         "categories": [
           "SPORTS"
@@ -15639,7 +15709,7 @@
         ],
         "logo": "https://i.imgur.com/gUxH97E.png",
         "name": "PBR RidePass",
-        "order": 443,
+        "order": 446,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15684,9 +15754,9 @@
     },
     {
       "channelId": "PGATour.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a40dbf3dd38ee2c3affb132c",
+      "id": "chg-4e0b715557d4ab8554f51e97",
       "new": {
         "categories": [
           "SPORTS"
@@ -15701,7 +15771,7 @@
         ],
         "logo": "https://i.imgur.com/J0TY9dG.png",
         "name": "PGA Tour",
-        "order": 445,
+        "order": 448,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -15912,9 +15982,9 @@
     },
     {
       "channelId": "Pac12Insider.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a2fe2158146858bb5a886465",
+      "id": "chg-c24729a09ffa77dec99be6e9",
       "new": {
         "categories": [
           "SPORTS"
@@ -15929,7 +15999,7 @@
         ],
         "logo": "https://i.imgur.com/736QREy.png",
         "name": "Pac-12 Insider",
-        "order": 441,
+        "order": 444,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16002,9 +16072,9 @@
     },
     {
       "channelId": "PalestineAlYawm.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6b0e9fb312f7ed32f3420f62",
+      "id": "chg-8d1b0af7a0a4ef1fe3d2aa9e",
       "new": {
         "categories": [
           "NEWS"
@@ -16019,7 +16089,7 @@
         ],
         "logo": "https://i.imgur.com/n8dSgx4.png",
         "name": "Palestine Al Yawm",
-        "order": 226,
+        "order": 228,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16050,9 +16120,9 @@
     },
     {
       "channelId": "PalestineEdu.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-12e9441067a2db750200ef4d",
+      "id": "chg-32b21eee94e06f50669b9214",
       "new": {
         "categories": [
           "OTHER"
@@ -16067,7 +16137,7 @@
         ],
         "logo": "https://i.imgur.com/AwVHXyC.png",
         "name": "Palestine Edu",
-        "order": 247,
+        "order": 249,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16098,9 +16168,9 @@
     },
     {
       "channelId": "PalestineMubasher.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-f19958be9a53d386849c5b84",
+      "id": "chg-69ed0dbaf61b5a8b67b7efc4",
       "new": {
         "categories": [
           "GENERAL"
@@ -16115,7 +16185,7 @@
         ],
         "logo": "https://i.imgur.com/68llVTZ.png",
         "name": "Palestine Mubasher",
-        "order": 248,
+        "order": 250,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16146,9 +16216,9 @@
     },
     {
       "channelId": "PalestineSatelliteChannel.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-38ba44ec3c01a783265ea449",
+      "id": "chg-414f7a4e03a4b1b64c3f8157",
       "new": {
         "categories": [
           "GENERAL"
@@ -16163,7 +16233,7 @@
         ],
         "logo": "https://i.imgur.com/4B5FvmX.png",
         "name": "Palestine Satellite Channel",
-        "order": 249,
+        "order": 251,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16208,9 +16278,9 @@
     },
     {
       "channelId": "PalestineToday.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2583dbfd6fba875b152caf31",
+      "id": "chg-e91cf8d43f3c84e49b77a12e",
       "new": {
         "categories": [
           "NEWS"
@@ -16225,7 +16295,7 @@
         ],
         "logo": "https://i.imgur.com/BS8XXug.png",
         "name": "Palestine Today",
-        "order": 250,
+        "order": 252,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16256,9 +16326,9 @@
     },
     {
       "channelId": "Palestinetv.ir",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a604a2d3c1220ac5ef66705c",
+      "id": "chg-da8d244c013f2a9931f73302",
       "new": {
         "categories": [
           "GENERAL"
@@ -16274,7 +16344,7 @@
         ],
         "logo": "https://i.ibb.co/svrZNZTX/Palestine.png",
         "name": "Palestinetv",
-        "order": 523,
+        "order": 526,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16429,9 +16499,9 @@
     },
     {
       "channelId": "PayvandTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6fcdb55c4ce0df12640dcc98",
+      "id": "chg-070741f56dcb455f4a26428d",
       "new": {
         "categories": [
           "NEWS"
@@ -16446,7 +16516,7 @@
         ],
         "logo": "https://i.imgur.com/A4gqEmG.png",
         "name": "Payvand TV",
-        "order": 442,
+        "order": 445,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16683,9 +16753,9 @@
     },
     {
       "channelId": "PickleballTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-05a546c7a4df9a1cad3f0b66",
+      "id": "chg-a5112987aced7ea459d11f0c",
       "new": {
         "categories": [
           "SPORTS"
@@ -16700,7 +16770,7 @@
         ],
         "logo": "https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg",
         "name": "Pickleball TV",
-        "order": 446,
+        "order": 449,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16731,9 +16801,9 @@
     },
     {
       "channelId": "PlutoTVCompetition.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-bf9628a634fef2ce0342a1a4",
+      "id": "chg-9841223c5f8fc27b2529bb47",
       "new": {
         "categories": [
           "SPORTS"
@@ -16748,7 +16818,7 @@
         ],
         "logo": "https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoPNG.png",
         "name": "Pluto TV Competition",
-        "order": 447,
+        "order": 450,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16779,9 +16849,9 @@
     },
     {
       "channelId": "PokerGo.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a2ec39447cbd3687074bc74a",
+      "id": "chg-0be8ed4b90c1ff7441bc701d",
       "new": {
         "categories": [
           "SPORTS"
@@ -16796,7 +16866,7 @@
         ],
         "logo": "https://i.imgur.com/1603HED.png",
         "name": "PokerGo",
-        "order": 449,
+        "order": 452,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16917,9 +16987,9 @@
     },
     {
       "channelId": "QafTV.tr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-637fbb6ea4bc853a4caf0acd",
+      "id": "chg-a8fd5cb3e4115e4ecda5534e",
       "new": {
         "categories": [
           "OTHER"
@@ -16934,7 +17004,7 @@
         ],
         "logo": "https://i.imgur.com/hrk7Uce.png",
         "name": "Qaf TV",
-        "order": 524,
+        "order": 527,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -16965,9 +17035,9 @@
     },
     {
       "channelId": "QudsunaTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-c46ec2e45cbc9200fd79d74c",
+      "id": "chg-397144938410e772eca6eb46",
       "new": {
         "categories": [
           "GENERAL"
@@ -16982,7 +17052,7 @@
         ],
         "logo": "https://i.imgur.com/rzRs0ed.png",
         "name": "Qudsuna TV",
-        "order": 251,
+        "order": 253,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17013,9 +17083,9 @@
     },
     {
       "channelId": "RASDTV.eh",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a23030bafd87360db7462036",
+      "id": "chg-520664d79817db3b8bd6c79d",
       "new": {
         "categories": [
           "GENERAL"
@@ -17031,7 +17101,7 @@
         ],
         "logo": "https://i.imgur.com/9Pb8806.png",
         "name": "RASD TV",
-        "order": 525,
+        "order": 528,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17090,9 +17160,9 @@
     },
     {
       "channelId": "REVNAction.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-99bcb2ccd4aa7263c4cc2444",
+      "id": "chg-5174efba6caa022be6e6384d",
       "new": {
         "categories": [
           "SPORTS",
@@ -17109,7 +17179,7 @@
         ],
         "logo": "https://i.imgur.com/xsm8mMd.png",
         "name": "REV'N Action",
-        "order": 454,
+        "order": 457,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17154,9 +17224,9 @@
     },
     {
       "channelId": "RTArabic.ru",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-27c1466b78d8bc8c98291a7f",
+      "id": "chg-109610fbc5f672f0e911221d",
       "new": {
         "categories": [
           "NEWS"
@@ -17171,7 +17241,7 @@
         ],
         "logo": "https://i.imgur.com/G8vGrn1.png",
         "name": "RT Arabic",
-        "order": 526,
+        "order": 529,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17216,9 +17286,9 @@
     },
     {
       "channelId": "RacerNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-93fe5626f143ec30829a91f3",
+      "id": "chg-eb3867165869b53d4df9caa8",
       "new": {
         "categories": [
           "SPORTS"
@@ -17233,7 +17303,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg",
         "name": "Racer Network",
-        "order": 450,
+        "order": 453,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17292,9 +17362,9 @@
     },
     {
       "channelId": "RacerSelect.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-e1ab82ce16a534e419a85082",
+      "id": "chg-d83f914645d2dcd3e4618a3c",
       "new": {
         "categories": [
           "SPORTS"
@@ -17309,7 +17379,7 @@
         ],
         "logo": "https://i.imgur.com/CurtYvn.png",
         "name": "Racer Select",
-        "order": 451,
+        "order": 454,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17368,9 +17438,9 @@
     },
     {
       "channelId": "RadioAlbaladTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-15d78420b217a406b73306d0",
+      "id": "chg-8c492498b61ddc729cb405cd",
       "new": {
         "categories": [
           "GENERAL"
@@ -17385,7 +17455,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Nothing_whitespace_blank.png",
         "name": "Radio Albalad TV",
-        "order": 252,
+        "order": 254,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17416,9 +17486,9 @@
     },
     {
       "channelId": "RajeenTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2b435e656ef8c1f4382c99d4",
+      "id": "chg-cef32a6d9e1decaded83a45b",
       "new": {
         "categories": [
           "OTHER"
@@ -17433,7 +17503,7 @@
         ],
         "logo": "https://i.imgur.com/6Cx22ya.png",
         "name": "Rajeen TV",
-        "order": 253,
+        "order": 255,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17512,9 +17582,9 @@
     },
     {
       "channelId": "ReutersTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-22419db588ae25a0762ad1f9",
+      "id": "chg-669e9911496455fa916fa252",
       "new": {
         "categories": [
           "NEWS"
@@ -17529,7 +17599,7 @@
         ],
         "logo": "https://i.imgur.com/6eQ2nCJ.png",
         "name": "Reuters TV",
-        "order": 453,
+        "order": 456,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -17616,9 +17686,9 @@
     },
     {
       "channelId": "RightNowTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b90f21fb3e716243bf74be02",
+      "id": "chg-19dfe6eb4695d51c8f864dda",
       "new": {
         "categories": [
           "SPORTS",
@@ -17634,7 +17704,7 @@
         ],
         "logo": "https://i.imgur.com/OxbIla4.png",
         "name": "Right Now TV",
-        "order": 455,
+        "order": 458,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18119,9 +18189,9 @@
     },
     {
       "channelId": "RoyaTV.jo",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-584a0fc36cadd1af92310424",
+      "id": "chg-c6a7358e012e5853d13c0804",
       "new": {
         "categories": [
           "GENERAL"
@@ -18136,7 +18206,7 @@
         ],
         "logo": "https://i.imgur.com/WX80rty.png",
         "name": "Roya TV",
-        "order": 204,
+        "order": 206,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18229,9 +18299,9 @@
     },
     {
       "channelId": "SCCurrents.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-e89e9f72eceb82e7418f9638",
+      "id": "chg-a604e59e1075947067fb57b1",
       "new": {
         "categories": [
           "NEWS"
@@ -18247,7 +18317,7 @@
         ],
         "logo": "https://i.imgur.com/8FZsNyK.png",
         "name": "SC Currents",
-        "order": 458,
+        "order": 461,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18278,9 +18348,9 @@
     },
     {
       "channelId": "SNTVDaljir.so",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a79ff5b66d117b8968b3a86b",
+      "id": "chg-605ad3b67275e636b83c0c27",
       "new": {
         "categories": [
           "GENERAL"
@@ -18295,7 +18365,7 @@
         ],
         "logo": "https://i.imgur.com/zmVKI26.jpg",
         "name": "SNTV Daljir",
-        "order": 287,
+        "order": 289,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18326,9 +18396,9 @@
     },
     {
       "channelId": "SaabTV.so",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-733f8c043cbbdb29421d93f6",
+      "id": "chg-6be88a8dada51b3288296094",
       "new": {
         "categories": [
           "GENERAL"
@@ -18343,7 +18413,7 @@
         ],
         "logo": "https://i.imgur.com/JEC1J89.png",
         "name": "Saab TV",
-        "order": 286,
+        "order": 288,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18388,9 +18458,9 @@
     },
     {
       "channelId": "SafeerTV.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-fb0ea7f8c1303914af6b70d1",
+      "id": "chg-afd9bb3fdb21f6d29415ec3a",
       "new": {
         "categories": [
           "RELIGIOUS"
@@ -18406,7 +18476,7 @@
         ],
         "logo": "https://image.roku.com/developer_channels/prod/8389e15af8fe49ac7c36d201c24ebf62fbe5b22897c2879ca26ae936e0ed308d.png",
         "name": "Safeer TV",
-        "order": 456,
+        "order": 459,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18437,9 +18507,9 @@
     },
     {
       "channelId": "Sahara24.mr",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-5d26630525171c4a30841fbd",
+      "id": "chg-734500d8149eceb4597c91c5",
       "new": {
         "categories": [
           "NEWS"
@@ -18454,7 +18524,7 @@
         ],
         "logo": "https://i.imgur.com/pnzWYwT.png",
         "name": "Sahara 24",
-        "order": 272,
+        "order": 274,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18485,9 +18555,9 @@
     },
     {
       "channelId": "SalemNewsChannel.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-340274daa0ef5ff9a2d18190",
+      "id": "chg-3074dddfe7a5a7d0bca5855f",
       "new": {
         "categories": [
           "NEWS"
@@ -18502,7 +18572,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/KTSF_Channel_26_logo.png",
         "name": "Salem News Channel",
-        "order": 457,
+        "order": 460,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18679,9 +18749,9 @@
     },
     {
       "channelId": "Sat7Arabic.cy",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-91bee1470fe076372de07195",
+      "id": "chg-1cc25e92924405cd3732f5d1",
       "new": {
         "categories": [
           "OTHER"
@@ -18696,7 +18766,7 @@
         ],
         "logo": "https://i.imgur.com/BzDjQeQ.png",
         "name": "Sat 7 Arabic",
-        "order": 527,
+        "order": 530,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18727,9 +18797,9 @@
     },
     {
       "channelId": "Sat7Kids.cy",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6d3c1884aa1ad3cbbc47814b",
+      "id": "chg-4bc9af9fca6436652d0a4c88",
       "new": {
         "categories": [
           "KIDS",
@@ -18745,7 +18815,7 @@
         ],
         "logo": "https://i.imgur.com/M0ik0i2.png",
         "name": "Sat 7 Kids",
-        "order": 528,
+        "order": 531,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18824,9 +18894,9 @@
     },
     {
       "channelId": "ScrippsNews.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-12b2a6b2eede31816f4b06d2",
+      "id": "chg-ef0801cb35cc8c8f5b26fcfc",
       "new": {
         "categories": [
           "NEWS"
@@ -18841,7 +18911,7 @@
         ],
         "logo": "https://i.imgur.com/W0Jvi5o.png",
         "name": "Scripps News",
-        "order": 459,
+        "order": 462,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18928,9 +18998,9 @@
     },
     {
       "channelId": "SerajTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-045a888dd9c859e66277d6bf",
+      "id": "chg-14d23b5b20e0213a708bcd57",
       "new": {
         "categories": [
           "NEWS",
@@ -18946,7 +19016,7 @@
         ],
         "logo": "https://i.imgur.com/1d25a9Q.png",
         "name": "Seraj TV",
-        "order": 254,
+        "order": 256,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -18977,9 +19047,9 @@
     },
     {
       "channelId": "ShababFM.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-33e81848703d1830cab842ab",
+      "id": "chg-57f48353001c4ea18f94372a",
       "new": {
         "categories": [
           "OTHER"
@@ -18994,7 +19064,7 @@
         ],
         "logo": "https://i.imgur.com/4Cyz4Bn.png",
         "name": "Shabab FM",
-        "order": 255,
+        "order": 257,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19366,9 +19436,9 @@
     },
     {
       "channelId": "SkySportsF1.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a7ff981848faeb6bb685b3a6",
+      "id": "chg-8dab4603f628f59f56b80e3e",
       "new": {
         "categories": [
           "SPORTS"
@@ -19383,7 +19453,7 @@
         ],
         "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",
         "name": "Sky Sports F1",
-        "order": 460,
+        "order": 463,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19414,9 +19484,9 @@
     },
     {
       "channelId": "SkySportsFootball.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-dbec7b14d242de0070f0220c",
+      "id": "chg-ef3cbe3f794e073ae05ffe89",
       "new": {
         "categories": [
           "SPORTS"
@@ -19431,7 +19501,7 @@
         ],
         "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
         "name": "Sky Sports Football",
-        "order": 461,
+        "order": 464,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19462,9 +19532,9 @@
     },
     {
       "channelId": "SkySportsNFL.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-3a98f7a7d6fb7c31a6bf3900",
+      "id": "chg-ab724b24489814b4cfba33fe",
       "new": {
         "categories": [
           "SPORTS"
@@ -19479,7 +19549,7 @@
         ],
         "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",
         "name": "Sky Sports NFL",
-        "order": 463,
+        "order": 466,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19510,9 +19580,9 @@
     },
     {
       "channelId": "SkySportsNews.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2bf44c6345ae180efa81b5b0",
+      "id": "chg-cffe9b58e63ceb91ffe04190",
       "new": {
         "categories": [
           "SPORTS"
@@ -19527,7 +19597,7 @@
         ],
         "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
         "name": "Sky Sports News",
-        "order": 462,
+        "order": 465,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19558,9 +19628,9 @@
     },
     {
       "channelId": "SlopesTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-eac97c1793c0f8b29c2b9ca2",
+      "id": "chg-302f0c8458b236c730ceae07",
       "new": {
         "categories": [
           "SPORTS"
@@ -19575,7 +19645,7 @@
         ],
         "logo": "https://i.imgur.com/8bzAfgK.png",
         "name": "Slopes TV",
-        "order": 464,
+        "order": 467,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19606,9 +19676,9 @@
     },
     {
       "channelId": "SomaliNationalTV.so",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-618e357d0b6d19e0d1089441",
+      "id": "chg-b9ecac061e3872bc0c5ba5ad",
       "new": {
         "categories": [
           "GENERAL"
@@ -19623,7 +19693,7 @@
         ],
         "logo": "https://i.imgur.com/2y8gv7V.png",
         "name": "Somali National TV",
-        "order": 288,
+        "order": 290,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19669,9 +19739,9 @@
     },
     {
       "channelId": "SportsFirstTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-bb0275de79ff75ce6373ef4a",
+      "id": "chg-87ed2a0761c20940139058a3",
       "new": {
         "categories": [
           "SPORTS"
@@ -19687,7 +19757,7 @@
         ],
         "logo": "https://i.imgur.com/Vxnwrjm.png",
         "name": "Sports First TV",
-        "order": 465,
+        "order": 468,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19718,9 +19788,9 @@
     },
     {
       "channelId": "SportsGrid.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-865166ff993d91643bfe59df",
+      "id": "chg-4d5e997252eee3b54cd0ae13",
       "new": {
         "categories": [
           "SPORTS"
@@ -19735,7 +19805,7 @@
         ],
         "logo": "https://i.imgur.com/ulGKX30.png",
         "name": "SportsGrid",
-        "order": 466,
+        "order": 469,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19836,9 +19906,9 @@
     },
     {
       "channelId": "Stadium.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9c9027eecbbdd70f79db0d1a",
+      "id": "chg-135b857937ca2050a72757ff",
       "new": {
         "categories": [
           "SPORTS"
@@ -19853,7 +19923,7 @@
         ],
         "logo": "https://i.imgur.com/SnZOiER.png",
         "name": "Stadium",
-        "order": 467,
+        "order": 470,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -19898,9 +19968,9 @@
     },
     {
       "channelId": "Strongman.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-235477a48ba79dcabd2644f4",
+      "id": "chg-4aca36c5750b6dfc78da8d45",
       "new": {
         "categories": [
           "SPORTS"
@@ -19916,7 +19986,7 @@
         ],
         "logo": "https://i.imgur.com/bVQBF6R.png",
         "name": "Strongman",
-        "order": 468,
+        "order": 471,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20212,9 +20282,9 @@
     },
     {
       "channelId": "SudanTV.sd",
-      "detectedAt": "2026-12-06T14:26:01Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b61376d52018c73d7799a690",
+      "id": "chg-1350f32716fa3318f4ae3927",
       "new": {
         "categories": [
           "OTHER"
@@ -20229,7 +20299,7 @@
         ],
         "logo": "https://i.imgur.com/XUPAYAA.png",
         "name": "Sudan TV",
-        "order": 291,
+        "order": 293,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20260,9 +20330,9 @@
     },
     {
       "channelId": "SwerveCombat.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-426d88e4fb61eae93ee8a3c8",
+      "id": "chg-33f7816527b1b53103432bf3",
       "new": {
         "categories": [
           "SPORTS"
@@ -20277,7 +20347,7 @@
         ],
         "logo": "https://i.imgur.com/eFZh7aG.png",
         "name": "Swerve Combat",
-        "order": 470,
+        "order": 473,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20350,9 +20420,9 @@
     },
     {
       "channelId": "SwerveSports.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-cc5e70f6f09f768af7a9476c",
+      "id": "chg-71a924bfa53849d71da5b35c",
       "new": {
         "categories": [
           "SPORTS"
@@ -20367,7 +20437,7 @@
         ],
         "logo": "https://i.imgur.com/GT0Yi2T.png",
         "name": "Swerve Sports",
-        "order": 471,
+        "order": 474,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20412,9 +20482,9 @@
     },
     {
       "channelId": "TODAYAllDay.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-e6604270e31d119896befa28",
+      "id": "chg-4d0e0d1d6ea56bd4a5569e4b",
       "new": {
         "categories": [
           "NEWS"
@@ -20429,7 +20499,7 @@
         ],
         "logo": "https://i.imgur.com/LhbQ8Mr.png",
         "name": "TODAY All Day",
-        "order": 478,
+        "order": 481,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20474,9 +20544,9 @@
     },
     {
       "channelId": "TRTArabi.tr",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9c527946b4173f0b05fe98f9",
+      "id": "chg-1b257efcf1b5897aea863bbf",
       "new": {
         "categories": [
           "NEWS"
@@ -20492,7 +20562,7 @@
         ],
         "logo": "https://i.imgur.com/dEfI2M9.png",
         "name": "TRT Arabi",
-        "order": 530,
+        "order": 533,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20523,9 +20593,9 @@
     },
     {
       "channelId": "TV2.dz",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7b0c385a730b917da0f3c056",
+      "id": "chg-23bb433102fb1e9a4b2fd6cf",
       "new": {
         "categories": [
           "GENERAL"
@@ -20542,7 +20612,7 @@
         ],
         "logo": "https://i.imgur.com/VEb631f.png",
         "name": "TV2",
-        "order": 262,
+        "order": 264,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20573,9 +20643,9 @@
     },
     {
       "channelId": "TVSBowlingNetwork.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-d8f90d8deccaf47669b5f362",
+      "id": "chg-90cd271e53e089da869fc6c5",
       "new": {
         "categories": [
           "SPORTS"
@@ -20590,7 +20660,7 @@
         ],
         "logo": "https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg",
         "name": "TVS Bowling Network",
-        "order": 480,
+        "order": 483,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20621,9 +20691,9 @@
     },
     {
       "channelId": "TVSBoxing.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6788545830b790a9ba884c50",
+      "id": "chg-da07a22a38263ad9682634d5",
       "new": {
         "categories": [
           "SPORTS"
@@ -20638,7 +20708,7 @@
         ],
         "logo": "https://i.imgur.com/30ZoF75.png",
         "name": "TVS Boxing",
-        "order": 481,
+        "order": 484,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20669,9 +20739,9 @@
     },
     {
       "channelId": "TVSClassicSports.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-fb0f5612dc6e245bc9b6ca35",
+      "id": "chg-f6e3020a2a8e025c8a96c054",
       "new": {
         "categories": [
           "SPORTS"
@@ -20686,7 +20756,7 @@
         ],
         "logo": "https://i.imgur.com/auR0Mi6.png",
         "name": "TVS Classic Sports",
-        "order": 482,
+        "order": 485,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20717,9 +20787,9 @@
     },
     {
       "channelId": "TVSSports.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-aac706b31735366b763c9a02",
+      "id": "chg-b2669df08e2e1cdf3048988a",
       "new": {
         "categories": [
           "SPORTS"
@@ -20734,7 +20804,7 @@
         ],
         "logo": "https://i.imgur.com/Lwwq62E.png",
         "name": "TVS Sports",
-        "order": 483,
+        "order": 486,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20765,9 +20835,9 @@
     },
     {
       "channelId": "TVSSportsBureau.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b7d8ea829a6a123c3c23241b",
+      "id": "chg-f478a958a214f7f068b2c16d",
       "new": {
         "categories": [
           "SPORTS"
@@ -20782,7 +20852,7 @@
         ],
         "logo": null,
         "name": "TVS Sports Bureau",
-        "order": 484,
+        "order": 487,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20813,9 +20883,9 @@
     },
     {
       "channelId": "TVSTurbo.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-36ba8818f88ac0b0205b3511",
+      "id": "chg-7e759eb160e950f9e114b680",
       "new": {
         "categories": [
           "SPORTS"
@@ -20830,7 +20900,7 @@
         ],
         "logo": "https://i.imgur.com/7zYIbU1.png",
         "name": "TVS Turbo",
-        "order": 485,
+        "order": 488,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20861,9 +20931,9 @@
     },
     {
       "channelId": "TVSWomenSports.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8acb0691819694e2bcb00c20",
+      "id": "chg-987310575242e9de087c6753",
       "new": {
         "categories": [
           "SPORTS"
@@ -20878,7 +20948,7 @@
         ],
         "logo": "https://i.imgur.com/8hC4PfF.png",
         "name": "TVS Women Sports",
-        "order": 486,
+        "order": 489,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20909,9 +20979,9 @@
     },
     {
       "channelId": "TakbeerTV.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-5f9cffddbc743b2c929f46db",
+      "id": "chg-86e797ffe2d082b1e9e88039",
       "new": {
         "categories": [
           "OTHER"
@@ -20926,7 +20996,7 @@
         ],
         "logo": "https://i.imgur.com/Cvnps2J.jpg",
         "name": "Takbeer TV",
-        "order": 472,
+        "order": 475,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -20998,9 +21068,9 @@
     },
     {
       "channelId": "TeleLiban.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-55e7771d1fbb59bd9885b190",
+      "id": "chg-80a06490980a6bf4fa7d07b2",
       "new": {
         "categories": [
           "GENERAL"
@@ -21015,7 +21085,7 @@
         ],
         "logo": "https://i.imgur.com/5VPYxJi.png",
         "name": "Tele Liban",
-        "order": 229,
+        "order": 231,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21046,9 +21116,9 @@
     },
     {
       "channelId": "TeleTchad.td",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-cdfdb1d63673ea85ed1adbcb",
+      "id": "chg-84b73ea0f4297863cd6fc42a",
       "new": {
         "categories": [
           "GENERAL"
@@ -21064,7 +21134,7 @@
         ],
         "logo": "https://i.imgur.com/udSzfHD.png",
         "name": "Tele Tchad",
-        "order": 529,
+        "order": 532,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21095,9 +21165,9 @@
     },
     {
       "channelId": "TennisChannel.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-060a316210d0cfe65bb201de",
+      "id": "chg-09b154daed771ebd4fae3fa0",
       "new": {
         "categories": [
           "SPORTS"
@@ -21112,7 +21182,7 @@
         ],
         "logo": "https://i.imgur.com/tsljAnY.png",
         "name": "Tennis Channel",
-        "order": 474,
+        "order": 477,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21241,9 +21311,9 @@
     },
     {
       "channelId": "TennisChannel2.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-81035e8eb5831e8ac127f633",
+      "id": "chg-4897c7fcede8d9699d9e0b97",
       "new": {
         "categories": [
           "SPORTS"
@@ -21258,7 +21328,7 @@
         ],
         "logo": "https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png",
         "name": "Tennis Channel 2",
-        "order": 475,
+        "order": 478,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21303,9 +21373,9 @@
     },
     {
       "channelId": "TheFirstTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-6769f4e23ae51751f488769b",
+      "id": "chg-40dcebb6436b7d56365125f4",
       "new": {
         "categories": [
           "NEWS"
@@ -21320,7 +21390,7 @@
         ],
         "logo": "https://i.imgur.com/rOSlp93.png",
         "name": "The First TV",
-        "order": 476,
+        "order": 479,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21393,9 +21463,9 @@
     },
     {
       "channelId": "TheYoungTurks.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-d9f64b2f737bd4e5820cfd87",
+      "id": "chg-3f05cd8cfe96ea9b16e8d041",
       "new": {
         "categories": [
           "NEWS"
@@ -21410,7 +21480,7 @@
         ],
         "logo": "https://i.imgur.com/XDNXJCl.png",
         "name": "The Young Turks",
-        "order": 477,
+        "order": 480,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21503,9 +21573,9 @@
     },
     {
       "channelId": "TopStoriesbyNewsy.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9e1205a630131af09d784974",
+      "id": "chg-021a33e113c8445e50ddcb46",
       "new": {
         "categories": [
           "NEWS"
@@ -21520,7 +21590,7 @@
         ],
         "logo": "https://i.imgur.com/UfN6aAi.png",
         "name": "Top Stories by Newsy",
-        "order": 479,
+        "order": 482,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21551,9 +21621,9 @@
     },
     {
       "channelId": "Turkmenistan.tm",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-298ee29d374438a42f119f04",
+      "id": "chg-2168b555104df51af710eda9",
       "new": {
         "categories": [
           "GENERAL"
@@ -21573,7 +21643,7 @@
         ],
         "logo": "https://i.imgur.com/iBBpBx4.png",
         "name": "Turkmenistan",
-        "order": 531,
+        "order": 534,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21618,9 +21688,9 @@
     },
     {
       "channelId": "UNWebTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-94763d188517ccb5fe57e772",
+      "id": "chg-7d7e69bcc803343463d3a0de",
       "new": {
         "categories": [
           "NEWS"
@@ -21635,7 +21705,7 @@
         ],
         "logo": "https://i.imgur.com/UcAwBep.png",
         "name": "UN Web TV",
-        "order": 487,
+        "order": 490,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21666,9 +21736,9 @@
     },
     {
       "channelId": "UNews.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-a5e155a30e933de0daa0e816",
+      "id": "chg-6595b2a384b55b8946d686af",
       "new": {
         "categories": [
           "NEWS"
@@ -21683,7 +21753,7 @@
         ],
         "logo": null,
         "name": "UNews",
-        "order": 230,
+        "order": 232,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -21929,9 +21999,9 @@
     },
     {
       "channelId": "Unbeaten.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-23d14fcc5b5473d1a47cde68",
+      "id": "chg-659a70429556c4669aa410b4",
       "new": {
         "categories": [
           "SPORTS"
@@ -21946,7 +22016,7 @@
         ],
         "logo": "https://i.imgur.com/LmkNt3v.png",
         "name": "Unbeaten",
-        "order": 488,
+        "order": 491,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22005,9 +22075,9 @@
     },
     {
       "channelId": "VilayetTV.az",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-7f9024a2025884d20edcb171",
+      "id": "chg-686dc006ade37de668cad3ae",
       "new": {
         "categories": [
           "GENERAL"
@@ -22023,7 +22093,7 @@
         ],
         "logo": "https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",
         "name": "Vilayet TV",
-        "order": 532,
+        "order": 535,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22054,9 +22124,9 @@
     },
     {
       "channelId": "VoATV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-428dc5af8c6b61f5d2b757a0",
+      "id": "chg-019be52cefcc95d393b87e78",
       "new": {
         "categories": [
           "NEWS"
@@ -22071,7 +22141,7 @@
         ],
         "logo": "https://i.imgur.com/rtRnlqN.png",
         "name": "VoA TV",
-        "order": 490,
+        "order": 493,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22102,9 +22172,9 @@
     },
     {
       "channelId": "VoiceofLebanon.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-f8942942169caf606fbcd9d6",
+      "id": "chg-4f441f143ee9c1d33ab56acf",
       "new": {
         "categories": [
           "NEWS"
@@ -22119,7 +22189,7 @@
         ],
         "logo": "https://i.imgur.com/f8WcqRY.png",
         "name": "Voice of Lebanon",
-        "order": 231,
+        "order": 233,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22150,9 +22220,9 @@
     },
     {
       "channelId": "W14DKD142.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-8711faf902b8ca35c47deb98",
+      "id": "chg-c8f7890f80b9b890c375605d",
       "new": {
         "categories": [
           "NEWS"
@@ -22167,7 +22237,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/9/98/NewsNetLogo2022.png",
         "name": "W14DK-D 14.2",
-        "order": 491,
+        "order": 494,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22198,9 +22268,9 @@
     },
     {
       "channelId": "WFTSTV321.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-27c5f4fb4aa4dcdc43be15de",
+      "id": "chg-382d791ca9fbe5f906eee0fb",
       "new": {
         "categories": [
           "NEWS"
@@ -22215,7 +22285,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d6/WFTS_Tampa_Bay_28_%282025%2C_horizontal_version%29.svg/960px-WFTS_Tampa_Bay_28_%282025%2C_horizontal_version%29.svg.png",
         "name": "WFTS-TV 32.1",
-        "order": 492,
+        "order": 495,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22246,9 +22316,9 @@
     },
     {
       "channelId": "WPLG101.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-d3578ef0b4bc7af151bc60c2",
+      "id": "chg-4f2dc662c09a007e26552bef",
       "new": {
         "categories": [
           "NEWS"
@@ -22263,7 +22333,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg/500px-WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg.png",
         "name": "WPLG 10.1",
-        "order": 496,
+        "order": 499,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22294,9 +22364,9 @@
     },
     {
       "channelId": "WSOCNow.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-fe1fb83be402cfcafb81cc0a",
+      "id": "chg-baeea6374c7bc944f4d10121",
       "new": {
         "categories": [
           "NEWS"
@@ -22311,7 +22381,7 @@
         ],
         "logo": "https://i.imgur.com/tUb1mdc.png",
         "name": "WSOC Now",
-        "order": 497,
+        "order": 500,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22452,9 +22522,9 @@
     },
     {
       "channelId": "WatarTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9f71d1a34221218291335647",
+      "id": "chg-a6148f8a4411bcb70b837a91",
       "new": {
         "categories": [
           "GENERAL"
@@ -22469,7 +22539,7 @@
         ],
         "logo": "https://i.imgur.com/jdr22Sk.jpeg",
         "name": "Watar TV",
-        "order": 256,
+        "order": 258,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22500,9 +22570,9 @@
     },
     {
       "channelId": "WattanTV.ps",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-244bfb1b42b4d4169c9eb9dd",
+      "id": "chg-2c27a363f53e82678ed923c5",
       "new": {
         "categories": [
           "OTHER"
@@ -22517,7 +22587,7 @@
         ],
         "logo": "https://i.imgur.com/sf2A9vT.png",
         "name": "Wattan TV",
-        "order": 257,
+        "order": 259,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22548,9 +22618,9 @@
     },
     {
       "channelId": "Willow.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-1886175f46cf9d103ef6a65c",
+      "id": "chg-4cbe6587af24764bd2a7d218",
       "new": {
         "categories": [
           "SPORTS"
@@ -22565,7 +22635,7 @@
         ],
         "logo": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
         "name": "Willow",
-        "order": 493,
+        "order": 496,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22791,9 +22861,9 @@
     },
     {
       "channelId": "WorldPokerTour.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-dd3ba12e7de381c3f40c0c20",
+      "id": "chg-c32276554012174689972416",
       "new": {
         "categories": [
           "SPORTS"
@@ -22812,7 +22882,7 @@
         ],
         "logo": "https://i.imgur.com/98kLMjj.png",
         "name": "World Poker Tour",
-        "order": 495,
+        "order": 498,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -22941,9 +23011,9 @@
     },
     {
       "channelId": "XFCTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-dd9ad870faf455c55f046365",
+      "id": "chg-a15d5b1ad784bf4aded1ad1e",
       "new": {
         "categories": [
           "SPORTS"
@@ -22958,7 +23028,7 @@
         ],
         "logo": "https://i.imgur.com/LcfzmG0.png",
         "name": "XFC TV",
-        "order": 498,
+        "order": 501,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23051,9 +23121,9 @@
     },
     {
       "channelId": "ZarinTV.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-b44e70d8b50465fc53871f10",
+      "id": "chg-bd4c0e0421336a9a1d635759",
       "new": {
         "categories": [
           "GENERAL"
@@ -23069,7 +23139,7 @@
         ],
         "logo": null,
         "name": "Zarin TV",
-        "order": 499,
+        "order": 502,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23250,9 +23320,9 @@
     },
     {
       "channelId": "beINSPORTSXTRAenEspanol.us",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-5878ba1def67feab9e2e6d17",
+      "id": "chg-17d32e5b5203afd65dfcfca2",
       "new": {
         "categories": [
           "SPORTS"
@@ -23268,7 +23338,7 @@
         ],
         "logo": "https://i.imgur.com/V562tpO.png",
         "name": "beIN SPORTS XTRA en Espanol",
-        "order": 335,
+        "order": 338,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23312,10 +23382,109 @@
       "type": "ADD_CHANNEL"
     },
     {
-      "channelId": "i24NEWSArabic.il",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "channelId": "beINSports2.qa",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-87855f11c2731e4434ae0aa3",
+      "id": "chg-ec48709f3916adb10282aebf",
+      "new": {
+        "categories": [
+          "SPORTS"
+        ],
+        "country": "قطر",
+        "countryCode": "QA",
+        "description": null,
+        "enabled": true,
+        "id": "beINSports2.qa",
+        "languages": [
+          "ara",
+          "eng",
+          "fra",
+          "tur"
+        ],
+        "logo": "https://i.imgur.com/vUJZSvs.png",
+        "name": "beIN Sports 2",
+        "order": 187,
+        "safety": {
+          "isNsfw": false,
+          "reviewed": true
+        },
+        "streams": [
+          {
+            "geo": {
+              "allowedCountries": [],
+              "blockedCountries": [],
+              "isGeoBlocked": false,
+              "label": null
+            },
+            "priority": 0,
+            "quality": null,
+            "referer": null,
+            "source": "iptv-org",
+            "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+            "userAgent": null
+          }
+        ],
+        "upstreamId": "beINSports2.qa",
+        "website": null
+      },
+      "old": null,
+      "requiresApproval": true,
+      "status": "PENDING",
+      "type": "ADD_CHANNEL"
+    },
+    {
+      "channelId": "beINSportsEnglish2.qa",
+      "detectedAt": "2026-12-16T01:13:23Z",
+      "field": "channel",
+      "id": "chg-cc779967faa9ce38edaf5c7d",
+      "new": {
+        "categories": [
+          "SPORTS"
+        ],
+        "country": "قطر",
+        "countryCode": "QA",
+        "description": null,
+        "enabled": true,
+        "id": "beINSportsEnglish2.qa",
+        "languages": [
+          "eng"
+        ],
+        "logo": "https://i.imgur.com/dWNbCyx.png",
+        "name": "beIN Sports English 2",
+        "order": 188,
+        "safety": {
+          "isNsfw": false,
+          "reviewed": true
+        },
+        "streams": [
+          {
+            "geo": {
+              "allowedCountries": [],
+              "blockedCountries": [],
+              "isGeoBlocked": false,
+              "label": null
+            },
+            "priority": 0,
+            "quality": null,
+            "referer": null,
+            "source": "iptv-org",
+            "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
+            "userAgent": null
+          }
+        ],
+        "upstreamId": "beINSportsEnglish2.qa",
+        "website": null
+      },
+      "old": null,
+      "requiresApproval": true,
+      "status": "PENDING",
+      "type": "ADD_CHANNEL"
+    },
+    {
+      "channelId": "i24NEWSArabic.il",
+      "detectedAt": "2026-12-16T01:13:23Z",
+      "field": "channel",
+      "id": "chg-51e481ad323d31d56e8b5dc7",
       "new": {
         "categories": [
           "NEWS"
@@ -23330,7 +23499,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png",
         "name": "i24NEWS Arabic",
-        "order": 515,
+        "order": 518,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23375,9 +23544,9 @@
     },
     {
       "channelId": "iFilmArabic.ir",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-9ac564b3ec4f982968af9c22",
+      "id": "chg-7ef3009ced4bd4bdddd6832e",
       "new": {
         "categories": [
           "MOVIES"
@@ -23392,7 +23561,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
         "name": "iFilm Arabic",
-        "order": 516,
+        "order": 519,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23423,9 +23592,9 @@
     },
     {
       "channelId": "mfm.lb",
-      "detectedAt": "2026-12-11T21:58:36Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-2090966bbd0292dfb2d3a314",
+      "id": "chg-8101cf05d53b000728661d63",
       "new": {
         "categories": [
           "MUSIC"
@@ -23440,7 +23609,7 @@
         ],
         "logo": "https://www.mtv.com.lb/images/header/mfm-logo.svg",
         "name": "mfm",
-        "order": 214,
+        "order": 216,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23519,9 +23688,9 @@
     },
     {
       "channelId": "talkSPORT.uk",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-3738a14edf267c1b085b1f51",
+      "id": "chg-9c721bf808928673e3757d75",
       "new": {
         "categories": [
           "SPORTS"
@@ -23536,7 +23705,7 @@
         ],
         "logo": "https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png",
         "name": "talkSPORT",
-        "order": 473,
+        "order": 476,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23581,9 +23750,9 @@
     },
     {
       "channelId": "wedotvMovies.ch",
-      "detectedAt": "2026-12-14T22:42:20Z",
+      "detectedAt": "2026-12-16T01:13:23Z",
       "field": "channel",
-      "id": "chg-306dd5e0123ee8ab1ca48423",
+      "id": "chg-f8f455cdb33d36681dcde5ac",
       "new": {
         "categories": [
           "MOVIES"
@@ -23612,7 +23781,7 @@
         ],
         "logo": "https://i.imgur.com/GYw6dpI.png",
         "name": "wedotv Movies",
-        "order": 533,
+        "order": 536,
         "safety": {
           "isNsfw": false,
           "reviewed": true
@@ -23642,12 +23811,12 @@
       "type": "ADD_CHANNEL"
     }
   ],
-  "generatedAt": "2026-12-14T22:42:20Z",
+  "generatedAt": "2026-12-16T01:13:23Z",
   "schemaVersion": 1,
   "summary": {
     "adultRejectedCount": 379,
     "byType": {
-      "ADD_CHANNEL": 354,
+      "ADD_CHANNEL": 357,
       "CHANGE_GEO": 27,
       "CHANGE_LANGUAGES": 1,
       "CHANGE_STREAMS": 21,
@@ -23656,6 +23825,6 @@
       "UPSTREAM_MISSING": 5
     },
     "safetyQuarantinedCount": 0,
-    "totalPending": 409
+    "totalPending": 412
   }
 }
