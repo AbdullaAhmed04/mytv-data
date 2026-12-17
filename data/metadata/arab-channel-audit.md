@@ -1,33 +1,33 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-16T15:58:59Z`
+Generated: `2026-12-17T11:41:33Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
 ## Summary
 
-- Upstream Arab channels: **1109**
-- Eligible candidate channels: **298**
-- Currently approved channels from this upstream set: **149**
-- Excluded before candidate generation: **811**
+- Upstream Arab channels: **1124**
+- Eligible candidate channels: **301**
+- Currently approved channels from this upstream set: **148**
+- Excluded before candidate generation: **823**
 - Hidden safety details: **1**
 
 ## Countries
 
 | Country | Source | Any stream | HTTPS | Valid stream | Candidate | Approved | Excluded | +18 | Safety quarantine | HTTP only | No streams | DMCA | User block |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| اليمن | 23 | 4 | 4 | 4 | 3 | 3 | 20 | 0 | 0 | 0 | 19 | 0 | 1 |
-| السعودية | 167 | 58 | 56 | 56 | 56 | 29 | 111 | 0 | 0 | 1 | 109 | 0 | 0 |
+| اليمن | 25 | 6 | 4 | 4 | 3 | 3 | 22 | 0 | 0 | 2 | 19 | 0 | 1 |
+| السعودية | 167 | 62 | 60 | 60 | 60 | 29 | 107 | 0 | 0 | 1 | 105 | 0 | 0 |
 | مصر | 117 | 20 | 15 | 15 | 15 | 12 | 102 | 0 | 0 | 5 | 97 | 0 | 0 |
 | العراق | 140 | 58 | 55 | 55 | 54 | 2 | 86 | 0 | 0 | 3 | 82 | 0 | 1 |
-| الإمارات | 141 | 61 | 37 | 37 | 37 | 20 | 104 | 1 | 0 | 23 | 79 | 1 | 0 |
+| الإمارات | 145 | 61 | 37 | 37 | 37 | 20 | 108 | 1 | 0 | 23 | 83 | 1 | 0 |
 | الكويت | 26 | 11 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 0 | 15 | 0 | 0 |
-| قطر | 87 | 53 | 18 | 18 | 18 | 15 | 69 | 0 | 0 | 35 | 20 | 14 | 0 |
+| قطر | 95 | 53 | 18 | 18 | 18 | 15 | 77 | 0 | 0 | 35 | 28 | 14 | 0 |
 | الأردن | 62 | 19 | 13 | 13 | 13 | 11 | 49 | 0 | 0 | 6 | 43 | 0 | 0 |
 | لبنان | 49 | 31 | 27 | 27 | 27 | 14 | 22 | 0 | 0 | 4 | 18 | 0 | 0 |
-| سوريا | 30 | 10 | 8 | 8 | 8 | 8 | 22 | 0 | 0 | 2 | 20 | 0 | 0 |
+| سوريا | 29 | 10 | 7 | 7 | 7 | 7 | 22 | 0 | 0 | 3 | 19 | 0 | 0 |
 | فلسطين | 42 | 21 | 18 | 18 | 18 | 0 | 24 | 0 | 0 | 3 | 21 | 0 | 0 |
-| الجزائر | 47 | 14 | 5 | 5 | 5 | 2 | 42 | 0 | 0 | 9 | 33 | 0 | 0 |
+| الجزائر | 48 | 15 | 5 | 5 | 5 | 2 | 43 | 0 | 0 | 10 | 33 | 0 | 0 |
 | البحرين | 6 | 5 | 5 | 5 | 5 | 5 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | جزر القمر | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 0 | 0 |
 | جيبوتي | 8 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 8 | 0 | 0 |
@@ -36,14 +36,15 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | المغرب | 30 | 9 | 6 | 6 | 6 | 6 | 24 | 0 | 0 | 3 | 21 | 0 | 0 |
 | عُمان | 6 | 5 | 5 | 5 | 5 | 5 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | الصومال | 25 | 8 | 5 | 5 | 5 | 0 | 20 | 0 | 0 | 3 | 17 | 0 | 0 |
-| السودان | 31 | 5 | 3 | 3 | 3 | 0 | 28 | 0 | 0 | 2 | 26 | 0 | 0 |
+| السودان | 32 | 5 | 3 | 3 | 3 | 0 | 29 | 0 | 0 | 2 | 27 | 0 | 0 |
 | تونس | 28 | 4 | 4 | 4 | 4 | 3 | 24 | 0 | 0 | 0 | 24 | 0 | 0 |
 
 ## Safe details by country
 
 ### اليمن (YE)
 
-- `NO_STREAMS` — **Aden TV** (`AdenTV.ye`); streams: 0, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **Aden TV** (`AdenTV.ye`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **Yemen Shabab Channel** (`YemenShababChannel.ye`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **AIC TV** (`AICTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al Mahrah TV** (`AlMahrahTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al-Hawyah** (`AlHawyah.ye`); streams: 0, HTTPS: 0, valid: 0
@@ -54,12 +55,13 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Alqubba Alkhadra** (`AlqubbaAlkhadra.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Belqees TV** (`BelqeesTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Hadhramaut TV** (`HadhramautTV.ye`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **Saba TV** (`SabaTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Sheba TV** (`ShebaTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Suhail TV** (`SuhailTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV3ad** (`TV3ad.ye`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **Yaman Kids** (`YamanKids.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Yemen Documentary** (`YemenDocumentary.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Yemen Education** (`YemenEducation.ye`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Yemen Shabab Channel** (`YemenShababChannel.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Yemen TV** (`YemenTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Yemenia TV** (`YemeniaTV.ye`); streams: 0, HTTPS: 0, valid: 0
 - `USER_BLOCKLIST` — **Al Masirah** (`AlMasirah.ye`); streams: 1, HTTPS: 1, valid: 1
@@ -70,18 +72,22 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Abdulmajeed Abdullah** (`AbdulmajeedAbdullah.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Al Alam Al Yawm** (`AlAlamAlYawm.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Al Resalah** (`AlResalah.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Al Riyadh Radio** (`AlRiyadhRadio.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Alkhuzama Radio** (`AlkhuzamaRadio.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Al Riyadh Radio** (`AlRiyadhRadio.sa`); streams: 2, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **Alkhuzama Radio** (`AlkhuzamaRadio.sa`); streams: 2, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **Alwesam TV** (`AlwesamTV.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Asharq Discovery** (`AsharqDiscovery.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Asharq Documentary** (`AsharqDocumentary.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Dr Pal TV** (`DrPalTV.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **KSA Sports 1** (`KSASports1.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **KSA Sports 2** (`KSASports2.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **KSA Sports 3** (`KSASports3.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **KSA Sports 4** (`KSASports4.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **LBC** (`LBC.sa`); streams: 3, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **MBC Loud** (`MBCLoud.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **MBC+ Drama** (`MBCPlusDrama.sa`); streams: 2, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Mohammed Abdo** (`MohammedAbdo.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Movies Thriller** (`MoviesThriller.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Nidae AlIslam Radio** (`NidaeAlIslamRadio.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Nidae AlIslam Radio** (`NidaeAlIslamRadio.sa`); streams: 2, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **Panorama FM** (`PanoramaFM.sa`); streams: 2, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **Rashid AlMajed** (`RashidAlMajed.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Rotana Cinema KSA** (`RotanaCinemaKSA.sa`); streams: 2, HTTPS: 2, valid: 2
@@ -91,8 +97,8 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Rotana Drama** (`RotanaDrama.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Rotana Khalijia** (`RotanaKhalijia.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Rotana Music** (`RotanaMusic.sa`); streams: 2, HTTPS: 2, valid: 2
-- `CANDIDATE_NOT_APPROVED` — **Saudia Radio** (`SaudiaRadio.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Thikrayat TV** (`ThikrayatTV.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Saudia Radio** (`SaudiaRadio.sa`); streams: 2, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **Thikrayat TV** (`ThikrayatTV.sa`); streams: 2, HTTPS: 2, valid: 2
 - `HTTP_ONLY` — **MBC Max** (`MBCMax.sa`); streams: 1, HTTPS: 0, valid: 0
 - `NO_HTTPS_STREAM` — **Rotana FM KSA** (`RotanaFMKSA.sa`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **22 Arab TV** (`22ArabTV.sa`); streams: 0, HTTPS: 0, valid: 0
@@ -163,10 +169,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Iqraa Mukhtarat 1** (`IqraaMukhtarat1.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Kaif TV** (`KaifTV.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Khaliji Comedy** (`KhalijiComedy.sa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **KSA Sports 1** (`KSASports1.sa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **KSA Sports 2** (`KSASports2.sa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **KSA Sports 3** (`KSASports3.sa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **KSA Sports 4** (`KSASports4.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **M+** (`MPlus.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Masah** (`Masah.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **MBC Gaming** (`MBCGaming.sa`); streams: 0, HTTPS: 0, valid: 0
@@ -490,7 +492,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `HTTP_ONLY` — **Nicktoons Arabia** (`NicktoonsArabia.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **OSN Family** (`OSNFamily.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **OSN Mezze** (`OSNMezze.ae`); streams: 1, HTTPS: 0, valid: 0
-- `HTTP_ONLY` — **OSN Movies Action** (`OSNMoviesAction.ae`); streams: 2, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **OSN Movies Action** (`OSNMoviesAction.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **OSN Movies Hollywood** (`OSNMoviesHollywood.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **OSN Series Prime** (`OSNSeriesPrime.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **OSN Showcase** (`OSNShowcase.ae`); streams: 1, HTTPS: 0, valid: 0
@@ -534,6 +536,9 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Dubai TV** (`DubaiTV.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Dubai Zaman** (`DubaiZaman.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **DXB One** (`DXBOne.ae`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **eClutch Access** (`eClutchAccess.ae`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **eClutch Arabic** (`eClutchArabic.ae`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **eClutch Live 1** (`eClutchLive1.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Ellay.com** (`Ellaycom.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Fox Arabia** (`FoxArabia.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Fox Life Middle East** (`FoxLifeMiddleEast.ae`); streams: 0, HTTPS: 0, valid: 0
@@ -555,6 +560,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **OSN Living** (`OSNLiving.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **OSN News** (`OSNNews.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **OSN Pop Up** (`OSNPopUp.ae`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **OSN Showcase Classics** (`OSNShowcaseClassics.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **OSN W** (`OSNW.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **OSN Yahala Aflam** (`OSNYahalaAflam.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Paramount Network MENA** (`ParamountNetworkMENA.ae`); streams: 0, HTTPS: 0, valid: 0
@@ -653,6 +659,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `HTTP_ONLY` — **JeemTV** (`JeemTV.qa`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al Rassoul** (`AlRassoul.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alkass Eleven** (`AlkassEleven.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **Alkass SHOOF 3** (`AlkassSHOOF3.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Be Junior** (`BeJunior.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN 4K** (`beIN4K.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Box Office 1** (`beINBoxOffice1.qa`); streams: 0, HTTPS: 0, valid: 0
@@ -667,6 +674,13 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **beIN Sports Max 1** (`beINSportsMax1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports Max 2** (`beINSportsMax2.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **beIN Sports NBA** (`beINSportsNBA.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports Xtra 3** (`beINSportsXtra3.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports Xtra 4** (`beINSportsXtra4.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports Xtra 5** (`beINSportsXtra5.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports Xtra 6** (`beINSportsXtra6.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports Xtra 7** (`beINSportsXtra7.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports Xtra 8** (`beINSportsXtra8.qa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **beIN Sports Xtra 9** (`beINSportsXtra9.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Dohat Alquran TV** (`DohatAlquranTV.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Qatar Today 1** (`QatarToday1.qa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Qatar Today 2** (`QatarToday2.qa`); streams: 0, HTTPS: 0, valid: 0
@@ -768,6 +782,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 
 - `HTTP_ONLY` — **Alalam News Channel Syria** (`AlalamNewsChannelSyria.sy`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Alikhbaria Syria** (`AlikhbariaSyria.sy`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **Syrian News Channel** (`SyrianNewsChannel.sy`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al-Khabar Tele Site** (`AlKhabarTeleSite.sy`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Almahaliya TV** (`AlmahaliyaTV.sy`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alyaum Channel** (`AlyaumChannel.sy`); streams: 0, HTTPS: 0, valid: 0
@@ -786,7 +801,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Syria One** (`SyriaOne.sy`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Syria Sports TV** (`SyriaSportsTV.sy`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Syrian Educational TV** (`SyrianEducationalTV.sy`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Syrian News Channel** (`SyrianNewsChannel.sy`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Ugarit TV** (`UgaritTV.sy`); streams: 0, HTTPS: 0, valid: 0
 
 ### فلسطين (PS)
@@ -848,7 +862,9 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `HTTP_ONLY` — **El Hayat TV** (`ElHayatTV.dz`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Ennahar TV** (`EnnaharTV.dz`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **One TV** (`OneTV.dz`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **TV3** (`TV3.dz`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al Anis TV** (`AlAnisTV.dz`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **AL24 News International** (`AL24NewsInternational.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alaqaria TV** (`AlaqariaTV.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Alsir TV** (`AlsirTV.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Aures TV** (`AuresTV.dz`); streams: 0, HTTPS: 0, valid: 0
@@ -872,7 +888,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Setif News** (`SetifNews.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Sport Plus HD** (`SportPlusHD.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV1** (`TV1.dz`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **TV3** (`TV3.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV4** (`TV4.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV5** (`TV5.dz`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **TV6** (`TV6.dz`); streams: 0, HTTPS: 0, valid: 0
@@ -1025,6 +1040,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Karari TV** (`KarariTV.sd`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Kassala TV** (`KassalaTV.sd`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Khartoum TV** (`KhartoumTV.sd`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **Kunooz Al-Hilal TV** (`KunoozAlHilalTV.sd`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **ML TV** (`MLTV.sd`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Nile River TV Channel** (`NileRiverTVChannel.sd`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Red Sea Channel** (`RedSeaChannel.sd`); streams: 0, HTTPS: 0, valid: 0
