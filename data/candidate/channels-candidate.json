@@ -10211,6 +10211,58 @@
     },
     {
       "categories": [
+        "GENERAL"
+      ],
+      "country": "سوريا",
+      "countryCode": "SY",
+      "description": null,
+      "enabled": true,
+      "id": "Althania.sy",
+      "languages": [
+        "ara"
+      ],
+      "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+      "name": "Althania",
+      "order": 238,
+      "safety": {
+        "isNsfw": false,
+        "reviewed": true
+      },
+      "streams": [
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 0,
+          "quality": "1080p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
+          "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 1,
+          "quality": null,
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8",
+          "userAgent": null
+        }
+      ],
+      "upstreamId": "Althania.sy",
+      "website": "https://www.althania.tv/"
+    },
+    {
+      "categories": [
         "NEWS"
       ],
       "country": "سوريا",
@@ -10223,7 +10275,7 @@
       ],
       "logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",
       "name": "Halab Today TV",
-      "order": 238,
+      "order": 239,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10276,7 +10328,7 @@
       ],
       "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
       "name": "Prime",
-      "order": 239,
+      "order": 240,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10315,7 +10367,7 @@
       ],
       "logo": "https://i.imgur.com/42noysO.png",
       "name": "Rojava TV",
-      "order": 240,
+      "order": 241,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10354,7 +10406,7 @@
       ],
       "logo": "https://i.imgur.com/JSvJpD8.png",
       "name": "Ronahi TV",
-      "order": 241,
+      "order": 242,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10392,7 +10444,7 @@
       ],
       "logo": "https://i.imgur.com/FjuVuXF.jpeg",
       "name": "Syria TV",
-      "order": 242,
+      "order": 243,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10472,7 +10524,7 @@
       ],
       "logo": "https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4",
       "name": "Welat TV",
-      "order": 243,
+      "order": 244,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10510,7 +10562,7 @@
       ],
       "logo": "https://i.imgur.com/NVOeM3P.png",
       "name": "Al Madina",
-      "order": 244,
+      "order": 245,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10548,7 +10600,7 @@
       ],
       "logo": "https://i.imgur.com/c2bwn4G.png",
       "name": "Al Najah News",
-      "order": 245,
+      "order": 246,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10586,7 +10638,7 @@
       ],
       "logo": "https://i.imgur.com/1xERxmB.png",
       "name": "Fajer TV 1",
-      "order": 246,
+      "order": 247,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10600,6 +10652,20 @@
             "label": null
           },
           "priority": 0,
+          "quality": "1080p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://balance.footballii.ir/hls2/ozfest.m3u8",
+          "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 1,
           "quality": "1080p",
           "referer": null,
           "source": "iptv-org",
@@ -10624,7 +10690,7 @@
       ],
       "logo": "https://i.imgur.com/6B3Cims.png",
       "name": "Falastini TV",
-      "order": 247,
+      "order": 248,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10662,7 +10728,7 @@
       ],
       "logo": "https://i.imgur.com/OyMxcRG.png",
       "name": "Kolalnas TV",
-      "order": 248,
+      "order": 249,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10702,7 +10768,7 @@
       ],
       "logo": "https://i.imgur.com/hRFa03k.png",
       "name": "Ma'an TV",
-      "order": 249,
+      "order": 250,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10740,7 +10806,7 @@
       ],
       "logo": "https://i.imgur.com/GB2Q9kl.png",
       "name": "Musawa Channel",
-      "order": 250,
+      "order": 251,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10778,7 +10844,7 @@
       ],
       "logo": "https://i.imgur.com/AwVHXyC.png",
       "name": "Palestine Edu",
-      "order": 251,
+      "order": 252,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10816,7 +10882,7 @@
       ],
       "logo": "https://i.imgur.com/68llVTZ.png",
       "name": "Palestine Mubasher",
-      "order": 252,
+      "order": 253,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10854,7 +10920,7 @@
       ],
       "logo": "https://i.imgur.com/4B5FvmX.png",
       "name": "Palestine Satellite Channel",
-      "order": 253,
+      "order": 254,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10906,7 +10972,7 @@
       ],
       "logo": "https://i.imgur.com/BS8XXug.png",
       "name": "Palestine Today",
-      "order": 254,
+      "order": 255,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10944,7 +11010,7 @@
       ],
       "logo": "https://i.imgur.com/rzRs0ed.png",
       "name": "Qudsuna TV",
-      "order": 255,
+      "order": 256,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -10982,7 +11048,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Nothing_whitespace_blank.png",
       "name": "Radio Albalad TV",
-      "order": 256,
+      "order": 257,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11020,7 +11086,7 @@
       ],
       "logo": "https://i.imgur.com/6Cx22ya.png",
       "name": "Rajeen TV",
-      "order": 257,
+      "order": 258,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11059,7 +11125,7 @@
       ],
       "logo": "https://i.imgur.com/1d25a9Q.png",
       "name": "Seraj TV",
-      "order": 258,
+      "order": 259,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11097,7 +11163,7 @@
       ],
       "logo": "https://i.imgur.com/4Cyz4Bn.png",
       "name": "Shabab FM",
-      "order": 259,
+      "order": 260,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11135,7 +11201,7 @@
       ],
       "logo": "https://i.imgur.com/jdr22Sk.jpeg",
       "name": "Watar TV",
-      "order": 260,
+      "order": 261,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11173,7 +11239,7 @@
       ],
       "logo": "https://i.imgur.com/sf2A9vT.png",
       "name": "Wattan TV",
-      "order": 261,
+      "order": 262,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11213,7 +11279,7 @@
       ],
       "logo": "https://i.imgur.com/vyVEXYL.png",
       "name": "AL24 News",
-      "order": 262,
+      "order": 263,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11252,7 +11318,7 @@
       ],
       "logo": "https://i.imgur.com/Ki3ySUE.png",
       "name": "CNA",
-      "order": 263,
+      "order": 264,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11304,7 +11370,7 @@
       ],
       "logo": "https://i.imgur.com/cDkIDIA.png",
       "name": "El-Heddaf TV",
-      "order": 264,
+      "order": 265,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11342,7 +11408,7 @@
       ],
       "logo": "https://i.imgur.com/NKR8WFq.png",
       "name": "Elwatania TV",
-      "order": 265,
+      "order": 266,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11382,7 +11448,7 @@
       ],
       "logo": "https://i.imgur.com/VEb631f.png",
       "name": "TV2",
-      "order": 266,
+      "order": 267,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11421,7 +11487,7 @@
       ],
       "logo": "https://i.imgur.com/t6Lmntr.png",
       "name": "Bahrain International",
-      "order": 267,
+      "order": 268,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11459,7 +11525,7 @@
       ],
       "logo": "https://i.imgur.com/er5hOK4.png",
       "name": "Bahrain Quran",
-      "order": 268,
+      "order": 269,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11497,7 +11563,7 @@
       ],
       "logo": "https://i.imgur.com/fBpLsbC.png",
       "name": "Bahrain Sports 1",
-      "order": 269,
+      "order": 270,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11535,7 +11601,7 @@
       ],
       "logo": "https://i.imgur.com/ZkuZmIo.png",
       "name": "Bahrain Sports 2",
-      "order": 270,
+      "order": 271,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11573,7 +11639,7 @@
       ],
       "logo": "https://i.imgur.com/LTD0jIm.png",
       "name": "Bahrain TV",
-      "order": 271,
+      "order": 272,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11611,7 +11677,7 @@
       ],
       "logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU",
       "name": "Al Masar TV",
-      "order": 272,
+      "order": 273,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11649,7 +11715,7 @@
       ],
       "logo": "https://i.imgur.com/KSUny9D.jpeg",
       "name": "Libya Al Wataniya",
-      "order": 273,
+      "order": 274,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11687,7 +11753,7 @@
       ],
       "logo": "https://i.imgur.com/iBAhM2v.png",
       "name": "Tanasuh TV",
-      "order": 274,
+      "order": 275,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11753,7 +11819,7 @@
       ],
       "logo": "https://i.imgur.com/f9pL2NE.png",
       "name": "Wasat TV",
-      "order": 275,
+      "order": 276,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11791,7 +11857,7 @@
       ],
       "logo": "https://i.imgur.com/pnzWYwT.png",
       "name": "Sahara 24",
-      "order": 276,
+      "order": 277,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11830,7 +11896,7 @@
       ],
       "logo": "https://i.imgur.com/MvpntzA.png",
       "name": "2M Monde",
-      "order": 277,
+      "order": 278,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11882,7 +11948,7 @@
       ],
       "logo": "https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png",
       "name": "Chada TV",
-      "order": 278,
+      "order": 279,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11934,7 +12000,7 @@
       ],
       "logo": "https://i.imgur.com/a20DHnj.png",
       "name": "Medi1TV Afrique",
-      "order": 279,
+      "order": 280,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -11986,7 +12052,7 @@
       ],
       "logo": "https://i.imgur.com/3YsZPY6.jpeg",
       "name": "Medi1TV Arabic",
-      "order": 280,
+      "order": 281,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12039,7 +12105,7 @@
       ],
       "logo": "https://i.imgur.com/F5OFQsp.jpeg",
       "name": "Medi1TV Maghreb",
-      "order": 281,
+      "order": 282,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12101,7 +12167,7 @@
       ],
       "logo": "https://i.imgur.com/ZBV6xph.png",
       "name": "StoryChannel TV",
-      "order": 282,
+      "order": 283,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12139,7 +12205,7 @@
       ],
       "logo": "https://i.imgur.com/2FPtYZr.png",
       "name": "Alistiqama TV",
-      "order": 283,
+      "order": 284,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12178,7 +12244,7 @@
       ],
       "logo": "https://i.imgur.com/1omi7p8.png",
       "name": "Oman Sports TV",
-      "order": 284,
+      "order": 285,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12216,7 +12282,7 @@
       ],
       "logo": "https://i.imgur.com/rBftT9x.png",
       "name": "Oman TV",
-      "order": 285,
+      "order": 286,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12268,7 +12334,7 @@
       ],
       "logo": "https://i.imgur.com/b38wNPK.png",
       "name": "Oman TV Cultural",
-      "order": 286,
+      "order": 287,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12306,7 +12372,7 @@
       ],
       "logo": "https://i.imgur.com/UkQTR5b.png",
       "name": "Oman TV Mubashir",
-      "order": 287,
+      "order": 288,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12344,7 +12410,7 @@
       ],
       "logo": "https://i.imgur.com/2tlFMXF.png",
       "name": "Arlaadi TV",
-      "order": 288,
+      "order": 289,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12382,7 +12448,7 @@
       ],
       "logo": "https://i.imgur.com/SEgEYjV.png",
       "name": "Jubbaland TV",
-      "order": 289,
+      "order": 290,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12420,7 +12486,7 @@
       ],
       "logo": "https://i.imgur.com/JEC1J89.png",
       "name": "Saab TV",
-      "order": 290,
+      "order": 291,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12472,7 +12538,7 @@
       ],
       "logo": "https://i.imgur.com/zmVKI26.jpg",
       "name": "SNTV Daljir",
-      "order": 291,
+      "order": 292,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12510,7 +12576,7 @@
       ],
       "logo": "https://i.imgur.com/2y8gv7V.png",
       "name": "Somali National TV",
-      "order": 292,
+      "order": 293,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12548,7 +12614,7 @@
       ],
       "logo": "https://i.imgur.com/aMxID9Q.png",
       "name": "Alzarga TV",
-      "order": 293,
+      "order": 294,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12587,7 +12653,7 @@
       ],
       "logo": "https://i.imgur.com/BH1N6TA.png",
       "name": "Dabanga TV",
-      "order": 294,
+      "order": 295,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12625,7 +12691,7 @@
       ],
       "logo": "https://i.imgur.com/XUPAYAA.png",
       "name": "Sudan TV",
-      "order": 295,
+      "order": 296,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12663,7 +12729,7 @@
       ],
       "logo": "https://i.imgur.com/gNr2V14.png",
       "name": "El Watania 1",
-      "order": 296,
+      "order": 297,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12729,7 +12795,7 @@
       ],
       "logo": "https://i.imgur.com/kgkrD3V.png",
       "name": "El Watania 2",
-      "order": 297,
+      "order": 298,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12767,7 +12833,7 @@
       ],
       "logo": "https://tv.elyssatv.com/logo.png",
       "name": "Elyssa TV",
-      "order": 298,
+      "order": 299,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12805,7 +12871,7 @@
       ],
       "logo": "https://i.imgur.com/GDUykah.png",
       "name": "Mosaique FM",
-      "order": 299,
+      "order": 300,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12844,7 +12910,7 @@
       ],
       "logo": "https://images.axios.com/JiG3RuYBwpU_WZFeU6HHjt03FAU=/111x0:1191x1080/320x320/2023/11/09/1699558891265.jpg",
       "name": "30A Georgia Hollywood Review",
-      "order": 300,
+      "order": 301,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12882,7 +12948,7 @@
       ],
       "logo": "https://i.imgur.com/Lv53nh4.png",
       "name": "30A Golf Kingdom",
-      "order": 301,
+      "order": 302,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12920,7 +12986,7 @@
       ],
       "logo": "https://m.media-amazon.com/images/I/71dgsQwVcNL.png",
       "name": "30A Lionel Nation",
-      "order": 302,
+      "order": 303,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12959,7 +13025,7 @@
       ],
       "logo": "https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801",
       "name": "30A Loomered TV",
-      "order": 303,
+      "order": 304,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -12997,7 +13063,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live",
-      "order": 304,
+      "order": 305,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13049,7 +13115,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 1",
-      "order": 305,
+      "order": 306,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13101,7 +13167,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 10",
-      "order": 306,
+      "order": 307,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13153,7 +13219,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 2",
-      "order": 307,
+      "order": 308,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13205,7 +13271,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 3",
-      "order": 308,
+      "order": 309,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13257,7 +13323,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 4",
-      "order": 309,
+      "order": 310,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13309,7 +13375,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 5",
-      "order": 310,
+      "order": 311,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13361,7 +13427,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 6",
-      "order": 311,
+      "order": 312,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13413,7 +13479,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 7",
-      "order": 312,
+      "order": 313,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13465,7 +13531,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 8",
-      "order": 313,
+      "order": 314,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13517,7 +13583,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "name": "ABC News Live 9",
-      "order": 314,
+      "order": 315,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13569,7 +13635,7 @@
       ],
       "logo": "https://i.imgur.com/V6Kaqha.png",
       "name": "ACC Digital Network",
-      "order": 315,
+      "order": 316,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13635,7 +13701,7 @@
       ],
       "logo": "https://i.imgur.com/lBIq2ZD.png",
       "name": "ACL Cornhole TV",
-      "order": 316,
+      "order": 317,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13675,7 +13741,7 @@
       ],
       "logo": "https://i.imgur.com/r8MmFRX.png",
       "name": "Afghanistan International",
-      "order": 317,
+      "order": 318,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13713,7 +13779,7 @@
       ],
       "logo": "https://i.imgur.com/M8ZuzeB.png",
       "name": "Al Hayat TV",
-      "order": 318,
+      "order": 319,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13751,7 +13817,7 @@
       ],
       "logo": "https://i.imgur.com/UjOxwdd.png",
       "name": "Al Hiwar TV",
-      "order": 319,
+      "order": 320,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13789,7 +13855,7 @@
       ],
       "logo": "https://i.imgur.com/7L0l0iY.png",
       "name": "Al-Fady TV",
-      "order": 320,
+      "order": 321,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13827,7 +13893,7 @@
       ],
       "logo": "https://i.imgur.com/dtXLXiI.jpg",
       "name": "Alkalema TV",
-      "order": 321,
+      "order": 322,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13865,7 +13931,7 @@
       ],
       "logo": "https://i.imgur.com/90ykspa.png",
       "name": "Alkarma TV Australia",
-      "order": 322,
+      "order": 323,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13917,7 +13983,7 @@
       ],
       "logo": "https://i.imgur.com/yUEuQA2.png",
       "name": "Alkarma TV Family",
-      "order": 323,
+      "order": 324,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13955,7 +14021,7 @@
       ],
       "logo": "https://i.imgur.com/6OmNw5A.png",
       "name": "Alkarma TV Middle East",
-      "order": 324,
+      "order": 325,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -13993,7 +14059,7 @@
       ],
       "logo": "https://i.imgur.com/pnm60bq.png",
       "name": "Alkarma TV North America & Canada",
-      "order": 325,
+      "order": 326,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14031,7 +14097,7 @@
       ],
       "logo": "https://i.imgur.com/bJLKkou.png",
       "name": "Alkarma TV Praise",
-      "order": 326,
+      "order": 327,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14069,7 +14135,7 @@
       ],
       "logo": "https://i.imgur.com/t2ZkRbr.png",
       "name": "Alkarma TV Talmaza Discipleship",
-      "order": 327,
+      "order": 328,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14107,7 +14173,7 @@
       ],
       "logo": "https://i.imgur.com/kpuO8m7.png",
       "name": "Alkarma TV Youth & English",
-      "order": 328,
+      "order": 329,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14146,7 +14212,7 @@
       ],
       "logo": "https://i.imgur.com/3pUik3b.png",
       "name": "Almagd TV Middle East",
-      "order": 329,
+      "order": 330,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14185,7 +14251,7 @@
       ],
       "logo": "https://i.imgur.com/3pUik3b.png",
       "name": "Almagd TV North America",
-      "order": 330,
+      "order": 331,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14224,7 +14290,7 @@
       ],
       "logo": null,
       "name": "America's Voice",
-      "order": 331,
+      "order": 332,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14262,7 +14328,7 @@
       ],
       "logo": "https://i.imgur.com/C4w0eYC.png",
       "name": "America's Voice News",
-      "order": 332,
+      "order": 333,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14300,7 +14366,7 @@
       ],
       "logo": "https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png",
       "name": "American Ninja Warrior",
-      "order": 333,
+      "order": 334,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14366,7 +14432,7 @@
       ],
       "logo": "https://i.imgur.com/pwM5txv.png",
       "name": "ATVSat",
-      "order": 334,
+      "order": 335,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14418,7 +14484,7 @@
       ],
       "logo": "https://static.wikia.nocookie.net/babyfirsttv/images/5/56/BabyFirst_Logo_2019.png/revision/latest?cb=20260612182539",
       "name": "BabyFirst",
-      "order": 335,
+      "order": 336,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14464,7 +14530,7 @@
       ],
       "logo": "https://i.imgur.com/4BDJ5FT.png",
       "name": "BabyTV",
-      "order": 336,
+      "order": 337,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14516,7 +14582,7 @@
       ],
       "logo": "https://i.imgur.com/ScyTG6P.png",
       "name": "BBC Arabic",
-      "order": 337,
+      "order": 338,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14640,7 +14706,7 @@
       ],
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BBC-logo_2000_X_1125_Transparent.png",
       "name": "BBC News",
-      "order": 338,
+      "order": 339,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14776,7 +14842,7 @@
       ],
       "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
       "name": "beIN SPORTS XTRA",
-      "order": 339,
+      "order": 340,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14857,7 +14923,7 @@
       ],
       "logo": "https://i.imgur.com/V562tpO.png",
       "name": "beIN SPORTS XTRA en Espanol",
-      "order": 340,
+      "order": 341,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14909,7 +14975,7 @@
       ],
       "logo": "https://i.imgur.com/m80uxdz.png",
       "name": "BEK News",
-      "order": 341,
+      "order": 342,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14947,7 +15013,7 @@
       ],
       "logo": "https://i.imgur.com/1l3t5jd.png",
       "name": "BEK Sports",
-      "order": 342,
+      "order": 343,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -14985,7 +15051,7 @@
       ],
       "logo": "https://i.imgur.com/VBKoLHk.png",
       "name": "Bellator MMA",
-      "order": 343,
+      "order": 344,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15023,7 +15089,7 @@
       ],
       "logo": "https://i.imgur.com/BZijfKh.png",
       "name": "Billiard TV",
-      "order": 344,
+      "order": 345,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15061,7 +15127,7 @@
       ],
       "logo": "https://i.imgur.com/GwxneSQ.png",
       "name": "Blaze Live",
-      "order": 345,
+      "order": 346,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15099,7 +15165,7 @@
       ],
       "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
       "name": "Botflix News Network",
-      "order": 346,
+      "order": 347,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15138,7 +15204,7 @@
       ],
       "logo": "https://i.imgur.com/PF71rdZ.png",
       "name": "BX Inform",
-      "order": 347,
+      "order": 348,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15176,7 +15242,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
       "name": "CBS News 24/7",
-      "order": 348,
+      "order": 349,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15312,7 +15378,7 @@
       ],
       "logo": "https://i.imgur.com/jy3UfCe.png",
       "name": "CBS News Baltimore",
-      "order": 349,
+      "order": 350,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15364,7 +15430,7 @@
       ],
       "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512",
       "name": "CBS News Bay Area",
-      "order": 350,
+      "order": 351,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15416,7 +15482,7 @@
       ],
       "logo": "https://i.imgur.com/9un7R3N.png",
       "name": "CBS News Boston",
-      "order": 351,
+      "order": 352,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15496,7 +15562,7 @@
       ],
       "logo": "https://i.imgur.com/qGbVQir.png",
       "name": "CBS News Chicago",
-      "order": 352,
+      "order": 353,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15562,7 +15628,7 @@
       ],
       "logo": "https://i.imgur.com/2oyYwBw.png",
       "name": "CBS News Colorado",
-      "order": 353,
+      "order": 354,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15614,7 +15680,7 @@
       ],
       "logo": "https://i.imgur.com/cMels2Y.png",
       "name": "CBS News Detroit",
-      "order": 354,
+      "order": 355,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15680,7 +15746,7 @@
       ],
       "logo": "https://i.imgur.com/klULxMV.png",
       "name": "CBS News Los Angeles",
-      "order": 355,
+      "order": 356,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15760,7 +15826,7 @@
       ],
       "logo": "https://i.imgur.com/DExbVa9.png",
       "name": "CBS News Miami",
-      "order": 356,
+      "order": 357,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15826,7 +15892,7 @@
       ],
       "logo": "https://i.imgur.com/ubxwfMY.png",
       "name": "CBS News Minnesota",
-      "order": 357,
+      "order": 358,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15878,7 +15944,7 @@
       ],
       "logo": "https://i.imgur.com/bpc4v0u.png",
       "name": "CBS News New York",
-      "order": 358,
+      "order": 359,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15958,7 +16024,7 @@
       ],
       "logo": "https://i.imgur.com/FmtTbNY.png",
       "name": "CBS News Philly",
-      "order": 359,
+      "order": 360,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -15996,7 +16062,7 @@
       ],
       "logo": "https://i.imgur.com/Un9IrUh.png",
       "name": "CBS News Pittsburgh",
-      "order": 360,
+      "order": 361,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16048,7 +16114,7 @@
       ],
       "logo": "https://i.imgur.com/0e1kSGX.png",
       "name": "CBS News Sacramento",
-      "order": 361,
+      "order": 362,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16100,7 +16166,7 @@
       ],
       "logo": "https://i.imgur.com/eMjutHS.png",
       "name": "CBS Sports Golazo Network",
-      "order": 362,
+      "order": 363,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16152,7 +16218,7 @@
       ],
       "logo": "https://i.imgur.com/q8BENJg.png",
       "name": "CBS Sports HQ",
-      "order": 363,
+      "order": 364,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16204,7 +16270,7 @@
       ],
       "logo": "https://i.imgur.com/tuP9GW8.png",
       "name": "Cheddar News",
-      "order": 364,
+      "order": 365,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16257,7 +16323,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",
       "name": "CNBC UK",
-      "order": 365,
+      "order": 366,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16309,7 +16375,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png",
       "name": "CNN",
-      "order": 366,
+      "order": 367,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16323,7 +16389,7 @@
             "label": null
           },
           "priority": 0,
-          "quality": "1080p",
+          "quality": "720p",
           "referer": null,
           "source": "iptv-org",
           "url": "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
@@ -16356,6 +16422,20 @@
           "source": "iptv-org",
           "url": "https://p13.usnlive.com/stream/cnn.m3u8",
           "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 3,
+          "quality": "432p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8",
+          "userAgent": null
         }
       ],
       "upstreamId": "CNN.us",
@@ -16375,7 +16455,7 @@
       ],
       "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
       "name": "CNN Headlines",
-      "order": 367,
+      "order": 368,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16415,7 +16495,7 @@
       ],
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
       "name": "CNN International",
-      "order": 368,
+      "order": 369,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16481,7 +16561,7 @@
       ],
       "logo": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
       "name": "CNN Originals",
-      "order": 369,
+      "order": 370,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16519,7 +16599,7 @@
       ],
       "logo": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",
       "name": "DAZN Combat",
-      "order": 370,
+      "order": 371,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16557,7 +16637,7 @@
       ],
       "logo": "https://i.imgur.com/SFYhgrt.png",
       "name": "DraftKings Network",
-      "order": 371,
+      "order": 372,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16610,7 +16690,7 @@
       ],
       "logo": "https://i.imgur.com/dtrTfZC.png",
       "name": "Dunya News UK",
-      "order": 372,
+      "order": 373,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16649,7 +16729,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Entertainment_Tonight_2021.svg/960px-Entertainment_Tonight_2021.svg.png",
       "name": "Entertainment Tonight",
-      "order": 373,
+      "order": 374,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16701,7 +16781,7 @@
       ],
       "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
       "name": "ESPN8: The Ocho",
-      "order": 374,
+      "order": 375,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16739,7 +16819,7 @@
       ],
       "logo": "https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png",
       "name": "Eurovision Sport",
-      "order": 375,
+      "order": 376,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16782,7 +16862,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
       "name": "FIFA+",
-      "order": 376,
+      "order": 377,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16918,7 +16998,7 @@
       ],
       "logo": "https://i.ibb.co/LhpwRm8V/GB3800009-F0-20251028-T010335-SQUARE.png",
       "name": "FIFA+ Women",
-      "order": 377,
+      "order": 378,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -16956,7 +17036,7 @@
       ],
       "logo": "https://i.imgur.com/ESV6qgH.png",
       "name": "FITE 24/7",
-      "order": 378,
+      "order": 379,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17008,7 +17088,7 @@
       ],
       "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
       "name": "FloHockey",
-      "order": 379,
+      "order": 380,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17046,7 +17126,7 @@
       ],
       "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png",
       "name": "FloRacing",
-      "order": 380,
+      "order": 381,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17085,7 +17165,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png",
       "name": "Fox Deportes",
-      "order": 381,
+      "order": 382,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17123,7 +17203,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
       "name": "Fox News Channel",
-      "order": 382,
+      "order": 383,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17175,7 +17255,7 @@
       ],
       "logo": "https://radio.foxnews.com/wp-content/uploads/2017/10/default_logo-150x150.png",
       "name": "Fox News Radio",
-      "order": 383,
+      "order": 384,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17213,7 +17293,7 @@
       ],
       "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/fs1_logo_2015_blue-4k_2.png",
       "name": "Fox Sports 1",
-      "order": 384,
+      "order": 385,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17251,7 +17331,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/FS2_logo_2015.svg/960px-FS2_logo_2015.svg.png",
       "name": "Fox Sports 2",
-      "order": 385,
+      "order": 386,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17289,7 +17369,7 @@
       ],
       "logo": "https://i.imgur.com/Qq6heRq.png",
       "name": "Free Speech TV",
-      "order": 386,
+      "order": 387,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17327,7 +17407,7 @@
       ],
       "logo": "https://i.imgur.com/yvUjOI3.png",
       "name": "FTF Sports",
-      "order": 387,
+      "order": 388,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17395,7 +17475,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png",
       "name": "Fubo Sports Network",
-      "order": 388,
+      "order": 389,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17447,7 +17527,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png",
       "name": "GB News",
-      "order": 389,
+      "order": 390,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17584,7 +17664,7 @@
       ],
       "logo": "https://i.imgur.com/tS7Ub7i.png",
       "name": "Glory Kickboxing",
-      "order": 390,
+      "order": 391,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17622,7 +17702,7 @@
       ],
       "logo": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png",
       "name": "Golazo Network",
-      "order": 391,
+      "order": 392,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17660,7 +17740,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Golf_Channel_logo_2025.svg/960px-Golf_Channel_logo_2025.svg.png",
       "name": "Golf Channel",
-      "order": 392,
+      "order": 393,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17699,7 +17779,7 @@
       ],
       "logo": "https://i.imgur.com/bM4VZDH.png",
       "name": "Hala London",
-      "order": 393,
+      "order": 394,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17737,7 +17817,7 @@
       ],
       "logo": "https://i.imgur.com/TY6sx5W.png",
       "name": "HBCU-GO Sports",
-      "order": 394,
+      "order": 395,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17776,7 +17856,7 @@
       ],
       "logo": "https://i.imgur.com/oVNjFoj.png",
       "name": "HollyWire",
-      "order": 395,
+      "order": 396,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17828,7 +17908,7 @@
       ],
       "logo": "https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj",
       "name": "Lacrosse TV",
-      "order": 396,
+      "order": 397,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17866,7 +17946,7 @@
       ],
       "logo": "https://ml.globenewswire.com/Resource/Download/93a3878f-0cee-4b51-b851-bd519049af8d",
       "name": "Lindell TV",
-      "order": 397,
+      "order": 398,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -17918,7 +17998,7 @@
       ],
       "logo": "https://i.imgur.com/1JnyzHv.png",
       "name": "LiveNOW from FOX",
-      "order": 398,
+      "order": 399,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18040,7 +18120,7 @@
       ],
       "logo": "https://i.imgur.com/fbrQpC4.png",
       "name": "LLBN TV Arabic",
-      "order": 399,
+      "order": 400,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18078,7 +18158,7 @@
       ],
       "logo": "https://static.wikia.nocookie.net/logopedia/images/3/33/Local_Now_2020.svg",
       "name": "Local Now",
-      "order": 400,
+      "order": 401,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18116,7 +18196,7 @@
       ],
       "logo": "https://i.imgur.com/h8DioXU.png",
       "name": "Logos TV",
-      "order": 401,
+      "order": 402,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18168,7 +18248,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png",
       "name": "Marquee Sports Network",
-      "order": 402,
+      "order": 403,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18207,7 +18287,7 @@
       ],
       "logo": "https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png",
       "name": "Master Chefs Academy TV",
-      "order": 403,
+      "order": 404,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18246,7 +18326,7 @@
       ],
       "logo": "https://i.imgur.com/CiA3plN.png",
       "name": "MBC 1 USA",
-      "order": 404,
+      "order": 405,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18285,7 +18365,7 @@
       ],
       "logo": "https://i.imgur.com/PVt8OPN.png",
       "name": "MBC 3 USA",
-      "order": 405,
+      "order": 406,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18323,7 +18403,7 @@
       ],
       "logo": "https://i.imgur.com/g5PWnqp.png",
       "name": "MBC Drama USA",
-      "order": 406,
+      "order": 407,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18361,7 +18441,7 @@
       ],
       "logo": "https://i.imgur.com/o2elx0u.png",
       "name": "MBC Masr USA",
-      "order": 407,
+      "order": 408,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18399,7 +18479,7 @@
       ],
       "logo": "https://i.imgur.com/ym3su2J.png",
       "name": "MLB",
-      "order": 408,
+      "order": 409,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18452,7 +18532,7 @@
       ],
       "logo": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
       "name": "Monster Jam",
-      "order": 409,
+      "order": 410,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18574,7 +18654,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/MS_NOW_logo.svg/960px-MS_NOW_logo.svg.png",
       "name": "MS NOW",
-      "order": 410,
+      "order": 411,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18631,7 +18711,7 @@
       ],
       "logo": "https://i.imgur.com/bYiRfAg.png",
       "name": "MTA1 World",
-      "order": 411,
+      "order": 412,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18675,7 +18755,7 @@
       ],
       "logo": "https://i.imgur.com/aVts0sz.png",
       "name": "MTA2 Europe",
-      "order": 412,
+      "order": 413,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18713,7 +18793,7 @@
       ],
       "logo": "https://i.imgur.com/m3PEldJ.png",
       "name": "MTA3 Al-Arabia",
-      "order": 413,
+      "order": 414,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18756,7 +18836,7 @@
       ],
       "logo": "https://i.imgur.com/nhCNPJI.png",
       "name": "MTA6 Asia",
-      "order": 414,
+      "order": 415,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18800,7 +18880,7 @@
       ],
       "logo": "https://i.imgur.com/3Nl8Tpu.png",
       "name": "MTA7 Asia",
-      "order": 415,
+      "order": 416,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18839,7 +18919,7 @@
       ],
       "logo": null,
       "name": "Muslim Network TV",
-      "order": 416,
+      "order": 417,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18877,7 +18957,7 @@
       ],
       "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png",
       "name": "MUTV",
-      "order": 417,
+      "order": 418,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18915,7 +18995,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
       "name": "NBA TV",
-      "order": 418,
+      "order": 419,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -18967,7 +19047,7 @@
       ],
       "logo": "https://i.imgur.com/lw2THVt.png",
       "name": "NBC News NOW",
-      "order": 419,
+      "order": 420,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19075,7 +19155,7 @@
       ],
       "logo": "https://i.imgur.com/EzNf2Yx.png",
       "name": "NBC Sports NOW",
-      "order": 420,
+      "order": 421,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19157,7 +19237,7 @@
       ],
       "logo": "https://i.imgur.com/MfyRQCs.png",
       "name": "News of the World",
-      "order": 421,
+      "order": 422,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19237,7 +19317,7 @@
       ],
       "logo": "https://i.imgur.com/d6xQiaf.png",
       "name": "News12 Bronx",
-      "order": 422,
+      "order": 423,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19275,7 +19355,7 @@
       ],
       "logo": "https://i.imgur.com/fvcOzzK.png",
       "name": "News12 Brooklyn",
-      "order": 423,
+      "order": 424,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19313,7 +19393,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
       "name": "News12 Conneticut",
-      "order": 424,
+      "order": 425,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19351,7 +19431,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
       "name": "News12 Hudson Valley",
-      "order": 425,
+      "order": 426,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19389,7 +19469,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
       "name": "News12 Long Island",
-      "order": 426,
+      "order": 427,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19427,7 +19507,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
       "name": "News12 New Jersey",
-      "order": 427,
+      "order": 428,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19465,7 +19545,7 @@
       ],
       "logo": "https://i.imgur.com/Ez7qAZP.png",
       "name": "News12 New York",
-      "order": 428,
+      "order": 429,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19517,7 +19597,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
       "name": "News12 Westchester",
-      "order": 429,
+      "order": 430,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19555,7 +19635,7 @@
       ],
       "logo": "https://i.ibb.co/n8m2mcsV/news12plus-CT.jpg",
       "name": "News12+ Connecticut",
-      "order": 430,
+      "order": 431,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19593,7 +19673,7 @@
       ],
       "logo": "https://i.ibb.co/cKkdC203/news12plus-HV.jpg",
       "name": "News12+ Hudson Valley",
-      "order": 431,
+      "order": 432,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19631,7 +19711,7 @@
       ],
       "logo": "https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg",
       "name": "News12+ Long Island",
-      "order": 432,
+      "order": 433,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19683,7 +19763,7 @@
       ],
       "logo": "https://i.ibb.co/qYCVcWDV/news12plus-NJ.jpg",
       "name": "News12+ New Jersey",
-      "order": 433,
+      "order": 434,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19721,7 +19801,7 @@
       ],
       "logo": "https://i.ibb.co/tThKYM09/news12plus-NYC.jpg",
       "name": "News12+ New York",
-      "order": 434,
+      "order": 435,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19759,7 +19839,7 @@
       ],
       "logo": "https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png",
       "name": "Newsmax 2",
-      "order": 435,
+      "order": 436,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19895,7 +19975,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png",
       "name": "Newsmax TV",
-      "order": 436,
+      "order": 437,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -19975,7 +20055,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Newsy_2021.svg/960px-Newsy_2021.svg.png",
       "name": "Newsy",
-      "order": 437,
+      "order": 438,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20027,7 +20107,7 @@
       ],
       "logo": "https://i.imgur.com/mPGtwAP.png",
       "name": "NFL Channel",
-      "order": 438,
+      "order": 439,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20079,7 +20159,7 @@
       ],
       "logo": "https://i.imgur.com/UNZ8bef.png",
       "name": "NHL Network",
-      "order": 439,
+      "order": 440,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20117,7 +20197,7 @@
       ],
       "logo": "https://i.imgur.com/jZgcm4k.png",
       "name": "NHRA TV",
-      "order": 440,
+      "order": 441,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20157,7 +20237,7 @@
       ],
       "logo": "https://i.imgur.com/8m8gy0n.png",
       "name": "NowMedia Television",
-      "order": 441,
+      "order": 442,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20212,7 +20292,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png",
       "name": "NTD TV English",
-      "order": 442,
+      "order": 443,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20306,7 +20386,7 @@
       ],
       "logo": "https://i.imgur.com/T9VhMAD.png",
       "name": "OAN Plus",
-      "order": 443,
+      "order": 444,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20414,7 +20494,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/84/One_America_News_Network_logo.svg/960px-One_America_News_Network_logo.svg.png",
       "name": "One America News Network",
-      "order": 444,
+      "order": 445,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20466,7 +20546,7 @@
       ],
       "logo": "https://i.imgur.com/9S9k4IK.png",
       "name": "Overtime",
-      "order": 445,
+      "order": 446,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20518,7 +20598,7 @@
       ],
       "logo": "https://i.imgur.com/736QREy.png",
       "name": "Pac-12 Insider",
-      "order": 446,
+      "order": 447,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20598,7 +20678,7 @@
       ],
       "logo": "https://i.imgur.com/A4gqEmG.png",
       "name": "Payvand TV",
-      "order": 447,
+      "order": 448,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20650,7 +20730,7 @@
       ],
       "logo": "https://i.imgur.com/gUxH97E.png",
       "name": "PBR RidePass",
-      "order": 448,
+      "order": 449,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20702,7 +20782,7 @@
       ],
       "logo": "https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png",
       "name": "PFL MMA",
-      "order": 449,
+      "order": 450,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20782,7 +20862,7 @@
       ],
       "logo": "https://i.imgur.com/J0TY9dG.png",
       "name": "PGA Tour",
-      "order": 450,
+      "order": 451,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20904,7 +20984,7 @@
       ],
       "logo": "https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg",
       "name": "Pickleball TV",
-      "order": 451,
+      "order": 452,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20942,7 +21022,7 @@
       ],
       "logo": "https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoPNG.png",
       "name": "Pluto TV Competition",
-      "order": 452,
+      "order": 453,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -20980,7 +21060,7 @@
       ],
       "logo": "https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png",
       "name": "Pluto TV Snooker 900",
-      "order": 453,
+      "order": 454,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21018,7 +21098,7 @@
       ],
       "logo": "https://i.imgur.com/1603HED.png",
       "name": "PokerGo",
-      "order": 454,
+      "order": 455,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21056,7 +21136,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg",
       "name": "Racer Network",
-      "order": 455,
+      "order": 456,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21122,7 +21202,7 @@
       ],
       "logo": "https://i.imgur.com/CurtYvn.png",
       "name": "Racer Select",
-      "order": 456,
+      "order": 457,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21188,7 +21268,7 @@
       ],
       "logo": "https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png",
       "name": "Rally TV",
-      "order": 457,
+      "order": 458,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21268,7 +21348,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
       "name": "Real America's Voice",
-      "order": 458,
+      "order": 459,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21362,7 +21442,7 @@
       ],
       "logo": "https://i.imgur.com/6eQ2nCJ.png",
       "name": "Reuters TV",
-      "order": 459,
+      "order": 460,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21458,7 +21538,7 @@
       ],
       "logo": "https://i.imgur.com/xsm8mMd.png",
       "name": "REV'N Action",
-      "order": 460,
+      "order": 461,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21511,7 +21591,7 @@
       ],
       "logo": "https://i.imgur.com/OxbIla4.png",
       "name": "Right Now TV",
-      "order": 461,
+      "order": 462,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21564,7 +21644,7 @@
       ],
       "logo": "https://image.roku.com/developer_channels/prod/8389e15af8fe49ac7c36d201c24ebf62fbe5b22897c2879ca26ae936e0ed308d.png",
       "name": "Safeer TV",
-      "order": 462,
+      "order": 463,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21602,7 +21682,7 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/KTSF_Channel_26_logo.png",
       "name": "Salem News Channel",
-      "order": 463,
+      "order": 464,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21711,7 +21791,7 @@
       ],
       "logo": "https://i.imgur.com/8FZsNyK.png",
       "name": "SC Currents",
-      "order": 464,
+      "order": 465,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21749,7 +21829,7 @@
       ],
       "logo": "https://i.imgur.com/W0Jvi5o.png",
       "name": "Scripps News",
-      "order": 465,
+      "order": 466,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21843,7 +21923,7 @@
       ],
       "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",
       "name": "Sky Sports F1",
-      "order": 466,
+      "order": 467,
       "safety": {
         "isNsfw": false,
         "reviewed": true
@@ -21866,44 +21946,6 @@
       ],
       "upstreamId": "SkySportsF1.uk",
       "website": null
-    },
-    {
-      "categories": [
-        "SPORTS"
-      ],
-      "country": "المملكة المتحدة",
-      "countryCode": "UK",
-      "description": null,
-      "enabled": true,
-      "id": "SkySportsFootball.uk",
-      "languages": [
-        "eng"
-      ],
-      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
-      "name": "Sky Sports Football",
-      "order": 467,
-      "safety": {
-        "isNsfw": false,
-        "reviewed": true
-      },
-      "streams": [
-        {
-          "geo": {
-            "allowedCountries": [],
-            "blockedCountries": [],
-            "isGeoBlocked": false,
-            "label": null
-          },
-          "priority": 0,
-          "quality": null,
-          "referer": null,
-          "source": "iptv-org",
-          "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
-          "userAgent": null
-        }
-      ],
-      "upstreamId": "SkySportsFootball.uk",
-      "website": "https://www.skysports.com/"
     },
     {
       "categories": [
@@ -22623,20 +22665,6 @@
           "referer": null,
           "source": "iptv-org",
           "url": "https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8",
-          "userAgent": null
-        },
-        {
-          "geo": {
-            "allowedCountries": [],
-            "blockedCountries": [],
-            "isGeoBlocked": false,
-            "label": null
-          },
-          "priority": 1,
-          "quality": "720p",
-          "referer": null,
-          "source": "iptv-org",
-          "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8",
           "userAgent": null
         }
       ],
@@ -25846,7 +25874,7 @@
     "SD",
     "TN"
   ],
-  "generatedAt": "2026-12-18T11:20:36Z",
+  "generatedAt": "2026-12-19T10:47:12Z",
   "schemaVersion": 1,
   "version": 10
 }
