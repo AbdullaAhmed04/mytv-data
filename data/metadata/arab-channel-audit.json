@@ -1349,7 +1349,7 @@
     {
       "approvedCurrentChannels": 12,
       "candidateChannels": 14,
-      "channelsWithAnyStream": 26,
+      "channelsWithAnyStream": 28,
       "channelsWithHttpsStream": 14,
       "channelsWithValidStream": 14,
       "country": "مصر",
@@ -1457,6 +1457,22 @@
           "channelId": "Mazzika.eg",
           "httpsStreamCount": 0,
           "name": "Mazzika",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MixBelAraby.eg",
+          "httpsStreamCount": 0,
+          "name": "Mix Bel Araby",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MixOne.eg",
+          "httpsStreamCount": 0,
+          "name": "Mix One",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -1910,22 +1926,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MixBelAraby.eg",
-          "httpsStreamCount": 0,
-          "name": "Mix Bel Araby",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MixOne.eg",
-          "httpsStreamCount": 0,
-          "name": "Mix One",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "NileCinema.eg",
           "httpsStreamCount": 0,
           "name": "Nile Cinema",
@@ -2211,12 +2211,12 @@
         "APPROVED": 12,
         "CANDIDATE_NOT_APPROVED": 2,
         "DMCA": 0,
-        "HTTP_ONLY": 12,
+        "HTTP_ONLY": 14,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 92,
+        "NO_STREAMS": 90,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -3364,7 +3364,7 @@
       "channelsWithValidStream": 37,
       "country": "الإمارات",
       "countryCode": "AE",
-      "excludedBeforeCandidate": 110,
+      "excludedBeforeCandidate": 109,
       "hiddenDetailsCount": 1,
       "items": [
         {
@@ -3502,14 +3502,6 @@
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
-        },
-        {
-          "channelId": "MBCAction.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC Action",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
         },
         {
           "channelId": "AlSafwa.ae",
@@ -3992,14 +3984,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "eClutchLive2.ae",
-          "httpsStreamCount": 0,
-          "name": "eClutch Live 2",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "Ellaycom.ae",
           "httpsStreamCount": 0,
           "name": "Ellay.com",
@@ -4051,6 +4035,14 @@
           "channelId": "MBC2.ae",
           "httpsStreamCount": 0,
           "name": "MBC 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBCAction.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC Action",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4380,7 +4372,7 @@
         "ADULT_REJECTED": 1,
         "APPROVED": 20,
         "CANDIDATE_NOT_APPROVED": 17,
-        "DMCA": 1,
+        "DMCA": 0,
         "HTTP_ONLY": 25,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
@@ -4391,7 +4383,7 @@
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
       },
-      "upstreamChannels": 147
+      "upstreamChannels": 146
     },
     {
       "approvedCurrentChannels": 10,
@@ -5222,7 +5214,7 @@
     {
       "approvedCurrentChannels": 11,
       "candidateChannels": 13,
-      "channelsWithAnyStream": 19,
+      "channelsWithAnyStream": 20,
       "channelsWithHttpsStream": 13,
       "channelsWithValidStream": 13,
       "country": "الأردن",
@@ -5245,6 +5237,14 @@
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
+        },
+        {
+          "channelId": "AlMamlakaTV.jo",
+          "httpsStreamCount": 0,
+          "name": "Al Mamlaka TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
         },
         {
           "channelId": "AlerthAlnabawiChannel.jo",
@@ -5314,14 +5314,6 @@
           "channelId": "AlHakikaTV.jo",
           "httpsStreamCount": 0,
           "name": "Al Hakika TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlMamlakaTV.jo",
-          "httpsStreamCount": 0,
-          "name": "Al Mamlaka TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5644,12 +5636,12 @@
         "APPROVED": 11,
         "CANDIDATE_NOT_APPROVED": 2,
         "DMCA": 0,
-        "HTTP_ONLY": 6,
+        "HTTP_ONLY": 7,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 43,
+        "NO_STREAMS": 42,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -6207,11 +6199,11 @@
         },
         {
           "channelId": "FajerTV1.ps",
-          "httpsStreamCount": 2,
+          "httpsStreamCount": 1,
           "name": "Fajer TV 1",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 2
+          "validStreamCount": 1
         },
         {
           "channelId": "FalastiniTV.ps",
@@ -8260,7 +8252,7 @@
     {
       "approvedCurrentChannels": 3,
       "candidateChannels": 4,
-      "channelsWithAnyStream": 4,
+      "channelsWithAnyStream": 9,
       "channelsWithHttpsStream": 4,
       "channelsWithValidStream": 4,
       "country": "تونس",
@@ -8277,6 +8269,46 @@
           "validStreamCount": 1
         },
         {
+          "channelId": "AttessiaTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Attessia TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "ElhiwarEttounsiTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Elhiwar Ettounsi TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "HannibalTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Hannibal TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TelvzaTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Telvza TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TunisnaTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Tunisna TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "AlInsenTV.tn",
           "httpsStreamCount": 0,
           "name": "Al Insen TV",
@@ -8288,14 +8320,6 @@
           "channelId": "AlJanoubiyaTV.tn",
           "httpsStreamCount": 0,
           "name": "Al Janoubiya TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AttessiaTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Attessia TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -8325,25 +8349,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "ElhiwarEttounsiTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Elhiwar Ettounsi TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "EssaidaTV.tn",
           "httpsStreamCount": 0,
           "name": "Essaida TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "HannibalTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Hannibal TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -8405,14 +8413,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "TelvzaTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Telvza TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "TT1.tn",
           "httpsStreamCount": 0,
           "name": "TT1",
@@ -8432,14 +8432,6 @@
           "channelId": "TunisieImmobilierTV.tn",
           "httpsStreamCount": 0,
           "name": "Tunisie Immobilier TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TunisnaTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Tunisna TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -8474,12 +8466,12 @@
         "APPROVED": 3,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 0,
-        "HTTP_ONLY": 0,
+        "HTTP_ONLY": 5,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 24,
+        "NO_STREAMS": 19,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8487,33 +8479,33 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-19T10:47:12Z",
+  "generatedAt": "2026-12-20T10:51:06Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 301,
-    "channelsWithAnyStream": 431,
+    "channelsWithAnyStream": 439,
     "channelsWithHttpsStream": 303,
     "channelsWithValidStream": 303,
-    "excludedBeforeCandidate": 830,
+    "excludedBeforeCandidate": 829,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 152,
-      "DMCA": 15,
-      "HTTP_ONLY": 126,
+      "DMCA": 14,
+      "HTTP_ONLY": 134,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 685,
+      "NO_STREAMS": 677,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
     },
-    "upstreamChannels": 1131
+    "upstreamChannels": 1130
   }
 }
