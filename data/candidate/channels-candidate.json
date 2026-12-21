@@ -9522,20 +9522,6 @@
             "label": null
           },
           "priority": 0,
-          "quality": "1080p",
-          "referer": null,
-          "source": "iptv-org",
-          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8",
-          "userAgent": null
-        },
-        {
-          "geo": {
-            "allowedCountries": [],
-            "blockedCountries": [],
-            "isGeoBlocked": false,
-            "label": null
-          },
-          "priority": 1,
           "quality": "540p",
           "referer": null,
           "source": "iptv-org",
@@ -25784,7 +25770,7 @@
     "SD",
     "TN"
   ],
-  "generatedAt": "2026-12-20T10:51:06Z",
+  "generatedAt": "2026-12-21T13:00:12Z",
   "schemaVersion": 1,
   "version": 10
 }

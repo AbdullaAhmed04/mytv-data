@@ -3359,12 +3359,12 @@
     {
       "approvedCurrentChannels": 20,
       "candidateChannels": 37,
-      "channelsWithAnyStream": 63,
+      "channelsWithAnyStream": 65,
       "channelsWithHttpsStream": 37,
       "channelsWithValidStream": 37,
       "country": "الإمارات",
       "countryCode": "AE",
-      "excludedBeforeCandidate": 109,
+      "excludedBeforeCandidate": 110,
       "hiddenDetailsCount": 1,
       "items": [
         {
@@ -3568,9 +3568,25 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "MBC2.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC 2",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "MBC3.ae",
           "httpsStreamCount": 0,
           "name": "MBC 3",
+          "rawStreamCount": 2,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBCAction.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC Action",
           "rawStreamCount": 2,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -4032,17 +4048,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MBC2.ae",
+          "channelId": "MBCPluse.ae",
           "httpsStreamCount": 0,
-          "name": "MBC 2",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MBCAction.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC Action",
+          "name": "MBC+ e&",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4373,17 +4381,17 @@
         "APPROVED": 20,
         "CANDIDATE_NOT_APPROVED": 17,
         "DMCA": 0,
-        "HTTP_ONLY": 25,
+        "HTTP_ONLY": 27,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 83,
+        "NO_STREAMS": 82,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
       },
-      "upstreamChannels": 146
+      "upstreamChannels": 147
     },
     {
       "approvedCurrentChannels": 10,
@@ -6538,7 +6546,7 @@
     {
       "approvedCurrentChannels": 2,
       "candidateChannels": 5,
-      "channelsWithAnyStream": 15,
+      "channelsWithAnyStream": 16,
       "channelsWithHttpsStream": 5,
       "channelsWithValidStream": 5,
       "country": "الجزائر",
@@ -6638,6 +6646,14 @@
           "channelId": "OneTV.dz",
           "httpsStreamCount": 0,
           "name": "One TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TV1.dz",
+          "httpsStreamCount": 0,
+          "name": "TV1",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -6851,14 +6867,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "TV1.dz",
-          "httpsStreamCount": 0,
-          "name": "TV1",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "TV4.dz",
           "httpsStreamCount": 0,
           "name": "TV4",
@@ -6928,12 +6936,12 @@
         "APPROVED": 2,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 10,
+        "HTTP_ONLY": 11,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 34,
+        "NO_STREAMS": 33,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -7480,7 +7488,7 @@
     {
       "approvedCurrentChannels": 6,
       "candidateChannels": 6,
-      "channelsWithAnyStream": 9,
+      "channelsWithAnyStream": 14,
       "channelsWithHttpsStream": 6,
       "channelsWithValidStream": 6,
       "country": "المغرب",
@@ -7492,6 +7500,22 @@
           "channelId": "2M.ma",
           "httpsStreamCount": 0,
           "name": "2M",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "2MMENA.ma",
+          "httpsStreamCount": 0,
+          "name": "2M MENA",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AflamTV.ma",
+          "httpsStreamCount": 0,
+          "name": "Aflam TV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -7513,19 +7537,27 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "2MMENA.ma",
+          "channelId": "LaayouneTV.ma",
           "httpsStreamCount": 0,
-          "name": "2M MENA",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
+          "name": "Laayoune TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
         {
-          "channelId": "AflamTV.ma",
+          "channelId": "TamazightTV.ma",
           "httpsStreamCount": 0,
-          "name": "Aflam TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
+          "name": "Tamazight TV",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TeleMaroc.ma",
+          "httpsStreamCount": 0,
+          "name": "Tele Maroc",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
         {
@@ -7633,14 +7665,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "LaayouneTV.ma",
-          "httpsStreamCount": 0,
-          "name": "Laayoune TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "M24TV.ma",
           "httpsStreamCount": 0,
           "name": "M24 TV",
@@ -7663,22 +7687,6 @@
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
-        },
-        {
-          "channelId": "TamazightTV.ma",
-          "httpsStreamCount": 0,
-          "name": "Tamazight TV",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TeleMaroc.ma",
-          "httpsStreamCount": 0,
-          "name": "Tele Maroc",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
         }
       ],
       "reasons": {
@@ -7686,12 +7694,12 @@
         "APPROVED": 6,
         "CANDIDATE_NOT_APPROVED": 0,
         "DMCA": 0,
-        "HTTP_ONLY": 3,
+        "HTTP_ONLY": 8,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 21,
+        "NO_STREAMS": 16,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8479,33 +8487,33 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-20T10:51:06Z",
+  "generatedAt": "2026-12-21T13:00:12Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 301,
-    "channelsWithAnyStream": 439,
+    "channelsWithAnyStream": 447,
     "channelsWithHttpsStream": 303,
     "channelsWithValidStream": 303,
-    "excludedBeforeCandidate": 829,
+    "excludedBeforeCandidate": 830,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 152,
       "DMCA": 14,
-      "HTTP_ONLY": 134,
+      "HTTP_ONLY": 142,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 677,
+      "NO_STREAMS": 670,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
     },
-    "upstreamChannels": 1130
+    "upstreamChannels": 1131
   }
 }
