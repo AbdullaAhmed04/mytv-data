@@ -3358,13 +3358,13 @@
     },
     {
       "approvedCurrentChannels": 20,
-      "candidateChannels": 37,
-      "channelsWithAnyStream": 65,
-      "channelsWithHttpsStream": 37,
-      "channelsWithValidStream": 37,
+      "candidateChannels": 39,
+      "channelsWithAnyStream": 67,
+      "channelsWithHttpsStream": 39,
+      "channelsWithValidStream": 39,
       "country": "الإمارات",
       "countryCode": "AE",
-      "excludedBeforeCandidate": 110,
+      "excludedBeforeCandidate": 108,
       "hiddenDetailsCount": 1,
       "items": [
         {
@@ -3499,6 +3499,22 @@
           "channelId": "WatarRadio.ae",
           "httpsStreamCount": 1,
           "name": "Watar Radio",
+          "rawStreamCount": 1,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
+        {
+          "channelId": "ZeeAflam.ae",
+          "httpsStreamCount": 1,
+          "name": "Zee Aflam",
+          "rawStreamCount": 1,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
+        {
+          "channelId": "ZeeAlwan.ae",
+          "httpsStreamCount": 1,
+          "name": "Zee Alwan",
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
@@ -3715,7 +3731,7 @@
           "channelId": "StarWorldMiddleEast.ae",
           "httpsStreamCount": 0,
           "name": "Star World Middle East",
-          "rawStreamCount": 1,
+          "rawStreamCount": 2,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
@@ -4048,9 +4064,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MBCPluse.ae",
+          "channelId": "MBCPlusEtisalat.ae",
           "httpsStreamCount": 0,
-          "name": "MBC+ e&",
+          "name": "MBC+ Etisalat",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4344,22 +4360,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "ZeeAflam.ae",
-          "httpsStreamCount": 0,
-          "name": "Zee Aflam",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ZeeAlwan.ae",
-          "httpsStreamCount": 0,
-          "name": "Zee Alwan",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "ZeeTVMiddleEast.ae",
           "httpsStreamCount": 0,
           "name": "Zee TV Middle East",
@@ -4379,14 +4379,14 @@
       "reasons": {
         "ADULT_REJECTED": 1,
         "APPROVED": 20,
-        "CANDIDATE_NOT_APPROVED": 17,
+        "CANDIDATE_NOT_APPROVED": 19,
         "DMCA": 0,
         "HTTP_ONLY": 27,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 82,
+        "NO_STREAMS": 80,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -6546,7 +6546,7 @@
     {
       "approvedCurrentChannels": 2,
       "candidateChannels": 5,
-      "channelsWithAnyStream": 16,
+      "channelsWithAnyStream": 15,
       "channelsWithHttpsStream": 5,
       "channelsWithValidStream": 5,
       "country": "الجزائر",
@@ -6590,14 +6590,6 @@
           "channelId": "AmouYazidTV.dz",
           "httpsStreamCount": 0,
           "name": "Amou Yazid TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "BahiaTV.dz",
-          "httpsStreamCount": 0,
-          "name": "Bahia TV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -6710,6 +6702,14 @@
           "channelId": "AuresTV.dz",
           "httpsStreamCount": 0,
           "name": "Aures TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "BahiaTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Bahia TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6936,12 +6936,12 @@
         "APPROVED": 2,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 11,
+        "HTTP_ONLY": 10,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 33,
+        "NO_STREAMS": 34,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8487,29 +8487,29 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-21T13:00:12Z",
+  "generatedAt": "2026-12-22T12:42:50Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
-    "candidateChannels": 301,
-    "channelsWithAnyStream": 447,
-    "channelsWithHttpsStream": 303,
-    "channelsWithValidStream": 303,
-    "excludedBeforeCandidate": 830,
+    "candidateChannels": 303,
+    "channelsWithAnyStream": 448,
+    "channelsWithHttpsStream": 305,
+    "channelsWithValidStream": 305,
+    "excludedBeforeCandidate": 828,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
-      "CANDIDATE_NOT_APPROVED": 152,
+      "CANDIDATE_NOT_APPROVED": 154,
       "DMCA": 14,
-      "HTTP_ONLY": 142,
+      "HTTP_ONLY": 141,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 670,
+      "NO_STREAMS": 669,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
