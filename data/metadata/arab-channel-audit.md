@@ -1,6 +1,6 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-22T12:42:50Z`
+Generated: `2026-12-23T12:20:16Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
@@ -20,7 +20,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | السعودية | 167 | 62 | 60 | 60 | 60 | 29 | 107 | 0 | 0 | 1 | 105 | 0 | 0 |
 | مصر | 118 | 28 | 14 | 14 | 14 | 12 | 104 | 0 | 0 | 14 | 90 | 0 | 0 |
 | العراق | 140 | 58 | 55 | 55 | 54 | 2 | 86 | 0 | 0 | 3 | 82 | 0 | 1 |
-| الإمارات | 147 | 67 | 39 | 39 | 39 | 20 | 108 | 1 | 0 | 27 | 80 | 0 | 0 |
+| الإمارات | 147 | 68 | 39 | 39 | 39 | 20 | 108 | 1 | 0 | 28 | 79 | 0 | 0 |
 | الكويت | 26 | 14 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 3 | 12 | 0 | 0 |
 | قطر | 95 | 62 | 18 | 18 | 18 | 15 | 77 | 0 | 0 | 44 | 19 | 14 | 0 |
 | الأردن | 62 | 20 | 13 | 13 | 13 | 11 | 49 | 0 | 0 | 7 | 42 | 0 | 0 |
@@ -491,6 +491,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `HTTP_ONLY` — **MBC 2** (`MBC2.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **MBC 3** (`MBC3.ae`); streams: 2, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **MBC Action** (`MBCAction.ae`); streams: 2, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **MBC+ Etisalat** (`MBCPlusEtisalat.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **MBC+ Power** (`MBCPlusPower.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **MBC+ Variety** (`MBCPlusVariety.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Nick Jr. Arabia** (`NickJrArabia.ae`); streams: 1, HTTPS: 0, valid: 0
@@ -548,7 +549,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Hawas TV** (`HawasTV.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Just Vogue TV** (`JustVogueTV.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Majid** (`Majid.ae`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **MBC+ Etisalat** (`MBCPlusEtisalat.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Media Office** (`MediaOffice.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Music Now** (`MusicNow.ae`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Narayana TV** (`NarayanaTV.ae`); streams: 0, HTTPS: 0, valid: 0

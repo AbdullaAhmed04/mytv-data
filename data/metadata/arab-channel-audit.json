@@ -3359,7 +3359,7 @@
     {
       "approvedCurrentChannels": 20,
       "candidateChannels": 39,
-      "channelsWithAnyStream": 67,
+      "channelsWithAnyStream": 68,
       "channelsWithHttpsStream": 39,
       "channelsWithValidStream": 39,
       "country": "الإمارات",
@@ -3604,6 +3604,14 @@
           "httpsStreamCount": 0,
           "name": "MBC Action",
           "rawStreamCount": 2,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBCPlusEtisalat.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC+ Etisalat",
+          "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
@@ -4064,14 +4072,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MBCPlusEtisalat.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC+ Etisalat",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "MediaOffice.ae",
           "httpsStreamCount": 0,
           "name": "Media Office",
@@ -4381,12 +4381,12 @@
         "APPROVED": 20,
         "CANDIDATE_NOT_APPROVED": 19,
         "DMCA": 0,
-        "HTTP_ONLY": 27,
+        "HTTP_ONLY": 28,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 80,
+        "NO_STREAMS": 79,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8487,14 +8487,14 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-22T12:42:50Z",
+  "generatedAt": "2026-12-23T12:20:16Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
     "candidateChannels": 303,
-    "channelsWithAnyStream": 448,
+    "channelsWithAnyStream": 449,
     "channelsWithHttpsStream": 305,
     "channelsWithValidStream": 305,
     "excludedBeforeCandidate": 828,
@@ -8504,12 +8504,12 @@
       "APPROVED": 149,
       "CANDIDATE_NOT_APPROVED": 154,
       "DMCA": 14,
-      "HTTP_ONLY": 141,
+      "HTTP_ONLY": 142,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 669,
+      "NO_STREAMS": 668,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
