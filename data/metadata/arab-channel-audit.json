@@ -1354,7 +1354,7 @@
       "channelsWithValidStream": 14,
       "country": "مصر",
       "countryCode": "EG",
-      "excludedBeforeCandidate": 104,
+      "excludedBeforeCandidate": 106,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -1489,6 +1489,22 @@
           "channelId": "3yoonTV.eg",
           "httpsStreamCount": 0,
           "name": "3yoon TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "5Kids.eg",
+          "httpsStreamCount": 0,
+          "name": "5Kids",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "5Movies.eg",
+          "httpsStreamCount": 0,
+          "name": "5Movies",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -2216,12 +2232,12 @@
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 90,
+        "NO_STREAMS": 92,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
       },
-      "upstreamChannels": 118
+      "upstreamChannels": 120
     },
     {
       "approvedCurrentChannels": 2,
@@ -7131,7 +7147,7 @@
       "channelsWithValidStream": 4,
       "country": "ليبيا",
       "countryCode": "LY",
-      "excludedBeforeCandidate": 22,
+      "excludedBeforeCandidate": 23,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -7263,6 +7279,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "LibyaTripoly.ly",
+          "httpsStreamCount": 0,
+          "name": "Libya Tripoly",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "NewLibyaChannel.ly",
           "httpsStreamCount": 0,
           "name": "New Libya Channel",
@@ -7321,12 +7345,12 @@
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 22,
+        "NO_STREAMS": 23,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
       },
-      "upstreamChannels": 26
+      "upstreamChannels": 27
     },
     {
       "approvedCurrentChannels": 0,
@@ -8487,7 +8511,7 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-23T12:20:16Z",
+  "generatedAt": "2026-12-24T12:29:12Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
@@ -8497,7 +8521,7 @@
     "channelsWithAnyStream": 449,
     "channelsWithHttpsStream": 305,
     "channelsWithValidStream": 305,
-    "excludedBeforeCandidate": 828,
+    "excludedBeforeCandidate": 831,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
@@ -8509,11 +8533,11 @@
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 668,
+      "NO_STREAMS": 671,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
     },
-    "upstreamChannels": 1131
+    "upstreamChannels": 1134
   }
 }
