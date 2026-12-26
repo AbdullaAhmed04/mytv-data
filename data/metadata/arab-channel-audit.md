@@ -1,6 +1,6 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-25T12:15:24Z`
+Generated: `2026-12-26T11:41:56Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
@@ -480,7 +480,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Sharjah Sports** (`SharjahSports.ae`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Sharjah TV** (`SharjahTV.ae`); streams: 2, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **Watar Radio** (`WatarRadio.ae`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Zee Aflam** (`ZeeAflam.ae`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Zee Aflam** (`ZeeAflam.ae`); streams: 2, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Zee Alwan** (`ZeeAlwan.ae`); streams: 1, HTTPS: 1, valid: 1
 - `HTTP_ONLY` — **Al Safwa** (`AlSafwa.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Al Yawm** (`AlYawm.ae`); streams: 1, HTTPS: 0, valid: 0

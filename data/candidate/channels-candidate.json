@@ -2571,7 +2571,7 @@
             "label": null
           },
           "priority": 1,
-          "quality": null,
+          "quality": "540p",
           "referer": null,
           "source": "iptv-org",
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
@@ -3161,7 +3161,7 @@
             "label": null
           },
           "priority": 1,
-          "quality": null,
+          "quality": "540p",
           "referer": null,
           "source": "iptv-org",
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8",
@@ -6562,7 +6562,7 @@
             "label": null
           },
           "priority": 0,
-          "quality": null,
+          "quality": "1080p",
           "referer": null,
           "source": "iptv-org",
           "url": "https://pmchls.wns.live/hls/stream.m3u8",
@@ -11935,7 +11935,7 @@
             "label": null
           },
           "priority": 1,
-          "quality": null,
+          "quality": "540p",
           "referer": null,
           "source": "iptv-org",
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
@@ -25726,7 +25726,7 @@
     "SD",
     "TN"
   ],
-  "generatedAt": "2026-12-25T12:15:24Z",
+  "generatedAt": "2026-12-26T11:41:56Z",
   "schemaVersion": 1,
   "version": 10
 }

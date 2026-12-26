@@ -3523,7 +3523,7 @@
           "channelId": "ZeeAflam.ae",
           "httpsStreamCount": 1,
           "name": "Zee Aflam",
-          "rawStreamCount": 1,
+          "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -8519,7 +8519,7 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-25T12:15:24Z",
+  "generatedAt": "2026-12-26T11:41:56Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",

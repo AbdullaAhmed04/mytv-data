@@ -4,9 +4,9 @@
   "changes": [
     {
       "channelId": "2MMonde.ma",
-      "detectedAt": "2026-11-24T15:53:54Z",
+      "detectedAt": "2026-12-26T11:41:56Z",
       "field": "streams",
-      "id": "chg-1f5a563cdeaf9b322507e10c",
+      "id": "chg-2572523564a8066b5c47d7e4",
       "new": [
         {
           "geo": {
@@ -30,7 +30,7 @@
             "label": null
           },
           "priority": 1,
-          "quality": null,
+          "quality": "540p",
           "referer": null,
           "source": "iptv-org",
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
@@ -12178,9 +12178,9 @@
     },
     {
       "channelId": "MBCMasr.eg",
-      "detectedAt": "2026-11-24T15:53:54Z",
+      "detectedAt": "2026-12-26T11:41:56Z",
       "field": "streams",
-      "id": "chg-7b2b5f3d4e012a76abe69a62",
+      "id": "chg-e6ca9f5c251d4eea7a61b3ae",
       "new": [
         {
           "geo": {
@@ -12204,7 +12204,7 @@
             "label": null
           },
           "priority": 1,
-          "quality": null,
+          "quality": "540p",
           "referer": null,
           "source": "iptv-org",
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8",
@@ -16501,9 +16501,9 @@
     },
     {
       "channelId": "PMC.ae",
-      "detectedAt": "2026-12-18T11:20:36Z",
+      "detectedAt": "2026-12-26T11:41:56Z",
       "field": "channel",
-      "id": "chg-f7409b3c8913fff388190f2a",
+      "id": "chg-5e17f528c7442ab75c00c1e7",
       "new": {
         "categories": [
           "MUSIC"
@@ -16532,7 +16532,7 @@
               "label": null
             },
             "priority": 0,
-            "quality": null,
+            "quality": "1080p",
             "referer": null,
             "source": "iptv-org",
             "url": "https://pmchls.wns.live/hls/stream.m3u8",
@@ -18798,9 +18798,9 @@
     },
     {
       "channelId": "RotanaMusic.sa",
-      "detectedAt": "2026-12-17T11:41:33Z",
+      "detectedAt": "2026-12-26T11:41:56Z",
       "field": "channel",
-      "id": "chg-c67ed4b02695f0adb7f330ea",
+      "id": "chg-d1e1a81116bbcf8eaa5d5432",
       "new": {
         "categories": [
           "MUSIC"
@@ -18843,7 +18843,7 @@
               "label": null
             },
             "priority": 1,
-            "quality": null,
+            "quality": "540p",
             "referer": null,
             "source": "iptv-org",
             "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
@@ -24408,7 +24408,7 @@
       "type": "ADD_CHANNEL"
     }
   ],
-  "generatedAt": "2026-12-25T12:15:24Z",
+  "generatedAt": "2026-12-26T11:41:56Z",
   "schemaVersion": 1,
   "summary": {
     "adultRejectedCount": 379,
