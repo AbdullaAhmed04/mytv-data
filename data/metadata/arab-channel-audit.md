@@ -1,15 +1,15 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-26T11:41:56Z`
+Generated: `2026-12-27T11:48:54Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
 ## Summary
 
-- Upstream Arab channels: **1135**
+- Upstream Arab channels: **1136**
 - Eligible candidate channels: **302**
 - Currently approved channels from this upstream set: **149**
-- Excluded before candidate generation: **833**
+- Excluded before candidate generation: **834**
 - Hidden safety details: **1**
 
 ## Countries
@@ -24,7 +24,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | الكويت | 26 | 14 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 3 | 12 | 0 | 0 |
 | قطر | 95 | 62 | 18 | 18 | 18 | 15 | 77 | 0 | 0 | 44 | 19 | 14 | 0 |
 | الأردن | 62 | 19 | 12 | 12 | 12 | 11 | 50 | 0 | 0 | 7 | 43 | 0 | 0 |
-| لبنان | 50 | 31 | 27 | 27 | 27 | 14 | 23 | 0 | 0 | 4 | 19 | 0 | 0 |
+| لبنان | 51 | 31 | 27 | 27 | 27 | 14 | 24 | 0 | 0 | 4 | 20 | 0 | 0 |
 | سوريا | 31 | 11 | 8 | 8 | 8 | 8 | 23 | 0 | 0 | 3 | 20 | 0 | 0 |
 | فلسطين | 42 | 21 | 18 | 18 | 18 | 0 | 24 | 0 | 0 | 3 | 21 | 0 | 0 |
 | الجزائر | 49 | 16 | 5 | 5 | 5 | 2 | 44 | 0 | 0 | 11 | 33 | 0 | 0 |
@@ -37,7 +37,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | عُمان | 6 | 5 | 5 | 5 | 5 | 5 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | الصومال | 25 | 8 | 5 | 5 | 5 | 0 | 20 | 0 | 0 | 3 | 17 | 0 | 0 |
 | السودان | 32 | 5 | 3 | 3 | 3 | 0 | 29 | 0 | 0 | 2 | 27 | 0 | 0 |
-| تونس | 28 | 9 | 4 | 4 | 4 | 3 | 24 | 0 | 0 | 5 | 19 | 0 | 0 |
+| تونس | 28 | 11 | 4 | 4 | 4 | 3 | 24 | 0 | 0 | 7 | 17 | 0 | 0 |
 
 ## Safe details by country
 
@@ -481,7 +481,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Sharjah TV** (`SharjahTV.ae`); streams: 2, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **Watar Radio** (`WatarRadio.ae`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Zee Aflam** (`ZeeAflam.ae`); streams: 2, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Zee Alwan** (`ZeeAlwan.ae`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Zee Alwan** (`ZeeAlwan.ae`); streams: 3, HTTPS: 1, valid: 1
 - `HTTP_ONLY` — **Al Safwa** (`AlSafwa.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Al Yawm** (`AlYawm.ae`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Cartoon Network Arabic** (`CartoonNetworkArabic.ae`); streams: 1, HTTPS: 0, valid: 0
@@ -767,6 +767,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `HTTP_ONLY` — **Senses TV** (`SensesTV.lb`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **A TV** (`ATV.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al-waad TV** (`AlwaadTV.lb`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **arab-i** (`arabi.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Dot TV Lebanon** (`DotTVLebanon.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Falestinona Channel** (`FalestinonaChannel.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Hawacom TV** (`HawacomTV.lb`); streams: 0, HTTPS: 0, valid: 0
@@ -1068,12 +1069,13 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 ### تونس (TN)
 
 - `CANDIDATE_NOT_APPROVED` — **Elyssa TV** (`ElyssaTV.tn`); streams: 1, HTTPS: 1, valid: 1
+- `HTTP_ONLY` — **Al Insen TV** (`AlInsenTV.tn`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Attessia TV** (`AttessiaTV.tn`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Elhiwar Ettounsi TV** (`ElhiwarEttounsiTV.tn`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Hannibal TV** (`HannibalTV.tn`); streams: 1, HTTPS: 0, valid: 0
+- `HTTP_ONLY` — **Nessma El Jadida** (`NessmaElJadida.tn`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Telvza TV** (`TelvzaTV.tn`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Tunisna TV** (`TunisnaTV.tn`); streams: 1, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Al Insen TV** (`AlInsenTV.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Al Janoubiya TV** (`AlJanoubiyaTV.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Baya TV** (`BayaTV.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Carthage+** (`CarthagePlus.tn`); streams: 0, HTTPS: 0, valid: 0
@@ -1082,7 +1084,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **IFM TV** (`IFMTV.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Jawhara TV** (`JawharaTV.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Nefzawa TV** (`NefzawaTV.tn`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Nessma El Jadida** (`NessmaElJadida.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Radio Nationale Visuelle** (`RadioNationaleVisuelle.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Sahel TV** (`SahelTV.tn`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **SPLTV** (`SPLTV.tn`); streams: 0, HTTPS: 0, valid: 0

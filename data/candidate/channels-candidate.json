@@ -12773,20 +12773,6 @@
           "source": "iptv-org",
           "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
           "userAgent": null
-        },
-        {
-          "geo": {
-            "allowedCountries": [],
-            "blockedCountries": [],
-            "isGeoBlocked": false,
-            "label": null
-          },
-          "priority": 2,
-          "quality": "1080i",
-          "referer": null,
-          "source": "iptv-org",
-          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
-          "userAgent": null
         }
       ],
       "upstreamId": "ElWatania1.tn",
@@ -12820,6 +12806,20 @@
             "label": null
           },
           "priority": 0,
+          "quality": "1080i",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
+          "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 1,
           "quality": "1080p",
           "referer": null,
           "source": "iptv-org",
@@ -16105,7 +16105,7 @@
       "languages": [
         "eng"
       ],
-      "logo": "https://i.imgur.com/eMjutHS.png",
+      "logo": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png",
       "name": "CBS Sports Golazo Network",
       "order": 364,
       "safety": {
@@ -25726,7 +25726,7 @@
     "SD",
     "TN"
   ],
-  "generatedAt": "2026-12-26T11:41:56Z",
+  "generatedAt": "2026-12-27T11:48:54Z",
   "schemaVersion": 1,
   "version": 10
 }

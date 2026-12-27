@@ -7010,9 +7010,9 @@
     },
     {
       "channelId": "CBSSportsGolazoNetwork.us",
-      "detectedAt": "2026-12-25T12:15:24Z",
+      "detectedAt": "2026-12-27T11:48:54Z",
       "field": "channel",
-      "id": "chg-cfb4234ce3dc1221945214c1",
+      "id": "chg-f1a2a908c5af1af6d78f1d16",
       "new": {
         "categories": [
           "SPORTS"
@@ -7025,7 +7025,7 @@
         "languages": [
           "eng"
         ],
-        "logo": "https://i.imgur.com/eMjutHS.png",
+        "logo": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png",
         "name": "CBS Sports Golazo Network",
         "order": 364,
         "safety": {
@@ -8428,6 +8428,144 @@
       "requiresApproval": true,
       "status": "PENDING",
       "type": "ADD_CHANNEL"
+    },
+    {
+      "channelId": "ElWatania1.tn",
+      "detectedAt": "2026-12-27T11:48:54Z",
+      "field": "streams",
+      "id": "chg-a8f848161c8d8158e0c4df27",
+      "new": [
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 0,
+          "quality": "1080i",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
+          "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 1,
+          "quality": "1080p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
+          "userAgent": null
+        }
+      ],
+      "old": [
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 0,
+          "quality": "1080i",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
+          "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 1,
+          "quality": "1080p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
+          "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 2,
+          "quality": "1080i",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
+          "userAgent": null
+        }
+      ],
+      "requiresApproval": true,
+      "status": "PENDING",
+      "type": "CHANGE_STREAMS"
+    },
+    {
+      "channelId": "ElWatania2.tn",
+      "detectedAt": "2026-12-27T11:48:54Z",
+      "field": "streams",
+      "id": "chg-0d93175f0ae1a009befd58f9",
+      "new": [
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 0,
+          "quality": "1080i",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
+          "userAgent": null
+        },
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 1,
+          "quality": "1080p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+          "userAgent": null
+        }
+      ],
+      "old": [
+        {
+          "geo": {
+            "allowedCountries": [],
+            "blockedCountries": [],
+            "isGeoBlocked": false,
+            "label": null
+          },
+          "priority": 0,
+          "quality": "1080p",
+          "referer": null,
+          "source": "iptv-org",
+          "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+          "userAgent": null
+        }
+      ],
+      "requiresApproval": true,
+      "status": "PENDING",
+      "type": "CHANGE_STREAMS"
     },
     {
       "channelId": "ElsharqTV.tr",
@@ -24408,7 +24546,7 @@
       "type": "ADD_CHANNEL"
     }
   ],
-  "generatedAt": "2026-12-26T11:41:56Z",
+  "generatedAt": "2026-12-27T11:48:54Z",
   "schemaVersion": 1,
   "summary": {
     "adultRejectedCount": 379,
@@ -24416,12 +24554,12 @@
       "ADD_CHANNEL": 358,
       "CHANGE_GEO": 26,
       "CHANGE_LANGUAGES": 1,
-      "CHANGE_STREAMS": 27,
+      "CHANGE_STREAMS": 29,
       "CHANGE_STREAM_HEADERS": 1,
       "LOGO_ONLY": 3,
       "UPSTREAM_MISSING": 7
     },
     "safetyQuarantinedCount": 0,
-    "totalPending": 420
+    "totalPending": 422
   }
 }
