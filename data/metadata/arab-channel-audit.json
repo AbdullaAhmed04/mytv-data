@@ -3,44 +3,28 @@
     {
       "approvedCurrentChannels": 3,
       "candidateChannels": 3,
-      "channelsWithAnyStream": 8,
+      "channelsWithAnyStream": 4,
       "channelsWithHttpsStream": 4,
       "channelsWithValidStream": 4,
       "country": "اليمن",
       "countryCode": "YE",
-      "excludedBeforeCandidate": 23,
+      "excludedBeforeCandidate": 24,
       "hiddenDetailsCount": 0,
       "items": [
         {
           "channelId": "AdenTV.ye",
           "httpsStreamCount": 0,
           "name": "Aden TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
           "validStreamCount": 0
         },
         {
           "channelId": "AICTV.ye",
           "httpsStreamCount": 0,
           "name": "AIC TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlHawyah.ye",
-          "httpsStreamCount": 0,
-          "name": "Al-Hawyah",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "YemenShababChannel.ye",
-          "httpsStreamCount": 0,
-          "name": "Yemen Shabab Channel",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
           "validStreamCount": 0
         },
         {
@@ -55,6 +39,14 @@
           "channelId": "AlMahrahTV.ye",
           "httpsStreamCount": 0,
           "name": "Al Mahrah TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlHawyah.ye",
+          "httpsStreamCount": 0,
+          "name": "Al-Hawyah",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -116,6 +108,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "ReefAlyemen.ye",
+          "httpsStreamCount": 0,
+          "name": "Reef Alyemen",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "SabaTV.ye",
           "httpsStreamCount": 0,
           "name": "Saba TV",
@@ -172,6 +172,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "YemenShababChannel.ye",
+          "httpsStreamCount": 0,
+          "name": "Yemen Shabab Channel",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "YemenTV.ye",
           "httpsStreamCount": 0,
           "name": "Yemen TV",
@@ -201,22 +209,22 @@
         "APPROVED": 3,
         "CANDIDATE_NOT_APPROVED": 0,
         "DMCA": 0,
-        "HTTP_ONLY": 4,
+        "HTTP_ONLY": 0,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 18,
+        "NO_STREAMS": 23,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 1
       },
-      "upstreamChannels": 26
+      "upstreamChannels": 27
     },
     {
       "approvedCurrentChannels": 29,
       "candidateChannels": 60,
-      "channelsWithAnyStream": 62,
+      "channelsWithAnyStream": 61,
       "channelsWithHttpsStream": 60,
       "channelsWithValidStream": 60,
       "country": "السعودية",
@@ -356,7 +364,7 @@
           "channelId": "MBCPlusDrama.sa",
           "httpsStreamCount": 1,
           "name": "MBC+ Drama",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -471,14 +479,6 @@
           "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 2
-        },
-        {
-          "channelId": "MBCMax.sa",
-          "httpsStreamCount": 0,
-          "name": "MBC Max",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
         },
         {
           "channelId": "RotanaFMKSA.sa",
@@ -1057,6 +1057,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "MBCMax.sa",
+          "httpsStreamCount": 0,
+          "name": "MBC Max",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "OyounAlWatanTV.sa",
           "httpsStreamCount": 0,
           "name": "Oyoun Al-Watan TV",
@@ -1334,12 +1342,12 @@
         "APPROVED": 29,
         "CANDIDATE_NOT_APPROVED": 31,
         "DMCA": 0,
-        "HTTP_ONLY": 1,
+        "HTTP_ONLY": 0,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 1,
-        "NO_STREAMS": 105,
+        "NO_STREAMS": 106,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -1349,7 +1357,7 @@
     {
       "approvedCurrentChannels": 12,
       "candidateChannels": 14,
-      "channelsWithAnyStream": 31,
+      "channelsWithAnyStream": 17,
       "channelsWithHttpsStream": 14,
       "channelsWithValidStream": 14,
       "country": "مصر",
@@ -1374,97 +1382,9 @@
           "validStreamCount": 1
         },
         {
-          "channelId": "AlKaheraWalNas.eg",
-          "httpsStreamCount": 0,
-          "name": "Al Kahera Wal Nas",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlKaheraWalNas2.eg",
-          "httpsStreamCount": 0,
-          "name": "Al Kahera Wal Nas 2",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "AlMasriyah.eg",
           "httpsStreamCount": 0,
           "name": "Al Masriyah",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlQaheraNews.eg",
-          "httpsStreamCount": 0,
-          "name": "Al Qahera News",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "CBC.eg",
-          "httpsStreamCount": 0,
-          "name": "CBC",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "CBCDrama.eg",
-          "httpsStreamCount": 0,
-          "name": "CBC Drama",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "CBCSofra.eg",
-          "httpsStreamCount": 0,
-          "name": "CBC Sofra",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "DMC.eg",
-          "httpsStreamCount": 0,
-          "name": "DMC",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "DMCDrama.eg",
-          "httpsStreamCount": 0,
-          "name": "DMC Drama",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ExtraLive.eg",
-          "httpsStreamCount": 0,
-          "name": "Extra Live",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ExtraNews.eg",
-          "httpsStreamCount": 0,
-          "name": "Extra News",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "HyaTV.eg",
-          "httpsStreamCount": 0,
-          "name": "Hya TV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -1478,33 +1398,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MixBelAraby.eg",
-          "httpsStreamCount": 0,
-          "name": "Mix Bel Araby",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MixOne.eg",
-          "httpsStreamCount": 0,
-          "name": "Mix One",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "NileDrama.eg",
           "httpsStreamCount": 0,
           "name": "Nile Drama",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TeN.eg",
-          "httpsStreamCount": 0,
-          "name": "TeN",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -1550,9 +1446,33 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "AlKaheraWalNas.eg",
+          "httpsStreamCount": 0,
+          "name": "Al Kahera Wal Nas",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlKaheraWalNas2.eg",
+          "httpsStreamCount": 0,
+          "name": "Al Kahera Wal Nas 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "AlNadaTV.eg",
           "httpsStreamCount": 0,
           "name": "Al Nada TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlQaheraNews.eg",
+          "httpsStreamCount": 0,
+          "name": "Al Qahera News",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -1702,6 +1622,30 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "CBC.eg",
+          "httpsStreamCount": 0,
+          "name": "CBC",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "CBCDrama.eg",
+          "httpsStreamCount": 0,
+          "name": "CBC Drama",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "CBCSofra.eg",
+          "httpsStreamCount": 0,
+          "name": "CBC Sofra",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "Cima.eg",
           "httpsStreamCount": 0,
           "name": "Cima",
@@ -1713,6 +1657,22 @@
           "channelId": "CookiesKids.eg",
           "httpsStreamCount": 0,
           "name": "Cookies Kids",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "DMC.eg",
+          "httpsStreamCount": 0,
+          "name": "DMC",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "DMCDrama.eg",
+          "httpsStreamCount": 0,
+          "name": "DMC Drama",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -1830,6 +1790,22 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "ExtraLive.eg",
+          "httpsStreamCount": 0,
+          "name": "Extra Live",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "ExtraNews.eg",
+          "httpsStreamCount": 0,
+          "name": "Extra News",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "FoxMovies.eg",
           "httpsStreamCount": 0,
           "name": "Fox Movies",
@@ -1857,6 +1833,14 @@
           "channelId": "HBC.eg",
           "httpsStreamCount": 0,
           "name": "HBC",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "HyaTV.eg",
+          "httpsStreamCount": 0,
+          "name": "Hya TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -1945,6 +1929,22 @@
           "channelId": "MisrAlBalad.eg",
           "httpsStreamCount": 0,
           "name": "Misr AlBalad",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MixBelAraby.eg",
+          "httpsStreamCount": 0,
+          "name": "Mix Bel Araby",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MixOne.eg",
+          "httpsStreamCount": 0,
+          "name": "Mix One",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -2198,6 +2198,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "TeN.eg",
+          "httpsStreamCount": 0,
+          "name": "TeN",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "TheKingdomSat.eg",
           "httpsStreamCount": 0,
           "name": "The Kingdom Sat",
@@ -2227,12 +2235,12 @@
         "APPROVED": 12,
         "CANDIDATE_NOT_APPROVED": 2,
         "DMCA": 0,
-        "HTTP_ONLY": 17,
+        "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 89,
+        "NO_STREAMS": 103,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -2241,13 +2249,13 @@
     },
     {
       "approvedCurrentChannels": 2,
-      "candidateChannels": 54,
-      "channelsWithAnyStream": 58,
-      "channelsWithHttpsStream": 55,
-      "channelsWithValidStream": 55,
+      "candidateChannels": 51,
+      "channelsWithAnyStream": 55,
+      "channelsWithHttpsStream": 52,
+      "channelsWithValidStream": 52,
       "country": "العراق",
       "countryCode": "IQ",
-      "excludedBeforeCandidate": 86,
+      "excludedBeforeCandidate": 90,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -2455,30 +2463,6 @@
           "httpsStreamCount": 1,
           "name": "I News",
           "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
-          "channelId": "ImamHusseinTV2.iq",
-          "httpsStreamCount": 1,
-          "name": "Imam Hussein TV 2",
-          "rawStreamCount": 2,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
-          "channelId": "ImamHusseinTV3.iq",
-          "httpsStreamCount": 1,
-          "name": "Imam Hussein TV 3",
-          "rawStreamCount": 2,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
-          "channelId": "ImamHusseinTV4.iq",
-          "httpsStreamCount": 1,
-          "name": "Imam Hussein TV 4",
-          "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -3075,6 +3059,30 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "ImamHusseinTV2Arabic.iq",
+          "httpsStreamCount": 0,
+          "name": "Imam Hussein TV2 Arabic",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "ImamHusseinTV3English.iq",
+          "httpsStreamCount": 0,
+          "name": "Imam Hussein TV3 English",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "ImamHusseinTV4Urdu.iq",
+          "httpsStreamCount": 0,
+          "name": "Imam Hussein TV4 Urdu",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "Iraq24.iq",
           "httpsStreamCount": 0,
           "name": "Iraq 24",
@@ -3347,6 +3355,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "Zagros24.iq",
+          "httpsStreamCount": 0,
+          "name": "Zagros 24",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "AlIraqiaSport.iq",
           "httpsStreamCount": 1,
           "name": "Al Iraqia Sport",
@@ -3358,24 +3374,24 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 2,
-        "CANDIDATE_NOT_APPROVED": 52,
+        "CANDIDATE_NOT_APPROVED": 49,
         "DMCA": 0,
         "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 82,
+        "NO_STREAMS": 86,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 1
       },
-      "upstreamChannels": 140
+      "upstreamChannels": 141
     },
     {
       "approvedCurrentChannels": 20,
       "candidateChannels": 39,
-      "channelsWithAnyStream": 68,
+      "channelsWithAnyStream": 48,
       "channelsWithHttpsStream": 39,
       "channelsWithValidStream": 39,
       "country": "الإمارات",
@@ -3523,7 +3539,7 @@
           "channelId": "ZeeAflam.ae",
           "httpsStreamCount": 1,
           "name": "Zee Aflam",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -3531,25 +3547,9 @@
           "channelId": "ZeeAlwan.ae",
           "httpsStreamCount": 1,
           "name": "Zee Alwan",
-          "rawStreamCount": 3,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
-        },
-        {
-          "channelId": "AlSafwa.ae",
-          "httpsStreamCount": 0,
-          "name": "Al Safwa",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlYawm.ae",
-          "httpsStreamCount": 0,
-          "name": "Al Yawm",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
         },
         {
           "channelId": "CartoonNetworkArabic.ae",
@@ -3560,41 +3560,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "Cinema1.ae",
-          "httpsStreamCount": 0,
-          "name": "Cinema 1",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "Cinema2.ae",
-          "httpsStreamCount": 0,
-          "name": "Cinema 2",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "DubaiTVInternational.ae",
           "httpsStreamCount": 0,
           "name": "Dubai TV International",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "Fann.ae",
-          "httpsStreamCount": 0,
-          "name": "Fann",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "Fatafeat.ae",
-          "httpsStreamCount": 0,
-          "name": "Fatafeat",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -3611,7 +3579,7 @@
           "channelId": "MBC3.ae",
           "httpsStreamCount": 0,
           "name": "MBC 3",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
@@ -3619,30 +3587,6 @@
           "channelId": "MBCAction.ae",
           "httpsStreamCount": 0,
           "name": "MBC Action",
-          "rawStreamCount": 2,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MBCPlusEtisalat.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC+ Etisalat",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MBCPlusPower.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC+ Power",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "MBCPlusVariety.ae",
-          "httpsStreamCount": 0,
-          "name": "MBC+ Variety",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -3672,90 +3616,10 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "OSNFamily.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Family",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNMezze.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Mezze",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNMoviesAction.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Movies Action",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNMoviesHollywood.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Movies Hollywood",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNSeriesPrime.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Series Prime",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNShowcase.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Showcase",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNShowcaseClassics.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Showcase Classics",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNYahala.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Yahala",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OSNYahalaBilArabi.ae",
-          "httpsStreamCount": 0,
-          "name": "OSN Yahala Bil Arabi",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "StarMoviesMiddleEast.ae",
-          "httpsStreamCount": 0,
-          "name": "Star Movies Middle East",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "StarWorldMiddleEast.ae",
           "httpsStreamCount": 0,
           "name": "Star World Middle East",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
@@ -3856,6 +3720,22 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "AlSafwa.ae",
+          "httpsStreamCount": 0,
+          "name": "Al Safwa",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlYawm.ae",
+          "httpsStreamCount": 0,
+          "name": "Al Yawm",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "AlarabiyaPortrait.ae",
           "httpsStreamCount": 0,
           "name": "Alarabiya Portrait",
@@ -3907,6 +3787,22 @@
           "channelId": "ChinaArabTV.ae",
           "httpsStreamCount": 0,
           "name": "China Arab TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "Cinema1.ae",
+          "httpsStreamCount": 0,
+          "name": "Cinema 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "Cinema2.ae",
+          "httpsStreamCount": 0,
+          "name": "Cinema 2",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4048,6 +3944,22 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "Fann.ae",
+          "httpsStreamCount": 0,
+          "name": "Fann",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "Fatafeat.ae",
+          "httpsStreamCount": 0,
+          "name": "Fatafeat",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "FoxArabia.ae",
           "httpsStreamCount": 0,
           "name": "Fox Arabia",
@@ -4083,6 +3995,30 @@
           "channelId": "Majid.ae",
           "httpsStreamCount": 0,
           "name": "Majid",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBCPlusEtisalat.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC+ Etisalat",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBCPlusPower.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC+ Power",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "MBCPlusVariety.ae",
+          "httpsStreamCount": 0,
+          "name": "MBC+ Variety",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4168,6 +4104,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "OSNFamily.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Family",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "OSNKids.ae",
           "httpsStreamCount": 0,
           "name": "OSN Kids",
@@ -4192,6 +4136,30 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "OSNMezze.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Mezze",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "OSNMoviesAction.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Movies Action",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "OSNMoviesHollywood.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Movies Hollywood",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "OSNNews.ae",
           "httpsStreamCount": 0,
           "name": "OSN News",
@@ -4208,6 +4176,30 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "OSNSeriesPrime.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Series Prime",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "OSNShowcase.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Showcase",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "OSNShowcaseClassics.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Showcase Classics",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "OSNW.ae",
           "httpsStreamCount": 0,
           "name": "OSN W",
@@ -4216,9 +4208,25 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "OSNYahala.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Yahala",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "OSNYahalaAflam.ae",
           "httpsStreamCount": 0,
           "name": "OSN Yahala Aflam",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "OSNYahalaBilArabi.ae",
+          "httpsStreamCount": 0,
+          "name": "OSN Yahala Bil Arabi",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4275,6 +4283,14 @@
           "channelId": "SonyMaxUAE.ae",
           "httpsStreamCount": 0,
           "name": "Sony Max UAE",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarMoviesMiddleEast.ae",
+          "httpsStreamCount": 0,
+          "name": "Star Movies Middle East",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4397,12 +4413,12 @@
         "APPROVED": 20,
         "CANDIDATE_NOT_APPROVED": 19,
         "DMCA": 0,
-        "HTTP_ONLY": 28,
+        "HTTP_ONLY": 9,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 79,
+        "NO_STREAMS": 98,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -4412,7 +4428,7 @@
     {
       "approvedCurrentChannels": 10,
       "candidateChannels": 11,
-      "channelsWithAnyStream": 14,
+      "channelsWithAnyStream": 11,
       "channelsWithHttpsStream": 11,
       "channelsWithValidStream": 11,
       "country": "الكويت",
@@ -4427,30 +4443,6 @@
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
-        },
-        {
-          "channelId": "AlBawadiTV.kw",
-          "httpsStreamCount": 0,
-          "name": "Al-Bawadi TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlraiTV.kw",
-          "httpsStreamCount": 0,
-          "name": "Alrai TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlshahedTV.kw",
-          "httpsStreamCount": 0,
-          "name": "Alshahed TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
         },
         {
           "channelId": "AlAnwarTV.kw",
@@ -4472,6 +4464,30 @@
           "channelId": "AlSabah.kw",
           "httpsStreamCount": 0,
           "name": "Al Sabah",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlBawadiTV.kw",
+          "httpsStreamCount": 0,
+          "name": "Al-Bawadi TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlraiTV.kw",
+          "httpsStreamCount": 0,
+          "name": "Alrai TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlshahedTV.kw",
+          "httpsStreamCount": 0,
+          "name": "Alshahed TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -4554,12 +4570,12 @@
         "APPROVED": 10,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 0,
-        "HTTP_ONLY": 3,
+        "HTTP_ONLY": 0,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 12,
+        "NO_STREAMS": 15,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -4569,7 +4585,7 @@
     {
       "approvedCurrentChannels": 15,
       "candidateChannels": 18,
-      "channelsWithAnyStream": 62,
+      "channelsWithAnyStream": 18,
       "channelsWithHttpsStream": 18,
       "channelsWithValidStream": 18,
       "country": "قطر",
@@ -4589,7 +4605,7 @@
           "channelId": "beINSports2.qa",
           "httpsStreamCount": 1,
           "name": "beIN Sports 2",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -4600,94 +4616,6 @@
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
-        },
-        {
-          "channelId": "beINSportsFrench1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports French 1",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsFrench2.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports French 2",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsFrench3.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports French 3",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax10.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 10",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax3.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 3",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax4.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 4",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax5.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 5",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax6.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 6",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax7.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 7",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax8.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 8",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsMax9.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Max 9",
-          "rawStreamCount": 0,
-          "reason": "DMCA",
-          "validStreamCount": 0
         },
         {
           "channelId": "beINSportsPremium1.qa",
@@ -4714,361 +4642,17 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "AlkassEight.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Eight",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassFive.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Five",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassFour.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Four",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassNine.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Nine",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassOne.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass One",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassSeven.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Seven",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassSHOOF.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass SHOOF",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassSHOOF2.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass SHOOF 2",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassSHOOF3.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass SHOOF 3",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassSix.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Six",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassTen.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Ten",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassThree.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Three",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AlkassTwo.qa",
-          "httpsStreamCount": 0,
-          "name": "Alkass Two",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "Baraem.qa",
-          "httpsStreamCount": 0,
-          "name": "Baraem",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beIN4K.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN 4K",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINDrama1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Drama 1",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINGourmet.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Gourmet",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies1Premiere.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 1 Premiere",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies2Action.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 2 Action",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies3Drama.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 3 Drama",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINMovies4Family.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Movies 4 Family",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSeries1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Series 1",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSeries2.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Series 2",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 1",
-          "rawStreamCount": 2,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports3.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 3",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports4.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 4",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports5.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 5",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports6.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 6",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports7.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 7",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports8.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 8",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSports9.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports 9",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsEnglish1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports English 1",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsNews.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports News",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra1.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 1",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra2.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 2",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra3.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 3",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra4.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 4",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra5.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 5",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra6.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 6",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra7.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 7",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra8.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 8",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "beINSportsXtra9.qa",
-          "httpsStreamCount": 0,
-          "name": "beIN Sports Xtra 9",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "JeemTV.qa",
-          "httpsStreamCount": 0,
-          "name": "JeemTV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "AlRassoul.qa",
           "httpsStreamCount": 0,
           "name": "Al Rassoul",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassEight.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Eight",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5082,9 +4666,121 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "AlkassFive.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Five",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassFour.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Four",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassNine.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Nine",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassOne.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass One",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassSeven.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Seven",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassSHOOF.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass SHOOF",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassSHOOF2.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass SHOOF 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassSHOOF3.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass SHOOF 3",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassSix.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Six",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassTen.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Ten",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassThree.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Three",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlkassTwo.qa",
+          "httpsStreamCount": 0,
+          "name": "Alkass Two",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "Baraem.qa",
+          "httpsStreamCount": 0,
+          "name": "Baraem",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "BeJunior.qa",
           "httpsStreamCount": 0,
           "name": "Be Junior",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beIN4K.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN 4K",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5106,9 +4802,145 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "beINDrama1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Drama 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINGourmet.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Gourmet",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies1Premiere.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 1 Premiere",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies2Action.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 2 Action",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies3Drama.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 3 Drama",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINMovies4Family.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Movies 4 Family",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSeries1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Series 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSeries2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Series 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports3.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 3",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports4.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 4",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "beINSports4KHDR.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports 4K HDR",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports5.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 5",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports6.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 6",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports7.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 7",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports8.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 8",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports9.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports 9",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5154,9 +4986,41 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "beINSportsEnglish1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports English 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "beINSportsEnglish3.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports English 3",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsFrench1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports French 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsFrench2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports French 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsFrench3.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports French 3",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5170,9 +5034,73 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "beINSportsMax10.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 10",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "beINSportsMax2.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports Max 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsMax3.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 3",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsMax4.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 4",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsMax5.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 5",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsMax6.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 6",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsMax7.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 7",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsMax8.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 8",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsMax9.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Max 9",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5186,9 +5114,97 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "beINSportsNews.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports News",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra1.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra3.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 3",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra4.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 4",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra5.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 5",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra6.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 6",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra7.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 7",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra8.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 8",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsXtra9.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports Xtra 9",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "DohatAlquranTV.qa",
           "httpsStreamCount": 0,
           "name": "Dohat Alquran TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "JeemTV.qa",
+          "httpsStreamCount": 0,
+          "name": "JeemTV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5222,13 +5238,13 @@
         "ADULT_REJECTED": 0,
         "APPROVED": 15,
         "CANDIDATE_NOT_APPROVED": 3,
-        "DMCA": 14,
-        "HTTP_ONLY": 44,
+        "DMCA": 3,
+        "HTTP_ONLY": 0,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 19,
+        "NO_STREAMS": 74,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -5238,7 +5254,7 @@
     {
       "approvedCurrentChannels": 11,
       "candidateChannels": 12,
-      "channelsWithAnyStream": 19,
+      "channelsWithAnyStream": 18,
       "channelsWithHttpsStream": 12,
       "channelsWithValidStream": 12,
       "country": "الأردن",
@@ -5253,14 +5269,6 @@
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
-        },
-        {
-          "channelId": "AlMamlakaTV.jo",
-          "httpsStreamCount": 0,
-          "name": "Al Mamlaka TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
         },
         {
           "channelId": "AlerthAlnabawiChannel.jo",
@@ -5330,6 +5338,14 @@
           "channelId": "AlHakikaTV.jo",
           "httpsStreamCount": 0,
           "name": "Al Hakika TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AlMamlakaTV.jo",
+          "httpsStreamCount": 0,
+          "name": "Al Mamlaka TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5660,12 +5676,12 @@
         "APPROVED": 11,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 0,
-        "HTTP_ONLY": 7,
+        "HTTP_ONLY": 6,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 43,
+        "NO_STREAMS": 44,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -6000,12 +6016,12 @@
     {
       "approvedCurrentChannels": 8,
       "candidateChannels": 8,
-      "channelsWithAnyStream": 11,
+      "channelsWithAnyStream": 10,
       "channelsWithHttpsStream": 8,
       "channelsWithValidStream": 8,
       "country": "سوريا",
       "countryCode": "SY",
-      "excludedBeforeCandidate": 23,
+      "excludedBeforeCandidate": 24,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -6020,14 +6036,6 @@
           "channelId": "AlikhbariaSyria.sy",
           "httpsStreamCount": 0,
           "name": "Alikhbaria Syria",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "SyrianNewsChannel.sy",
-          "httpsStreamCount": 0,
-          "name": "Syrian News Channel",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -6092,6 +6100,14 @@
           "channelId": "NourElSham.sy",
           "httpsStreamCount": 0,
           "name": "Nour El-Sham",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "NuceTV.sy",
+          "httpsStreamCount": 0,
+          "name": "NuceTV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6185,6 +6201,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "SyrianNewsChannel.sy",
+          "httpsStreamCount": 0,
+          "name": "Syrian News Channel",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "UgaritTV.sy",
           "httpsStreamCount": 0,
           "name": "Ugarit TV",
@@ -6198,17 +6222,17 @@
         "APPROVED": 8,
         "CANDIDATE_NOT_APPROVED": 0,
         "DMCA": 0,
-        "HTTP_ONLY": 3,
+        "HTTP_ONLY": 2,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 20,
+        "NO_STREAMS": 22,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
       },
-      "upstreamChannels": 31
+      "upstreamChannels": 32
     },
     {
       "approvedCurrentChannels": 0,
@@ -6578,7 +6602,7 @@
     {
       "approvedCurrentChannels": 2,
       "candidateChannels": 5,
-      "channelsWithAnyStream": 16,
+      "channelsWithAnyStream": 6,
       "channelsWithHttpsStream": 5,
       "channelsWithValidStream": 5,
       "country": "الجزائر",
@@ -6606,17 +6630,9 @@
           "channelId": "TV2.dz",
           "httpsStreamCount": 1,
           "name": "TV2",
-          "rawStreamCount": 3,
+          "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
-        },
-        {
-          "channelId": "4KidsTV.dz",
-          "httpsStreamCount": 0,
-          "name": "4Kids TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
         },
         {
           "channelId": "AmouYazidTV.dz",
@@ -6627,75 +6643,11 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "BahiaTV.dz",
+          "channelId": "4KidsTV.dz",
           "httpsStreamCount": 0,
-          "name": "Bahia TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "EchoroukNews.dz",
-          "httpsStreamCount": 0,
-          "name": "Echorouk News",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "EchoroukTV.dz",
-          "httpsStreamCount": 0,
-          "name": "Echorouk TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ElBiladTV.dz",
-          "httpsStreamCount": 0,
-          "name": "El Bilad TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ElHayatTV.dz",
-          "httpsStreamCount": 0,
-          "name": "El Hayat TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "EnnaharTV.dz",
-          "httpsStreamCount": 0,
-          "name": "Ennahar TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "OneTV.dz",
-          "httpsStreamCount": 0,
-          "name": "One TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TV1.dz",
-          "httpsStreamCount": 0,
-          "name": "TV1",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TV3.dz",
-          "httpsStreamCount": 0,
-          "name": "TV3",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
+          "name": "4Kids TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
           "validStreamCount": 0
         },
         {
@@ -6747,6 +6699,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "BahiaTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Bahia TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "Channel0225TV.dz",
           "httpsStreamCount": 0,
           "name": "Channel 0225 TV",
@@ -6779,9 +6739,33 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "EchoroukNews.dz",
+          "httpsStreamCount": 0,
+          "name": "Echorouk News",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "EchoroukTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Echorouk TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "ElAdjwaaTV.dz",
           "httpsStreamCount": 0,
           "name": "El Adjwaa TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "ElBiladTV.dz",
+          "httpsStreamCount": 0,
+          "name": "El Bilad TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6811,6 +6795,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "ElHayatTV.dz",
+          "httpsStreamCount": 0,
+          "name": "El Hayat TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "ElHidhabTV.dz",
           "httpsStreamCount": 0,
           "name": "El Hidhab TV",
@@ -6830,6 +6822,14 @@
           "channelId": "EliktisadiaElOulaTV.dz",
           "httpsStreamCount": 0,
           "name": "Eliktisadia El Oula TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "EnnaharTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Ennahar TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6867,6 +6867,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "OneTV.dz",
+          "httpsStreamCount": 0,
+          "name": "One TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "SahraTV.dz",
           "httpsStreamCount": 0,
           "name": "Sahra TV",
@@ -6894,6 +6902,22 @@
           "channelId": "SportPlusHD.dz",
           "httpsStreamCount": 0,
           "name": "Sport Plus HD",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TV1.dz",
+          "httpsStreamCount": 0,
+          "name": "TV1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TV3.dz",
+          "httpsStreamCount": 0,
+          "name": "TV3",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -6968,12 +6992,12 @@
         "APPROVED": 2,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 11,
+        "HTTP_ONLY": 1,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 33,
+        "NO_STREAMS": 43,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -7528,7 +7552,7 @@
     {
       "approvedCurrentChannels": 6,
       "candidateChannels": 6,
-      "channelsWithAnyStream": 14,
+      "channelsWithAnyStream": 9,
       "channelsWithHttpsStream": 6,
       "channelsWithValidStream": 6,
       "country": "المغرب",
@@ -7540,22 +7564,6 @@
           "channelId": "2M.ma",
           "httpsStreamCount": 0,
           "name": "2M",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "2MMENA.ma",
-          "httpsStreamCount": 0,
-          "name": "2M MENA",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AflamTV.ma",
-          "httpsStreamCount": 0,
-          "name": "Aflam TV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -7577,27 +7585,19 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "LaayouneTV.ma",
+          "channelId": "2MMENA.ma",
           "httpsStreamCount": 0,
-          "name": "Laayoune TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
+          "name": "2M MENA",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
           "validStreamCount": 0
         },
         {
-          "channelId": "TamazightTV.ma",
+          "channelId": "AflamTV.ma",
           "httpsStreamCount": 0,
-          "name": "Tamazight TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TeleMaroc.ma",
-          "httpsStreamCount": 0,
-          "name": "Tele Maroc",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
+          "name": "Aflam TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
           "validStreamCount": 0
         },
         {
@@ -7705,6 +7705,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "LaayouneTV.ma",
+          "httpsStreamCount": 0,
+          "name": "Laayoune TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "M24TV.ma",
           "httpsStreamCount": 0,
           "name": "M24 TV",
@@ -7727,6 +7735,22 @@
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
+        },
+        {
+          "channelId": "TamazightTV.ma",
+          "httpsStreamCount": 0,
+          "name": "Tamazight TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TeleMaroc.ma",
+          "httpsStreamCount": 0,
+          "name": "Tele Maroc",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
         }
       ],
       "reasons": {
@@ -7734,12 +7758,12 @@
         "APPROVED": 6,
         "CANDIDATE_NOT_APPROVED": 0,
         "DMCA": 0,
-        "HTTP_ONLY": 8,
+        "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 16,
+        "NO_STREAMS": 21,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8015,7 +8039,7 @@
     {
       "approvedCurrentChannels": 0,
       "candidateChannels": 3,
-      "channelsWithAnyStream": 5,
+      "channelsWithAnyStream": 4,
       "channelsWithHttpsStream": 3,
       "channelsWithValidStream": 3,
       "country": "السودان",
@@ -8035,7 +8059,7 @@
           "channelId": "DabangaTV.sd",
           "httpsStreamCount": 1,
           "name": "Dabanga TV",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -8043,7 +8067,7 @@
           "channelId": "SudanTV.sd",
           "httpsStreamCount": 1,
           "name": "Sudan TV",
-          "rawStreamCount": 2,
+          "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -8051,14 +8075,6 @@
           "channelId": "AlAlamiya2.sd",
           "httpsStreamCount": 0,
           "name": "Al Alamiya 2",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TaybaTV.sd",
-          "httpsStreamCount": 0,
-          "name": "Tayba TV",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -8278,6 +8294,14 @@
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
+        },
+        {
+          "channelId": "TaybaTV.sd",
+          "httpsStreamCount": 0,
+          "name": "Tayba TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
         }
       ],
       "reasons": {
@@ -8285,12 +8309,12 @@
         "APPROVED": 0,
         "CANDIDATE_NOT_APPROVED": 3,
         "DMCA": 0,
-        "HTTP_ONLY": 2,
+        "HTTP_ONLY": 1,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 27,
+        "NO_STREAMS": 28,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8300,7 +8324,7 @@
     {
       "approvedCurrentChannels": 3,
       "candidateChannels": 4,
-      "channelsWithAnyStream": 11,
+      "channelsWithAnyStream": 4,
       "channelsWithHttpsStream": 4,
       "channelsWithValidStream": 4,
       "country": "تونس",
@@ -8320,62 +8344,22 @@
           "channelId": "AlInsenTV.tn",
           "httpsStreamCount": 0,
           "name": "Al Insen TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "AttessiaTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Attessia TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ElhiwarEttounsiTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Elhiwar Ettounsi TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "HannibalTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Hannibal TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "NessmaElJadida.tn",
-          "httpsStreamCount": 0,
-          "name": "Nessma El Jadida",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TelvzaTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Telvza TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "TunisnaTV.tn",
-          "httpsStreamCount": 0,
-          "name": "Tunisna TV",
-          "rawStreamCount": 1,
-          "reason": "HTTP_ONLY",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
           "validStreamCount": 0
         },
         {
           "channelId": "AlJanoubiyaTV.tn",
           "httpsStreamCount": 0,
           "name": "Al Janoubiya TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AttessiaTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Attessia TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -8405,9 +8389,25 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "ElhiwarEttounsiTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Elhiwar Ettounsi TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "EssaidaTV.tn",
           "httpsStreamCount": 0,
           "name": "Essaida TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "HannibalTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Hannibal TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -8437,6 +8437,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "NessmaElJadida.tn",
+          "httpsStreamCount": 0,
+          "name": "Nessma El Jadida",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "RadioNationaleVisuelle.tn",
           "httpsStreamCount": 0,
           "name": "Radio Nationale Visuelle",
@@ -8461,6 +8469,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "TelvzaTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Telvza TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "TT1.tn",
           "httpsStreamCount": 0,
           "name": "TT1",
@@ -8480,6 +8496,14 @@
           "channelId": "TunisieImmobilierTV.tn",
           "httpsStreamCount": 0,
           "name": "Tunisie Immobilier TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "TunisnaTV.tn",
+          "httpsStreamCount": 0,
+          "name": "Tunisna TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -8514,12 +8538,12 @@
         "APPROVED": 3,
         "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 0,
-        "HTTP_ONLY": 7,
+        "HTTP_ONLY": 0,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 17,
+        "NO_STREAMS": 24,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8527,33 +8551,33 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-27T11:48:54Z",
+  "generatedAt": "2026-12-28T14:19:57Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
-    "candidateChannels": 302,
-    "channelsWithAnyStream": 454,
-    "channelsWithHttpsStream": 304,
-    "channelsWithValidStream": 304,
-    "excludedBeforeCandidate": 834,
+    "candidateChannels": 299,
+    "channelsWithAnyStream": 340,
+    "channelsWithHttpsStream": 301,
+    "channelsWithValidStream": 301,
+    "excludedBeforeCandidate": 840,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
-      "CANDIDATE_NOT_APPROVED": 153,
-      "DMCA": 14,
-      "HTTP_ONLY": 148,
+      "CANDIDATE_NOT_APPROVED": 150,
+      "DMCA": 3,
+      "HTTP_ONLY": 38,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 668,
+      "NO_STREAMS": 795,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
     },
-    "upstreamChannels": 1136
+    "upstreamChannels": 1139
   }
 }
