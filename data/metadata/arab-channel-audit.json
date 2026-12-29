@@ -223,13 +223,13 @@
     },
     {
       "approvedCurrentChannels": 29,
-      "candidateChannels": 60,
-      "channelsWithAnyStream": 61,
-      "channelsWithHttpsStream": 60,
-      "channelsWithValidStream": 60,
+      "candidateChannels": 61,
+      "channelsWithAnyStream": 62,
+      "channelsWithHttpsStream": 61,
+      "channelsWithValidStream": 61,
       "country": "السعودية",
       "countryCode": "SA",
-      "excludedBeforeCandidate": 107,
+      "excludedBeforeCandidate": 106,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -351,6 +351,14 @@
           "rawStreamCount": 3,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 2
+        },
+        {
+          "channelId": "MPlus.sa",
+          "httpsStreamCount": 1,
+          "name": "M+",
+          "rawStreamCount": 1,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
         },
         {
           "channelId": "MBCLoud.sa",
@@ -1033,14 +1041,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "MPlus.sa",
-          "httpsStreamCount": 0,
-          "name": "M+",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "Masah.sa",
           "httpsStreamCount": 0,
           "name": "Masah",
@@ -1340,14 +1340,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 29,
-        "CANDIDATE_NOT_APPROVED": 31,
+        "CANDIDATE_NOT_APPROVED": 32,
         "DMCA": 0,
         "HTTP_ONLY": 0,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 1,
-        "NO_STREAMS": 106,
+        "NO_STREAMS": 105,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -2249,13 +2249,13 @@
     },
     {
       "approvedCurrentChannels": 2,
-      "candidateChannels": 51,
-      "channelsWithAnyStream": 55,
-      "channelsWithHttpsStream": 52,
-      "channelsWithValidStream": 52,
+      "candidateChannels": 54,
+      "channelsWithAnyStream": 58,
+      "channelsWithHttpsStream": 55,
+      "channelsWithValidStream": 55,
       "country": "العراق",
       "countryCode": "IQ",
-      "excludedBeforeCandidate": 90,
+      "excludedBeforeCandidate": 87,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -2463,6 +2463,30 @@
           "httpsStreamCount": 1,
           "name": "I News",
           "rawStreamCount": 1,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
+        {
+          "channelId": "ImamHusseinTV2Arabic.iq",
+          "httpsStreamCount": 1,
+          "name": "Imam Hussein TV2 Arabic",
+          "rawStreamCount": 2,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
+        {
+          "channelId": "ImamHusseinTV3English.iq",
+          "httpsStreamCount": 1,
+          "name": "Imam Hussein TV3 English",
+          "rawStreamCount": 2,
+          "reason": "CANDIDATE_NOT_APPROVED",
+          "validStreamCount": 1
+        },
+        {
+          "channelId": "ImamHusseinTV4Urdu.iq",
+          "httpsStreamCount": 1,
+          "name": "Imam Hussein TV4 Urdu",
+          "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
         },
@@ -3059,30 +3083,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "ImamHusseinTV2Arabic.iq",
-          "httpsStreamCount": 0,
-          "name": "Imam Hussein TV2 Arabic",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ImamHusseinTV3English.iq",
-          "httpsStreamCount": 0,
-          "name": "Imam Hussein TV3 English",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
-          "channelId": "ImamHusseinTV4Urdu.iq",
-          "httpsStreamCount": 0,
-          "name": "Imam Hussein TV4 Urdu",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "Iraq24.iq",
           "httpsStreamCount": 0,
           "name": "Iraq 24",
@@ -3374,14 +3374,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 2,
-        "CANDIDATE_NOT_APPROVED": 49,
+        "CANDIDATE_NOT_APPROVED": 52,
         "DMCA": 0,
         "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 86,
+        "NO_STREAMS": 83,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 1
@@ -8551,29 +8551,29 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-28T14:19:57Z",
+  "generatedAt": "2026-12-29T13:33:06Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
-    "candidateChannels": 299,
-    "channelsWithAnyStream": 340,
-    "channelsWithHttpsStream": 301,
-    "channelsWithValidStream": 301,
-    "excludedBeforeCandidate": 840,
+    "candidateChannels": 303,
+    "channelsWithAnyStream": 344,
+    "channelsWithHttpsStream": 305,
+    "channelsWithValidStream": 305,
+    "excludedBeforeCandidate": 836,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
-      "CANDIDATE_NOT_APPROVED": 150,
+      "CANDIDATE_NOT_APPROVED": 154,
       "DMCA": 3,
       "HTTP_ONLY": 38,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 795,
+      "NO_STREAMS": 791,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2

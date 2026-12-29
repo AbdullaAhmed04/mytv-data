@@ -1,15 +1,15 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-28T14:19:57Z`
+Generated: `2026-12-29T13:33:06Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
 ## Summary
 
 - Upstream Arab channels: **1139**
-- Eligible candidate channels: **299**
+- Eligible candidate channels: **303**
 - Currently approved channels from this upstream set: **149**
-- Excluded before candidate generation: **840**
+- Excluded before candidate generation: **836**
 - Hidden safety details: **1**
 
 ## Countries
@@ -17,9 +17,9 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | Country | Source | Any stream | HTTPS | Valid stream | Candidate | Approved | Excluded | +18 | Safety quarantine | HTTP only | No streams | DMCA | User block |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | اليمن | 27 | 4 | 4 | 4 | 3 | 3 | 24 | 0 | 0 | 0 | 23 | 0 | 1 |
-| السعودية | 167 | 61 | 60 | 60 | 60 | 29 | 107 | 0 | 0 | 0 | 106 | 0 | 0 |
+| السعودية | 167 | 62 | 61 | 61 | 61 | 29 | 106 | 0 | 0 | 0 | 105 | 0 | 0 |
 | مصر | 120 | 17 | 14 | 14 | 14 | 12 | 106 | 0 | 0 | 3 | 103 | 0 | 0 |
-| العراق | 141 | 55 | 52 | 52 | 51 | 2 | 90 | 0 | 0 | 3 | 86 | 0 | 1 |
+| العراق | 141 | 58 | 55 | 55 | 54 | 2 | 87 | 0 | 0 | 3 | 83 | 0 | 1 |
 | الإمارات | 147 | 48 | 39 | 39 | 39 | 20 | 108 | 1 | 0 | 9 | 98 | 0 | 0 |
 | الكويت | 26 | 11 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 0 | 15 | 0 | 0 |
 | قطر | 95 | 18 | 18 | 18 | 18 | 15 | 77 | 0 | 0 | 0 | 74 | 3 | 0 |
@@ -85,6 +85,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **KSA Sports 3** (`KSASports3.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **KSA Sports 4** (`KSASports4.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **LBC** (`LBC.sa`); streams: 3, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **M+** (`MPlus.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **MBC Loud** (`MBCLoud.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **MBC+ Drama** (`MBCPlusDrama.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Mohammed Abdo** (`MohammedAbdo.sa`); streams: 1, HTTPS: 1, valid: 1
@@ -170,7 +171,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Iqraa Mukhtarat 1** (`IqraaMukhtarat1.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Kaif TV** (`KaifTV.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Khaliji Comedy** (`KhalijiComedy.sa`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **M+** (`MPlus.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Masah** (`Masah.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **MBC Gaming** (`MBCGaming.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **MBC Max** (`MBCMax.sa`); streams: 0, HTTPS: 0, valid: 0
@@ -348,6 +348,9 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **EmanTv** (`EmanTv.iq`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **FarmodaTV** (`FarmodaTV.iq`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **I News** (`INews.iq`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Imam Hussein TV2 Arabic** (`ImamHusseinTV2Arabic.iq`); streams: 2, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Imam Hussein TV3 English** (`ImamHusseinTV3English.iq`); streams: 2, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Imam Hussein TV4 Urdu** (`ImamHusseinTV4Urdu.iq`); streams: 2, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Iraq Future** (`IraqFuture.iq`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Ishtar TV** (`IshtarTV.iq`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Karbala Documentary** (`KarbalaDocumentary.iq`); streams: 1, HTTPS: 1, valid: 1
@@ -422,9 +425,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Hona Baghdad TV** (`HonaBaghdadTV.iq`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Imam Ali TV** (`ImamAliTV.iq`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Imam Asr TV** (`ImamAsrTV.iq`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Imam Hussein TV2 Arabic** (`ImamHusseinTV2Arabic.iq`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Imam Hussein TV3 English** (`ImamHusseinTV3English.iq`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Imam Hussein TV4 Urdu** (`ImamHusseinTV4Urdu.iq`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Iraq 24** (`Iraq24.iq`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Iraq Educational Sat** (`IraqEducationalSat.iq`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Iraq Kids** (`IraqKids.iq`); streams: 0, HTTPS: 0, valid: 0
