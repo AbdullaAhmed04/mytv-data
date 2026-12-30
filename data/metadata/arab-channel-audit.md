@@ -1,15 +1,15 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-29T13:33:06Z`
+Generated: `2026-12-30T12:51:50Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
 ## Summary
 
 - Upstream Arab channels: **1139**
-- Eligible candidate channels: **303**
+- Eligible candidate channels: **304**
 - Currently approved channels from this upstream set: **149**
-- Excluded before candidate generation: **836**
+- Excluded before candidate generation: **835**
 - Hidden safety details: **1**
 
 ## Countries
@@ -24,7 +24,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | الكويت | 26 | 11 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 0 | 15 | 0 | 0 |
 | قطر | 95 | 18 | 18 | 18 | 18 | 15 | 77 | 0 | 0 | 0 | 74 | 3 | 0 |
 | الأردن | 62 | 18 | 12 | 12 | 12 | 11 | 50 | 0 | 0 | 6 | 44 | 0 | 0 |
-| لبنان | 51 | 31 | 27 | 27 | 27 | 14 | 24 | 0 | 0 | 4 | 20 | 0 | 0 |
+| لبنان | 51 | 32 | 28 | 28 | 28 | 14 | 23 | 0 | 0 | 4 | 19 | 0 | 0 |
 | سوريا | 32 | 10 | 8 | 8 | 8 | 8 | 24 | 0 | 0 | 2 | 22 | 0 | 0 |
 | فلسطين | 42 | 21 | 18 | 18 | 18 | 0 | 24 | 0 | 0 | 3 | 21 | 0 | 0 |
 | الجزائر | 49 | 6 | 5 | 5 | 5 | 2 | 44 | 0 | 0 | 1 | 43 | 0 | 0 |
@@ -756,6 +756,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Charity TV** (`CharityTV.lb`); streams: 2, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **mfm** (`mfm.lb`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Nabaa TV** (`NabaaTV.lb`); streams: 3, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **NBN** (`NBN.lb`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Nour El Shabeb** (`NourElShabeb.lb`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Nour Mariam** (`NourMariam.lb`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **OneFM** (`OneFM.lb`); streams: 1, HTTPS: 1, valid: 1
@@ -779,7 +780,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **LB2 International** (`LB2International.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **LBC Europe** (`LBCEurope.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Mariam TV** (`MariamTV.lb`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **NBN** (`NBN.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **New Vision TV** (`NewVisionTV.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Nour Kids** (`NourKids.lb`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Sawt El Mada** (`SawtElMada.lb`); streams: 0, HTTPS: 0, valid: 0
