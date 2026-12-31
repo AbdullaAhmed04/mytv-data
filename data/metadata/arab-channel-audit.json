@@ -3390,13 +3390,13 @@
     },
     {
       "approvedCurrentChannels": 20,
-      "candidateChannels": 39,
-      "channelsWithAnyStream": 48,
-      "channelsWithHttpsStream": 39,
-      "channelsWithValidStream": 39,
+      "candidateChannels": 38,
+      "channelsWithAnyStream": 47,
+      "channelsWithHttpsStream": 38,
+      "channelsWithValidStream": 38,
       "country": "الإمارات",
       "countryCode": "AE",
-      "excludedBeforeCandidate": 108,
+      "excludedBeforeCandidate": 117,
       "hiddenDetailsCount": 1,
       "items": [
         {
@@ -3411,14 +3411,6 @@
           "channelId": "AlMashhad.ae",
           "httpsStreamCount": 1,
           "name": "Al Mashhad",
-          "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
-          "channelId": "FujairahTV.ae",
-          "httpsStreamCount": 1,
-          "name": "Fujairah TV",
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
@@ -3976,6 +3968,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "FujairahTV.ae",
+          "httpsStreamCount": 0,
+          "name": "Fujairah TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "HawasTV.ae",
           "httpsStreamCount": 0,
           "name": "Hawas TV",
@@ -4296,6 +4296,70 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "StarzplayAction.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Action",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarzplayComedy.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Comedy",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarzplayCricket.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Cricket",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarzplayMovies.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Movies",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarzplaySeries.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Series",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarzplaySports1.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Sports 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarzplaySports2.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Sports 2",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "StarzplaySports3.ae",
+          "httpsStreamCount": 0,
+          "name": "Starzplay Sports 3",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "TeenNickArabia.ae",
           "httpsStreamCount": 0,
           "name": "TeenNick Arabia",
@@ -4411,19 +4475,19 @@
       "reasons": {
         "ADULT_REJECTED": 1,
         "APPROVED": 20,
-        "CANDIDATE_NOT_APPROVED": 19,
+        "CANDIDATE_NOT_APPROVED": 18,
         "DMCA": 0,
         "HTTP_ONLY": 9,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 98,
+        "NO_STREAMS": 107,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
       },
-      "upstreamChannels": 147
+      "upstreamChannels": 155
     },
     {
       "approvedCurrentChannels": 10,
@@ -5733,11 +5797,11 @@
         },
         {
           "channelId": "mfm.lb",
-          "httpsStreamCount": 1,
+          "httpsStreamCount": 2,
           "name": "mfm",
-          "rawStreamCount": 1,
+          "rawStreamCount": 2,
           "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
+          "validStreamCount": 2
         },
         {
           "channelId": "NabaaTV.lb",
@@ -8551,33 +8615,33 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2026-12-30T12:51:50Z",
+  "generatedAt": "2026-12-31T13:08:22Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
     "approvedCurrentChannels": 149,
-    "candidateChannels": 304,
-    "channelsWithAnyStream": 345,
-    "channelsWithHttpsStream": 306,
-    "channelsWithValidStream": 306,
-    "excludedBeforeCandidate": 835,
+    "candidateChannels": 303,
+    "channelsWithAnyStream": 344,
+    "channelsWithHttpsStream": 305,
+    "channelsWithValidStream": 305,
+    "excludedBeforeCandidate": 844,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
       "APPROVED": 149,
-      "CANDIDATE_NOT_APPROVED": 155,
+      "CANDIDATE_NOT_APPROVED": 154,
       "DMCA": 3,
       "HTTP_ONLY": 38,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 790,
+      "NO_STREAMS": 799,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
     },
-    "upstreamChannels": 1139
+    "upstreamChannels": 1147
   }
 }
