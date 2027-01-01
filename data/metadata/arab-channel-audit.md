@@ -1,15 +1,15 @@
 # MYTV Arab channel audit
 
-Generated: `2026-12-31T13:08:22Z`
+Generated: `2027-01-01T13:40:48Z`
 
 This report audits Arab-country channels from IPTV-org without exposing adult or safety-quarantined channel identities or stream URLs.
 
 ## Summary
 
-- Upstream Arab channels: **1147**
-- Eligible candidate channels: **303**
+- Upstream Arab channels: **1148**
+- Eligible candidate channels: **300**
 - Currently approved channels from this upstream set: **149**
-- Excluded before candidate generation: **844**
+- Excluded before candidate generation: **848**
 - Hidden safety details: **1**
 
 ## Countries
@@ -17,9 +17,9 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 | Country | Source | Any stream | HTTPS | Valid stream | Candidate | Approved | Excluded | +18 | Safety quarantine | HTTP only | No streams | DMCA | User block |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | اليمن | 27 | 4 | 4 | 4 | 3 | 3 | 24 | 0 | 0 | 0 | 23 | 0 | 1 |
-| السعودية | 167 | 62 | 61 | 61 | 61 | 29 | 106 | 0 | 0 | 0 | 105 | 0 | 0 |
-| مصر | 120 | 17 | 14 | 14 | 14 | 12 | 106 | 0 | 0 | 3 | 103 | 0 | 0 |
-| العراق | 141 | 58 | 55 | 55 | 54 | 2 | 87 | 0 | 0 | 3 | 83 | 0 | 1 |
+| السعودية | 167 | 58 | 57 | 57 | 57 | 29 | 110 | 0 | 0 | 0 | 109 | 0 | 0 |
+| مصر | 121 | 17 | 14 | 14 | 14 | 12 | 107 | 0 | 0 | 3 | 104 | 0 | 0 |
+| العراق | 141 | 59 | 56 | 56 | 55 | 2 | 86 | 0 | 0 | 3 | 82 | 0 | 1 |
 | الإمارات | 155 | 47 | 38 | 38 | 38 | 20 | 117 | 1 | 0 | 9 | 107 | 0 | 0 |
 | الكويت | 26 | 11 | 11 | 11 | 11 | 10 | 15 | 0 | 0 | 0 | 15 | 0 | 0 |
 | قطر | 95 | 18 | 18 | 18 | 18 | 15 | 77 | 0 | 0 | 0 | 74 | 3 | 0 |
@@ -74,23 +74,19 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Abdulmajeed Abdullah** (`AbdulmajeedAbdullah.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Al Alam Al Yawm** (`AlAlamAlYawm.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Al Resalah** (`AlResalah.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Al Riyadh Radio** (`AlRiyadhRadio.sa`); streams: 2, HTTPS: 2, valid: 2
-- `CANDIDATE_NOT_APPROVED` — **Alkhuzama Radio** (`AlkhuzamaRadio.sa`); streams: 2, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **Al Riyadh Radio** (`AlRiyadhRadio.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Alkhuzama Radio** (`AlkhuzamaRadio.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Alwesam TV** (`AlwesamTV.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Asharq Discovery** (`AsharqDiscovery.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Asharq Documentary** (`AsharqDocumentary.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Dr Pal TV** (`DrPalTV.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **KSA Sports 1** (`KSASports1.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **KSA Sports 2** (`KSASports2.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **KSA Sports 3** (`KSASports3.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **KSA Sports 4** (`KSASports4.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **LBC** (`LBC.sa`); streams: 3, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **M+** (`MPlus.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **MBC Loud** (`MBCLoud.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **MBC+ Drama** (`MBCPlusDrama.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Mohammed Abdo** (`MohammedAbdo.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Movies Thriller** (`MoviesThriller.sa`); streams: 1, HTTPS: 1, valid: 1
-- `CANDIDATE_NOT_APPROVED` — **Nidae AlIslam Radio** (`NidaeAlIslamRadio.sa`); streams: 2, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **Nidae AlIslam Radio** (`NidaeAlIslamRadio.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Panorama FM** (`PanoramaFM.sa`); streams: 2, HTTPS: 2, valid: 2
 - `CANDIDATE_NOT_APPROVED` — **Rashid AlMajed** (`RashidAlMajed.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Rotana Cinema KSA** (`RotanaCinemaKSA.sa`); streams: 2, HTTPS: 2, valid: 2
@@ -100,8 +96,8 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Rotana Drama** (`RotanaDrama.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Rotana Khalijia** (`RotanaKhalijia.sa`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Rotana Music** (`RotanaMusic.sa`); streams: 2, HTTPS: 2, valid: 2
-- `CANDIDATE_NOT_APPROVED` — **Saudia Radio** (`SaudiaRadio.sa`); streams: 2, HTTPS: 2, valid: 2
-- `CANDIDATE_NOT_APPROVED` — **Thikrayat TV** (`ThikrayatTV.sa`); streams: 2, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **Saudia Radio** (`SaudiaRadio.sa`); streams: 1, HTTPS: 1, valid: 1
+- `CANDIDATE_NOT_APPROVED` — **Thikrayat TV** (`ThikrayatTV.sa`); streams: 1, HTTPS: 1, valid: 1
 - `NO_HTTPS_STREAM` — **Rotana FM KSA** (`RotanaFMKSA.sa`); streams: 1, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **22 Arab TV** (`22ArabTV.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **7lim BIGOTV** (`7limBIGOTV.sa`); streams: 0, HTTPS: 0, valid: 0
@@ -171,6 +167,10 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Iqraa Mukhtarat 1** (`IqraaMukhtarat1.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Kaif TV** (`KaifTV.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Khaliji Comedy** (`KhalijiComedy.sa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **KSA Sports 1** (`KSASports1.sa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **KSA Sports 2** (`KSASports2.sa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **KSA Sports 3** (`KSASports3.sa`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **KSA Sports 4** (`KSASports4.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Masah** (`Masah.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **MBC Gaming** (`MBCGaming.sa`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **MBC Max** (`MBCMax.sa`); streams: 0, HTTPS: 0, valid: 0
@@ -277,6 +277,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Maspero Zaman** (`MasperoZaman.eg`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Masr Om Eldonia** (`MasrOmEldonia.eg`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Mawda TV** (`MawdaTV.eg`); streams: 0, HTTPS: 0, valid: 0
+- `NO_STREAMS` — **MBC Masr Comedy** (`MBCMasrComedy.eg`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Melody Classic** (`MelodyClassic.eg`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Menhag TV** (`MenhagTV.eg`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **MESat** (`MESat.eg`); streams: 0, HTTPS: 0, valid: 0
@@ -373,6 +374,7 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `CANDIDATE_NOT_APPROVED` — **Shams TV** (`ShamsTV.iq`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **UTV** (`UTV.iq`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Waar TV** (`WaarTV.iq`); streams: 2, HTTPS: 2, valid: 2
+- `CANDIDATE_NOT_APPROVED` — **Zagros 24** (`Zagros24.iq`); streams: 1, HTTPS: 1, valid: 1
 - `CANDIDATE_NOT_APPROVED` — **Zagros TV** (`ZagrosTV.iq`); streams: 2, HTTPS: 2, valid: 2
 - `HTTP_ONLY` — **Al-Naeem TV** (`AlNaeemTV.iq`); streams: 1, HTTPS: 0, valid: 0
 - `HTTP_ONLY` — **Imam Hussein TV 5** (`ImamHusseinTV5.iq`); streams: 1, HTTPS: 0, valid: 0
@@ -459,7 +461,6 @@ This report audits Arab-country channels from IPTV-org without exposing adult or
 - `NO_STREAMS` — **Tishk TV** (`TishkTV.iq`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **Turkmeneli TV** (`TurkmeneliTV.iq`); streams: 0, HTTPS: 0, valid: 0
 - `NO_STREAMS` — **W.TV** (`WTV.iq`); streams: 0, HTTPS: 0, valid: 0
-- `NO_STREAMS` — **Zagros 24** (`Zagros24.iq`); streams: 0, HTTPS: 0, valid: 0
 - `USER_BLOCKLIST` — **Al Iraqia Sport** (`AlIraqiaSport.iq`); streams: 1, HTTPS: 1, valid: 1
 
 ### الإمارات (AE)

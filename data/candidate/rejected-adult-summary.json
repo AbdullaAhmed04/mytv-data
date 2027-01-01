@@ -1,6 +1,6 @@
 {
-  "adultRejectedCount": 379,
-  "generatedAt": "2026-12-31T13:08:22Z",
+  "adultRejectedCount": 380,
+  "generatedAt": "2027-01-01T13:40:48Z",
   "items": [
     {
       "channelId": "21Sextury.us",
@@ -732,6 +732,10 @@
     },
     {
       "channelId": "IceFire.hk",
+      "reason": "IPTV-org is_nsfw=true"
+    },
+    {
+      "channelId": "Inspiranime.us",
       "reason": "IPTV-org is_nsfw=true"
     },
     {
