@@ -1357,12 +1357,12 @@
     {
       "approvedCurrentChannels": 12,
       "candidateChannels": 14,
-      "channelsWithAnyStream": 17,
+      "channelsWithAnyStream": 19,
       "channelsWithHttpsStream": 14,
       "channelsWithValidStream": 14,
       "country": "مصر",
       "countryCode": "EG",
-      "excludedBeforeCandidate": 107,
+      "excludedBeforeCandidate": 108,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -1398,9 +1398,25 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "NileCinema.eg",
+          "httpsStreamCount": 0,
+          "name": "Nile Cinema",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "NileDrama.eg",
           "httpsStreamCount": 0,
           "name": "Nile Drama",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "PNCFood.eg",
+          "httpsStreamCount": 0,
+          "name": "PNC Food",
           "rawStreamCount": 1,
           "reason": "HTTP_ONLY",
           "validStreamCount": 0
@@ -1958,9 +1974,9 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "NileCinema.eg",
+          "channelId": "ModernmtiTV.eg",
           "httpsStreamCount": 0,
-          "name": "Nile Cinema",
+          "name": "Modern mti TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -2134,14 +2150,6 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "PNCFood.eg",
-          "httpsStreamCount": 0,
-          "name": "PNC Food",
-          "rawStreamCount": 0,
-          "reason": "NO_STREAMS",
-          "validStreamCount": 0
-        },
-        {
           "channelId": "PNCYom.eg",
           "httpsStreamCount": 0,
           "name": "PNC Yom",
@@ -2243,41 +2251,33 @@
         "APPROVED": 12,
         "CANDIDATE_NOT_APPROVED": 2,
         "DMCA": 0,
-        "HTTP_ONLY": 3,
+        "HTTP_ONLY": 5,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 104,
+        "NO_STREAMS": 103,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
       },
-      "upstreamChannels": 121
+      "upstreamChannels": 122
     },
     {
       "approvedCurrentChannels": 2,
-      "candidateChannels": 55,
-      "channelsWithAnyStream": 59,
-      "channelsWithHttpsStream": 56,
-      "channelsWithValidStream": 56,
+      "candidateChannels": 53,
+      "channelsWithAnyStream": 57,
+      "channelsWithHttpsStream": 54,
+      "channelsWithValidStream": 54,
       "country": "العراق",
       "countryCode": "IQ",
-      "excludedBeforeCandidate": 86,
+      "excludedBeforeCandidate": 88,
       "hiddenDetailsCount": 0,
       "items": [
         {
           "channelId": "ABNsat.iq",
           "httpsStreamCount": 1,
           "name": "ABNsat",
-          "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
-          "channelId": "AfaqTV.iq",
-          "httpsStreamCount": 1,
-          "name": "Afaq TV",
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
@@ -2611,14 +2611,6 @@
           "validStreamCount": 1
         },
         {
-          "channelId": "NRTSport.iq",
-          "httpsStreamCount": 1,
-          "name": "NRT Sport",
-          "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
           "channelId": "NRTTV.iq",
           "httpsStreamCount": 1,
           "name": "NRT TV",
@@ -2718,6 +2710,14 @@
           "channelId": "7Sky.iq",
           "httpsStreamCount": 0,
           "name": "7 Sky",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "AfaqTV.iq",
+          "httpsStreamCount": 0,
+          "name": "Afaq TV",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -3251,6 +3251,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "NRTSport.iq",
+          "httpsStreamCount": 0,
+          "name": "NRT Sport",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "NUBARPlusPlus.iq",
           "httpsStreamCount": 0,
           "name": "NUBAR Plus +",
@@ -3382,14 +3390,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 2,
-        "CANDIDATE_NOT_APPROVED": 53,
+        "CANDIDATE_NOT_APPROVED": 51,
         "DMCA": 0,
         "HTTP_ONLY": 3,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 82,
+        "NO_STREAMS": 84,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 1
@@ -4498,24 +4506,16 @@
       "upstreamChannels": 155
     },
     {
-      "approvedCurrentChannels": 10,
-      "candidateChannels": 11,
-      "channelsWithAnyStream": 11,
-      "channelsWithHttpsStream": 11,
-      "channelsWithValidStream": 11,
+      "approvedCurrentChannels": 9,
+      "candidateChannels": 9,
+      "channelsWithAnyStream": 9,
+      "channelsWithHttpsStream": 9,
+      "channelsWithValidStream": 9,
       "country": "الكويت",
       "countryCode": "KW",
-      "excludedBeforeCandidate": 15,
+      "excludedBeforeCandidate": 17,
       "hiddenDetailsCount": 0,
       "items": [
-        {
-          "channelId": "MarinaTV.kw",
-          "httpsStreamCount": 1,
-          "name": "Marina TV",
-          "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
         {
           "channelId": "AlAnwarTV.kw",
           "httpsStreamCount": 0,
@@ -4621,6 +4621,22 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "MarinaTV.kw",
+          "httpsStreamCount": 0,
+          "name": "Marina TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "RitmuTV.kw",
+          "httpsStreamCount": 0,
+          "name": "Ritmu TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "ScopeTV.kw",
           "httpsStreamCount": 0,
           "name": "Scope TV",
@@ -4639,15 +4655,15 @@
       ],
       "reasons": {
         "ADULT_REJECTED": 0,
-        "APPROVED": 10,
-        "CANDIDATE_NOT_APPROVED": 1,
+        "APPROVED": 9,
+        "CANDIDATE_NOT_APPROVED": 0,
         "DMCA": 0,
         "HTTP_ONLY": 0,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 15,
+        "NO_STREAMS": 17,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -4656,13 +4672,13 @@
     },
     {
       "approvedCurrentChannels": 15,
-      "candidateChannels": 18,
-      "channelsWithAnyStream": 18,
-      "channelsWithHttpsStream": 18,
-      "channelsWithValidStream": 18,
+      "candidateChannels": 16,
+      "channelsWithAnyStream": 17,
+      "channelsWithHttpsStream": 16,
+      "channelsWithValidStream": 16,
       "country": "قطر",
       "countryCode": "QA",
-      "excludedBeforeCandidate": 77,
+      "excludedBeforeCandidate": 79,
       "hiddenDetailsCount": 0,
       "items": [
         {
@@ -4672,22 +4688,6 @@
           "rawStreamCount": 4,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 4
-        },
-        {
-          "channelId": "beINSports2.qa",
-          "httpsStreamCount": 1,
-          "name": "beIN Sports 2",
-          "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
-        },
-        {
-          "channelId": "beINSportsEnglish2.qa",
-          "httpsStreamCount": 1,
-          "name": "beIN Sports English 2",
-          "rawStreamCount": 1,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 1
         },
         {
           "channelId": "beINSportsPremium1.qa",
@@ -4711,6 +4711,14 @@
           "name": "beIN Sports Premium 3",
           "rawStreamCount": 0,
           "reason": "DMCA",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSports.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports",
+          "rawStreamCount": 1,
+          "reason": "HTTP_ONLY",
           "validStreamCount": 0
         },
         {
@@ -4938,17 +4946,17 @@
           "validStreamCount": 0
         },
         {
-          "channelId": "beINSports.qa",
+          "channelId": "beINSports1.qa",
           "httpsStreamCount": 0,
-          "name": "beIN Sports",
+          "name": "beIN Sports 1",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
         },
         {
-          "channelId": "beINSports1.qa",
+          "channelId": "beINSports2.qa",
           "httpsStreamCount": 0,
-          "name": "beIN Sports 1",
+          "name": "beIN Sports 2",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5061,6 +5069,14 @@
           "channelId": "beINSportsEnglish1.qa",
           "httpsStreamCount": 0,
           "name": "beIN Sports English 1",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
+          "channelId": "beINSportsEnglish2.qa",
+          "httpsStreamCount": 0,
+          "name": "beIN Sports English 2",
           "rawStreamCount": 0,
           "reason": "NO_STREAMS",
           "validStreamCount": 0
@@ -5309,14 +5325,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 15,
-        "CANDIDATE_NOT_APPROVED": 3,
+        "CANDIDATE_NOT_APPROVED": 1,
         "DMCA": 3,
-        "HTTP_ONLY": 0,
+        "HTTP_ONLY": 1,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 74,
+        "NO_STREAMS": 75,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -6673,27 +6689,19 @@
     },
     {
       "approvedCurrentChannels": 2,
-      "candidateChannels": 5,
-      "channelsWithAnyStream": 6,
-      "channelsWithHttpsStream": 5,
-      "channelsWithValidStream": 5,
+      "candidateChannels": 4,
+      "channelsWithAnyStream": 5,
+      "channelsWithHttpsStream": 4,
+      "channelsWithValidStream": 4,
       "country": "الجزائر",
       "countryCode": "DZ",
-      "excludedBeforeCandidate": 44,
+      "excludedBeforeCandidate": 45,
       "hiddenDetailsCount": 0,
       "items": [
         {
           "channelId": "CNA.dz",
-          "httpsStreamCount": 2,
-          "name": "CNA",
-          "rawStreamCount": 2,
-          "reason": "CANDIDATE_NOT_APPROVED",
-          "validStreamCount": 2
-        },
-        {
-          "channelId": "ElwataniaTV.dz",
           "httpsStreamCount": 1,
-          "name": "Elwatania TV",
+          "name": "CNA",
           "rawStreamCount": 1,
           "reason": "CANDIDATE_NOT_APPROVED",
           "validStreamCount": 1
@@ -6899,6 +6907,14 @@
           "validStreamCount": 0
         },
         {
+          "channelId": "ElwataniaTV.dz",
+          "httpsStreamCount": 0,
+          "name": "Elwatania TV",
+          "rawStreamCount": 0,
+          "reason": "NO_STREAMS",
+          "validStreamCount": 0
+        },
+        {
           "channelId": "EnnaharTV.dz",
           "httpsStreamCount": 0,
           "name": "Ennahar TV",
@@ -7062,14 +7078,14 @@
       "reasons": {
         "ADULT_REJECTED": 0,
         "APPROVED": 2,
-        "CANDIDATE_NOT_APPROVED": 3,
+        "CANDIDATE_NOT_APPROVED": 2,
         "DMCA": 0,
         "HTTP_ONLY": 1,
         "INSECURE_REFERER": 0,
         "INVALID_STREAM_METADATA": 0,
         "INVALID_USER_AGENT": 0,
         "NO_HTTPS_STREAM": 0,
-        "NO_STREAMS": 43,
+        "NO_STREAMS": 44,
         "OTHER_EXCLUDED": 0,
         "SAFETY_QUARANTINED": 0,
         "USER_BLOCKLIST": 0
@@ -8623,33 +8639,33 @@
       "upstreamChannels": 28
     }
   ],
-  "generatedAt": "2027-01-01T13:40:48Z",
+  "generatedAt": "2027-01-02T12:15:12Z",
   "schemaVersion": 1,
   "scope": "ARAB_COUNTRIES",
   "source": "iptv-org",
   "summary": {
-    "approvedCurrentChannels": 149,
-    "candidateChannels": 300,
-    "channelsWithAnyStream": 341,
-    "channelsWithHttpsStream": 302,
-    "channelsWithValidStream": 302,
-    "excludedBeforeCandidate": 848,
+    "approvedCurrentChannels": 148,
+    "candidateChannels": 293,
+    "channelsWithAnyStream": 337,
+    "channelsWithHttpsStream": 295,
+    "channelsWithValidStream": 295,
+    "excludedBeforeCandidate": 856,
     "hiddenDetailsCount": 1,
     "reasons": {
       "ADULT_REJECTED": 1,
-      "APPROVED": 149,
-      "CANDIDATE_NOT_APPROVED": 151,
+      "APPROVED": 148,
+      "CANDIDATE_NOT_APPROVED": 145,
       "DMCA": 3,
-      "HTTP_ONLY": 38,
+      "HTTP_ONLY": 41,
       "INSECURE_REFERER": 0,
       "INVALID_STREAM_METADATA": 0,
       "INVALID_USER_AGENT": 0,
       "NO_HTTPS_STREAM": 1,
-      "NO_STREAMS": 803,
+      "NO_STREAMS": 808,
       "OTHER_EXCLUDED": 0,
       "SAFETY_QUARANTINED": 0,
       "USER_BLOCKLIST": 2
     },
-    "upstreamChannels": 1148
+    "upstreamChannels": 1149
   }
 }
